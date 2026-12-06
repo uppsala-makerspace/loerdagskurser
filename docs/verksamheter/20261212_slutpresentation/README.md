@@ -43,14 +43,13 @@ Tider är bara riklinjer, ofta slutar vi tidigare.
 
 Namn              |Titel
 ------------------|----------------------
+Jacob             |Flekt <!-- pga tävling, måste går tidigt -->
 Gordii            |Arduino car
-Alfred och Kai    |Hollow Fight
-Jacob             |Flekt
-Adam              |.
 Danylo            |Köttbulle
+Adam              |Watfa Online
 Baker             |Ost
+Alfred och Kai    |Hollow Fight
 Daniel            |Server FPS
-Silas             |. 
 Morten,Dennis,Ilon|Neostick
 Malte             |3D Mace
 Ben               |Black Scratt
