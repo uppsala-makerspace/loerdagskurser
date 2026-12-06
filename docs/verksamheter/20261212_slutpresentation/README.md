@@ -39,6 +39,25 @@ När  |Besökare                                  | Matlagningskurs | Andra elev
 
 Tider är bara riklinjer, ofta slutar vi tidigare.
 
+## Presentationsöversiktet
+
+Namn              |Titel
+------------------|----------------------
+Gordii            |Arduino car
+Alfred och Kai    |Hollow Fight
+Jacob             |Flekt
+Adam              |.
+Danylo            |Köttbulle
+Baker             |Ost
+Daniel            |Server FPS
+Silas             |. 
+Morten,Dennis,Ilon|Neostick
+Malte             |3D Mace
+Ben               |Black Scratt
+Mats              |Zombie eller Golfspel
+Leonid och Herman |Raycasting
+
+
 ## Frågor och svar
 
 - F: Måste jag presentera?
