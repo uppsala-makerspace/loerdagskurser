@@ -39,6 +39,16 @@ När  |Besökare                                  | Matlagningskurs | Andra elev
 
 Tider är bara riklinjer, ofta slutar vi tidigare.
 
+## Ovningspresentationsöversiktet
+
+Namn                |Titel
+--------------------|----------------------
+Herman              |Pringelsburk dåligt
+Herman              |Pringelsburk bra
+Jacob               |Flekt
+Adam                |Watfa Online
+Morten, Dennis, Ilon|Neostick
+
 ## Presentationsöversiktet
 
 Namn              |Titel
@@ -53,6 +63,11 @@ Daniel            |Server FPS
 Morten,Dennis,Ilon|Neostick
 Malte             |3D Mace
 Ben               |Black Scratt
+Niko              |2D Paint
+Isaac             |Human editor
+Felix             |Lobster Jumpscare
+Kevin             |LJIT
+Enrico            |Minigame
 Mats              |Zombie eller Golfspel
 Leonid och Herman |Raycasting
 
