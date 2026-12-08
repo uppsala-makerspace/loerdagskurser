@@ -17,7 +17,7 @@ När        |Vad
 15.30-16.15|Jobba 4
 16.15-16.30|Rast
 16.30-17.00|Jobba 5
-17.00-17.30|Rast
+17.00-17.15|Rast
 17.15-18.00|Jobba 6, övningspresentation
 
 Namn   |Roll
