@@ -15,7 +15,7 @@ tags:
 
 | När   | Matlagning                                                | Arduino och Blender | Processing   |
 |-------|-----------------------------------------------------------|---------------------|--------------|
-| 8:00  | ([Förberedning](foerberedning/README.md) av frivilligare) | .                   | .            |
+| 8:00  | ([Förberedelse](foerberedning/README.md) av volontärer)   | .                   | .            |
 | 8:45  | Dörr öppnas                                               | .                   | .            |
 | 9:00  | Kursstart                                                 | .                   | .            |
 | 10:00 | Kurs på gång                                              | Dörr öppnas         | .            |

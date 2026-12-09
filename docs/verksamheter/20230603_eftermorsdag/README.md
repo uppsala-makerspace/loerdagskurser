@@ -1,23 +1,23 @@
 # 2023-06-03: Eftermorsdag
 
-![Bild av sista Efterfarsdag](IMG_20221119_112002.jpg)
+![Bild från förra Efterfarsdagen](IMG_20221119_112002.jpg)
 
-> Bild av sista Efterfarsdag
+> Bild från förra Efterfarsdagen
 
-* Målet: att undervisa programmering till moderna
-* Vem: eleverna från Programmeringskursen och moderna (dws mor, farmor, mormor, osv)
+* Målet: att lära ut programmering till mödrar
+* Vem: eleverna från Programmeringskursen och mödrar (dvs. mor, farmor, mormor osv.)
 * Var: Uppsala Makerspace
 * Kostnad: ingenting
 * Tiderna: samma schema som vanligt
 
 ## Vanliga frågor
 
-### Jag är en elev och tar ingen mödrar med mig. Är det OK?
+### Jag är elev och tar inte med någon mamma. Är det OK?
 
-Absolut! För dig blir det en vanligt kursdag.
+Absolut! För dig blir det en vanlig kursdag.
 
-### Jag är en elev och tar två mödrar med mig. Är det OK?
+### Jag är elev och tar med två mammor. Är det OK?
 
-Absolut! Du får undervisar två mödrar, men -och kanske roligare-
-letar vi efter en elev utan en mor, så att han/hon kan tar hand om din
-andra mor.
+Absolut! Du får undervisa två mammor, men -och kanske roligare-
+vi letar efter en elev utan mamma, så att hen kan ta hand om din
+andra mamma.

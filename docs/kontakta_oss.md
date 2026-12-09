@@ -10,7 +10,7 @@ tags:
 
 === "🇸🇪"
 
-    För att kontakta oss, skicka ett email till addressen nedan:
+    För att kontakta oss, skicka ett mejl till adressen nedan:
 
 === "🇬🇧"
 
@@ -22,7 +22,7 @@ rjcbilderbeek@gmail.com
 
 === "🇸🇪"
 
-    För att hålla dig informerad, kolla gärna på [följer oss](foelj_oss/README.md)
+    För att hålla dig informerad, se [hur du följer oss](foelj_oss/README.md).
 
 === "🇬🇧"
 

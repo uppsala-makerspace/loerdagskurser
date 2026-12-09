@@ -4,16 +4,16 @@
 
 > En tidigare slutpresentation
 
-- Vad: Slutpresentation och utvärderig
-- När: Lördag 30:e Mai 2026
+- Vad: Slutpresentation och utvärdering
+- När: Lördag 30 maj 2026
 - Tiderna: 11.00-13.30
-- Målet: att elever får visar deras mästarevärk
-- Vem: varje en
+- Målet: att eleverna får visa sina mästerverk
+- Vem: alla
 - Kostnad: ingenting
 - Var: [Uppsala Stadsbibliotek](https://bibliotekuppsala.se/web/arena/stadsbiblioteket),
   Svartbäcksgatan 17, 753 75 Uppsala
 
-![Plan av Uppsala](uppsala_map_annotated.png)
+![Karta över Uppsala](uppsala_map_annotated.png)
 
 > Presentationen är på 1.
 > 1: Stadsbiblioteket.
@@ -21,44 +21,44 @@
 > 3: Stora Torget.
 > 4: Centralstationen.
 
-![Plan av Stadsbiblioteket](usb_mallassal_annotated.png)
+![Karta över Stadsbiblioteket](usb_mallassal_annotated.png)
 
 > Presentationen är i Mallassal
 
 När  |Besökare                            | Elever
 -----|------------------------------------|-----------------------------------------------
-11.00|Dör öpnas [G]                       | Dör öpnas [M]
+11.00|Dörren öppnas [G]                   | Dörren öppnas [M]
 11.01|Fika [G], `SB` presenterar [G]      | Presenterar [G]
-11.01|`R` förberedar med elever [M]       | Förbereder presentationer [M]
-11.30|Kollar på presentationer  [M]       | Ger presentationer  [M]
+11.01|`R` förbereder med elever [M]       | Förbereder presentationer [M]
+11.30|Tittar på presentationer  [M]       | Håller presentationer  [M]
 13.00|Slut                                | Slut
 
-- [B] Biblioteket, [G] Grupprum brevid Mallassal, [M] Mallassal,
+- [B] Biblioteket, [G] Grupprum bredvid Mallassal, [M] Mallassal,
 - `AB`: AtomBjörn, `R`: Richèl, `SB`: Store Björn
 
-Tider är bara riklinjer, ofta slutar vi tidigare.
+Tiderna är bara riktlinjer, ofta slutar vi tidigare.
 
 ## Frågor och svar
 
 - F: Måste jag presentera?
 - S: Nej :-)
 
-- F: Jag har ingenting nu, men kommer på Hackathon imorgen
-- S: Toppen, det ska funkar!
+- F: Jag har ingenting nu, men kommer på hackathonet i morgon
+- S: Toppen, det kommer att funka!
 
-- F: Jag har ingenting nu, men schickar koden senare
-- S: Toppen, det ska funkar!
+- F: Jag har ingenting nu, men skickar koden senare
+- S: Toppen, det kommer att funka!
 
 - F: Jag kan inte komma på slutpresentationen
-- S: Tyvvär, men det är okej
+- S: Tyvärr, men det är okej
 
 ## Presentationsschema
 
-!!! info "Inte glöm"
+!!! info "Glöm inte"
 
-    Fråga alla elever att berätta om en linje av sina kod, eller del
-    av sina 3D ritningar: det hjälper att presentationen går lite
-    långsammare och får dem att kolla i publiken mer
+    Be alla elever att berätta om en rad av sin kod, eller en del
+    av sin 3D-ritning: det gör att presentationen går lite
+    långsammare och får dem att titta mer på publiken
 
 ???- info "Checklist"
 
@@ -123,7 +123,7 @@ Vem                      |Vad                            |Notiser
 
 ## Bilder
 
-Tack Johanna Söderström för att tar den bilderna!
+Tack, Johanna Söderström, för att du tog bilderna!
 
 ![Bild av slutpresentation 2026-05-30](WhatsApp_Image_2026-05-30_at_23.48.12.jpeg)
 ![Bild av slutpresentation 2026-05-30](WhatsApp_Image_2026-05-30_at_23.48.13.jpeg)

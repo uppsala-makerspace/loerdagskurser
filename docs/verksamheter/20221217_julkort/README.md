@@ -6,4 +6,4 @@
 
 > Julkort
 
-* Video: [YouTube](https://youtu.be/ye6j7lHS9yU) [Download (mp4)](julkort.mp4)
+* Video: [YouTube](https://youtu.be/ye6j7lHS9yU) [Ladda ner (mp4)](julkort.mp4)

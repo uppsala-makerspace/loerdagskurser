@@ -2,8 +2,8 @@
 
 === "🇸🇪"
 
-    Här kan du hittar vår specialla verksamheter.
-    Ser [veckoschemat](../veckoschemat.md) för ett snyggt översikt
+    Här kan du hitta våra speciella verksamheter.
+    Se [veckoschemat](../veckoschemat.md) för en snygg översikt.
 
 === "🇬🇧"
 

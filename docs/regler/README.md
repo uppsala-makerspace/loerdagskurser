@@ -2,9 +2,9 @@
 
 === "🇸🇪"
 
-    Den här är våra reglar.
+    Det här är våra regler.
 
-    Målet är att lära oss saker tryggt.
+    Målet med reglerna är att vi ska kunna lära oss saker på ett tryggt sätt.
 
 === "🇬🇧"
 
@@ -16,9 +16,9 @@
 
 === "🇸🇪"
 
-    In allmänhet följer vi reglerna av Uppsala Makerspacet.
+    I allmänhet följer vi Uppsala Makerspaces regler.
 
-    Här är den som rör våra gäster
+    Här är de som berör oss mest
     (från [UMS Ansvarsförbindelsen](https://www.uppsalamakerspace.se/wp-content/uploads/2025/06/Ansvarsforbindelse_v3_250610.pdf)):
 
     - Jag är ansvarig för mina egna handlingar och de skador
@@ -72,7 +72,7 @@
       and share experiences.
     - I respect that others sometimes need to concentrate and think before interrupting someone.
 
-## 🇸🇪 3D skriverna 🇬🇧 3D printers
+## 🇸🇪 3D-skrivarna 🇬🇧 3D printers
 
 
 === "🇸🇪"
@@ -122,18 +122,18 @@
 
     I elverkstaden:
 
-    - Det måste alltid finnas en vuxen, för att ungdomar får jobba här.
+    - Det måste finnas en vuxen på plats för att ungdomar ska få jobba här.
       Målet är att förebygga olyckor.
-    - Ungdomarna måste alltid fråga en vuxen före de tar isär saker som är
-      komplexa eller stora eller tungt eller ser dyr ut.
+    - Ungdomarna måste alltid fråga en vuxen innan de tar isär saker som är
+      komplexa, stora, tunga eller ser dyra ut.
       Målet är att hålla kurskostnaderna låga.
-    - Ungdomar får använder 5 volt maximalt.
+    - Ungdomar får använda högst 5 volt.
       Målet är att förebygga olyckor.
-    - Allmänna elektronik säkerhet:
-        - Aldrig löda batterier
+    - Allmän elsäkerhet:
+        - Löd aldrig batterier
     - Städa efter dig.
-      Målet är att behålla vanskapen med Elverkstaden :-) .
-      Om du glömmer at städa, ingen fara: du får städa två minuter
+      Målet är att behålla vänskapen med Elverkstaden :-) .
+      Om du glömmer att städa, ingen fara: du får städa två minuter
       för varje minut det tog en vuxen att städa efter dig.
 
 === "🇬🇧"
@@ -155,22 +155,22 @@
       you'll be allowed to clean up two minutes for each
       minute it took an adult to clean after you.
 
-## 🇸🇪 Laserkärare 🇬🇧 Laser cutter
+## 🇸🇪 Laserskärare 🇬🇧 Laser cutter
 
 - [rules_laser_cutter.odt](rules_laser_cutter.odt)
 - [rules_laser_cutter.pdf](rules_laser_cutter.pdf)
 
 === "🇸🇪"
 
-    För att använda laserskärare:
+    När du arbetar med laserskäraren:
 
-    - Ungdomar måste vara certifierade laseroperatörer,
-      innan de får använda laserskärare med icke-lärare vuxna som ansvariga.
+    - Ungdomar måste vara certifierade laseroperatörer
+      innan de får använda laserskäraren med andra vuxna än lärare som ansvariga.
       Målet är att förebygga olyckor.
-    - För unga certifierade laseroperatörer, måste finnas en
-      vuxen för att få använda laserskäraren.
+    - För unga certifierade laseroperatörer måste det finnas en
+      vuxen på plats för att de ska få använda laserskäraren.
       Målet är att förebygga olyckor.
-    - Ungdomar måsta jobba i grupper av 2 personer.
+    - Ungdomar måste jobba i grupper om 2 personer.
       Målet är att förebygga olyckor.
 
 === "🇬🇧"
@@ -190,7 +190,7 @@
 
 === "🇸🇪"
 
-    Ser [den här dokument](cooking_course.pdf)
+    Se [det här dokumentet](cooking_course.pdf)
 
 === "🇬🇧"
 

@@ -1,8 +1,8 @@
 ---
 tags:
   - volunteers
-  - frivilligare
-  - volontäre
+  - frivilliga
+  - volontärer
 ---
 
 # 🇸🇪 Bli kursledare 🇬🇧 Become a course leader
@@ -11,9 +11,9 @@ tags:
 
     [Lördagskurserna](https://uppsala-makerspace.github.io/loerdagskurser/)
     leds av [volontärer](README.md) i olika roller.
-    Kursledare är en av den roller.
+    Kursledare är en av dessa roller.
 
-    Uppgiften för en kursledare är att leda en kurs.
+    Kursledarens uppgift är att leda en kurs.
 
 === "🇬🇧"
 
@@ -23,14 +23,14 @@ tags:
 
     A course leader has the task to lead a course.
 
-## 🇸🇪 Hur kan jag blir kursledare? 🇬🇧 How can I become a course leader?
+## 🇸🇪 Hur kan jag bli kursledare? 🇬🇧 How can I become a course leader?
 
 === "🇸🇪"
 
-    Med att säger detta till oss :-)
+    Genom att säga det till oss :-)
 
-    Bäst är att [kontakta kurs samordnaren](../kontakta_oss.md)
-    så att det finns gott om tid för all dina frågor och idéer.
+    Bäst är att [kontakta kurssamordnaren](../kontakta_oss.md)
+    så att det finns gott om tid för alla dina frågor och idéer.
 
 === "🇬🇧"
 
@@ -46,18 +46,18 @@ tags:
     Den viktigaste riktlinjen är: **Du är chefen**!
 
     Det betyder att du har friheten att göra saker på ditt sätt,
-    när du också tar ansvar för detta
+    så länge du också tar ansvar för det
     och följer de allmänna Uppsala Makerspace-reglerna.
 
     Det betyder att du får bestämma allt detta:
 
-    - Vad är ämnet för din kurs
+    - Vilket ämne din kurs har
     - Vilket/vilka språk din kurs ges på
     - I vilken sal din kurs ges
     - När din kurs ges
-    - Hur ofta hursen tar plats
-    - Hur du undervisar din kurs
-    - Minsta och högsta antal elever
+    - Hur ofta kursen äger rum
+    - Hur du undervisar i din kurs
+    - Lägsta och högsta antal elever
     - Lägsta och högsta ålder för eleverna
 
 === "🇬🇧"

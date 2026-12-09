@@ -1,31 +1,31 @@
-# Slutpresentation och utvärderig
+# Slutpresentation och utvärdering
 
 ![En tidigare slutpresentation](../../verksamheter/20221210_slutpresentation/21.jpg)
 
 > En tidigare slutpresentation
 
-* Vad: Slutpresentation och utvärderig
-* När: Lördag 27:e Maj
-* Målet: att elever får visar deras mästarevärk
-* Vem: varje en
+* Vad: Slutpresentation och utvärdering
+* När: Lördag 27 maj
+* Målet: att eleverna får visa sina mästerverk
+* Vem: alla
 * Var: [Uppsala Stadsbibliotek](https://bibliotekuppsala.se/web/arena/stadsbiblioteket), Svartbäcksgatan 17, 753 75 Uppsala
 * Kostnad: ingenting
 * Tiderna: 11.00-13.00
 
 När  |Besökare                           | Elever
 -----|-----------------------------------|-----------------------
-11:00|Dör öpnas [G]                      | Dör öpnas [M]
-11:01|Väntar med kaffe, te och kakor [G] | Förbereda presentation [M]
-11:30|Kollar på presentationer  [M]      | Ger presentationer  [M]
+11:00|Dörren öppnas [G]                  | Dörren öppnas [M]
+11:01|Väntar med kaffe, te och kakor [G] | Förbereder presentationer [M]
+11:30|Tittar på presentationer  [M]      | Håller presentationer  [M]
 12:00|Rast [M]                           | Rast  [M]
 12:15|Utvärdering med föräldrar [M]      | Anonym utvärdering [B]
 13:00|Slut                               | Slut
 
-* [G] Grupprum brevid Mallassal
+* [G] Grupprum bredvid Mallassal
 * [M] Mallassal
 * [B] Biblioteket
 
-Tider är bara riklinjer, ofta slutar vi tidigare.
+Tiderna är bara riktlinjer, ofta slutar vi tidigare.
 
 ![Det är här](usb.png)
 
@@ -127,25 +127,25 @@ Kevin            |10   |P   |Höga Hampus
 ![2023-05-27 final presentation](IMG_9929.jpg)
 ![2023-05-27 final presentation](IMG_9930.jpg)
 
-## Enkelt på Hackathon
+## Endast på hackathonet
 
 Vem              |Ålder|Kurs|Vad
 -----------------|-----|----|----------------
 Teo              |12   |P   |Pizza
 
-När  |Frivilligare
+När  |Volontärer
 -----|-----------------------------------
 10:00|Brygga kaffe, te [UMS]
-10:30|Ta elevmojänger, kaffe, te, socker, kaffemjölk till USB
+10:30|Ta elevgrejer, kaffe, te, socker, kaffemjölk till USB
 10:45|Vänta till USB öppnar
-11:00|Gästgivare [G], Björn B: briefing utvärderingsmänniska [M], teknik/Richel [M]
-11:30|Kollar på presentationer  [M]
+11:00|Gästgivare [G], Björn B: briefing av utvärderingspersoner [M], teknik/Richel [M]
+11:30|Tittar på presentationer  [M]
 12:00|Gästgivare [M]
 12:15|Utvärdering med föräldrar [M]
 13:00|Slut
 
 * [UMS] Uppsala Makerspace
 * [USB] Uppsala Stadsbibliotek
-* [G] Grupprum brevid Mallassal
+* [G] Grupprum bredvid Mallassal
 * [M] Mallassal
 * [B] Biblioteket

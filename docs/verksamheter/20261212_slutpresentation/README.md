@@ -4,16 +4,16 @@
 
 > En tidigare slutpresentation
 
-- Vad: Slutpresentation och utvärderig
-- När: Lördag 12:e December 2026
+- Vad: Slutpresentation och utvärdering
+- När: Lördag 12 december 2026
 - Tiderna: 11.00-13.30
-- Målet: att elever får visar deras mästarevärk
-- Vem: varje en
+- Målet: att eleverna får visa sina mästerverk
+- Vem: alla
 - Kostnad: ingenting
 - Var: [Uppsala Stadsbibliotek](https://bibliotekuppsala.se/web/arena/stadsbiblioteket),
   Svartbäcksgatan 17, 753 75 Uppsala
 
-![Plan av Uppsala](uppsala_map_annotated.png)
+![Karta över Uppsala](uppsala_map_annotated.png)
 
 > Presentationen är på 1.
 > 1: Stadsbiblioteket.
@@ -21,25 +21,25 @@
 > 3: Stora Torget.
 > 4: Centralstationen.
 
-![Plan av Stadsbiblioteket](usb_mallassal_annotated.png)
+![Karta över Stadsbiblioteket](usb_mallassal_annotated.png)
 
 > Presentationen är i Mallassal
 
 När  |Besökare                                  | Matlagningskurs | Andra elever    | Volontärer
 -----|------------------------------------------|-----------------|-----------------|-----------
-10.30|.                                         | .               | .               | Förbereda
-11.00|Dör öpnas                                 | Dör öpnas       | Dör öpnas       | Dör öpnas
-11.01|Har fika [G]                              | Presenterar [G] | Förberedar [M]  | Leda
-11.29|Till Mallassal                            | Till Mallassal  | Stanna kvar [M] | **Lämna rent [G]**
-11.30|Kolla på presentationer [M]               | Kolla [M]       | Kolla [M]       | Leda [M]
+10.30|.                                         | .               | .               | Förbereder
+11.00|Dörren öppnas                             | Dörren öppnas   | Dörren öppnas   | Dörren öppnas
+11.01|Har fika [G]                              | Presenterar [G] | Förbereder [M]  | Leder
+11.29|Till Mallassal                            | Till Mallassal  | Stannar kvar [M]| **Lämnar rent [G]**
+11.30|Tittar på presentationer [M]              | Tittar [M]      | Tittar [M]      | Leder [M]
 13.00|Slut                                      | Slut            | Slut            | Slut
 
-- [B] Biblioteket, [G] Grupprum brevid Mallassal, [M] Mallassal,
+- [B] Biblioteket, [G] Grupprum bredvid Mallassal, [M] Mallassal,
 - `AB`: AtomBjörn, `R`: Richèl, `SB`: Store Björn
 
-Tider är bara riklinjer, ofta slutar vi tidigare.
+Tiderna är bara riktlinjer, ofta slutar vi tidigare.
 
-## Ovningspresentationsöversiktet
+## Översikt över övningspresentationer
 
 Namn                |Titel
 --------------------|----------------------
@@ -49,11 +49,11 @@ Jacob               |Flekt
 Adam                |Watfa Online
 Morten, Dennis, Ilon|Neostick
 
-## Presentationsöversiktet
+## Översikt över presentationer
 
 Namn              |Titel
 ------------------|----------------------
-Jacob             |Flekt <!-- pga tävling, måste går tidigt -->
+Jacob             |Flekt <!-- pga tävling, måste gå tidigt -->
 Gordii            |Arduino car
 Danylo            |Köttbulle
 Adam              |Watfa Online
@@ -77,22 +77,22 @@ Leonid och Herman |Raycasting
 - F: Måste jag presentera?
 - S: Nej :-)
 
-- F: Jag har ingenting nu, men kommer på Hackathon imorgen
-- S: Toppen, det ska funkar!
+- F: Jag har ingenting nu, men kommer på hackathonet i morgon
+- S: Toppen, det kommer att funka!
 
-- F: Jag har ingenting nu, men schickar koden senare
-- S: Toppen, det ska funkar!
+- F: Jag har ingenting nu, men skickar koden senare
+- S: Toppen, det kommer att funka!
 
 - F: Jag kan inte komma på slutpresentationen
-- S: Tyvvär, men det är okej
+- S: Tyvärr, men det är okej
 
 ## Presentationsschema
 
-!!! info "Inte glöm"
+!!! info "Glöm inte"
 
-    Fråga alla elever att berätta om en linje av sina kod, eller del
-    av sina 3D ritningar: det hjälper att presentationen går lite
-    långsammare och får dem att kolla i publiken mer
+    Be alla elever att berätta om en rad av sin kod, eller en del
+    av sin 3D-ritning: det gör att presentationen går lite
+    långsammare och får dem att titta mer på publiken
 
 ???- info "Checklist"
 

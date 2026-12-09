@@ -1,7 +1,7 @@
 # 2023-03-10 Förändring
 
 * Elevnamn: ______
-* Vilken tider funkar för dig? Fylla i alla timmar som funkar!
+* Vilka tider funkar för dig? Fyll i alla timmar som funkar!
 
 ```text
 10 11 12 13 14 15
@@ -10,14 +10,14 @@
 +--+--+--+--+--+
 ```
 
-* Vilken kurs, kurser och lag är du med? Fler svar är möjligt!
+* Vilken kurs, vilka kurser och vilka lag är du med i? Flera svar är möjliga!
 
 * [ ] Arduino
 * [ ] Blender
 * [ ] Processing
 * [ ] Team Slumpen
 * [ ] Team Waka Baka
-* [ ] Björn's team
+* [ ] Björns lag
 
 ## Vanliga frågor
 
@@ -27,7 +27,7 @@ Kursen har för många elever och måste därför delas upp (pga lokal).
 
 ### Vad är syftet med den här förfrågan?
 
-För att bestämma när vilka kurser ska gå.
+För att bestämma när de olika kurserna ska gå.
 
 ### Vilken tidsplan finns?
 
@@ -38,8 +38,8 @@ Datum     |Vad
 2023-03-11|Skicka ut den här blanketten
 2023-03-18|Insamling av blanketter
 2023-03-25|Skicka ut resultatet
-2023-04-01|Ej kurs, Påsklov
-2023-04-08|Ej kurs, Påskafton
+2023-04-01|Ej kurs, påsklov
+2023-04-08|Ej kurs, påskafton
 2023-04-15|Början av nytt kursschema
 
 ### Vad förutspår Richèl?

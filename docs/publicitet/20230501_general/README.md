@@ -1,19 +1,19 @@
 # 20230501_general
 
-Lördagskurserna är fler kurs för ungdomar och vuxna
-i 8-88 årsålder at lära sig 3D ritning, digital
-elektronik och programming.
-Anmärkningsvärt med kursen är att eleverna
-är självständiga att lära sig den här ämnen
-i sina egna hastighet och att dem undervisar varan.
-Kursen har två slutpresentationen per året:
-en chans för eleverna att visar sina mästarverkar
-till släkt och kompissar i Stadsbiblioteket.
+Lördagskurserna är flera kurser för ungdomar och vuxna
+i åldern 8-88 år där man lär sig 3D-ritning, digital
+elektronik och programmering.
+Det anmärkningsvärda med kursen är att eleverna
+lär sig de här ämnena självständigt
+i sin egen takt och att de undervisar varandra.
+Kursen har två slutpresentationer per år:
+en chans för eleverna att visa sina mästerverk
+för släkt och kompisar på Stadsbiblioteket.
 Det finns fler aktiviteter, bland annat
-den så kallade Eftermors- och Efterfarsdag,
-varav vi inbjuder mödrar/fädrar att får undervising av eleverna.
+de så kallade Eftermors- och Efterfarsdagarna,
+då vi bjuder in mödrar/fäder för att få undervisning av eleverna.
 
-Hemsida av kursen är på [https://bit.ly/loerdagskurser](https://bit.ly/loerdagskurser).
+Kursens hemsida finns på [https://bit.ly/loerdagskurser](https://bit.ly/loerdagskurser).
 
 ![Slutpresentationen](21.jpg)
 

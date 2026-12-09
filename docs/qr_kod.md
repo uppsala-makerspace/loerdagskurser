@@ -1,3 +1,3 @@
-# QR kod av den här hemsida
+# QR-kod till den här hemsidan
 
-![QR kod av den här hemsida](pics/bit.ly_loerdagskurser.png)
+![QR-kod till den här hemsidan](pics/bit.ly_loerdagskurser.png)

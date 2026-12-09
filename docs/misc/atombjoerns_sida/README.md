@@ -1,18 +1,18 @@
 # Atombjörns sida
 
-Den här sida är för Atombjörn,
-så han kann hitta saker lättare.
+Den här sidan är till för Atombjörn,
+så att han kan hitta saker lättare.
 Det är ofta bråttom under Lördagskurserna :-) .
 
 ![Atombjörn](atombjoern.jpeg)
 
 - [Närvarolista](../../naervarolista/presence_list.pdf)
-- [Närvarolista legenda](../../naervarolista/presence_list_legend.pdf)
-- [Kurserna tidsoversiktet](../../kurserna/overview.pdf)
-- 3D skrivningskurs
-    - [3D skrivningskurs lektionskort 1](https://richelbilderbeek.github.io/3d_skrivningskurs/lesson_card/lesson_card_1.pdf)
-    - [3D skrivningskurs bok 1 på Svenska](https://richelbilderbeek.github.io/3d_skrivningskurs/books/booklet_1_sv.pdf)
-    - [3D skrivningskurs bok 1 på Engelska](https://richelbilderbeek.github.io/3d_skrivningskurs/books/booklet_1_en.pdf)
+- [Närvarolista, teckenförklaring](../../naervarolista/presence_list_legend.pdf)
+- [Tidsöversikt över kurserna](../../kurserna/overview.pdf)
+- 3D-skrivningskurs
+    - [3D-skrivningskurs lektionskort 1](https://richelbilderbeek.github.io/3d_skrivningskurs/lesson_card/lesson_card_1.pdf)
+    - [3D-skrivningskurs bok 1 på svenska](https://richelbilderbeek.github.io/3d_skrivningskurs/books/booklet_1_sv.pdf)
+    - [3D-skrivningskurs bok 1 på engelska](https://richelbilderbeek.github.io/3d_skrivningskurs/books/booklet_1_en.pdf)
 - Arduino
     - [Arduino lektionskort 1](https://richelbilderbeek.github.io/arduino_foer_ungdomar/lektionskort/lektionskort_1.pdf)
     - [Arduino lektionskort 2](https://richelbilderbeek.github.io/arduino_foer_ungdomar/lektionskort/lektionskort_2.pdf)
@@ -45,10 +45,10 @@ Det är ofta bråttom under Lördagskurserna :-) .
     - [Lödningskurs bok 2](https://richelbilderbeek.github.io/loedningskurs/books/booklet_2.pdf)
     - [Lödningskurs bok 3](https://richelbilderbeek.github.io/loedningskurs/books/booklet_3.pdf)
 - Matlagningskurs:
-    - [Matlagningskurs lektionkort 1, 2 och 3](https://github.com/richelbilderbeek/matlagningkurs/blob/main/lektionskort_foer_matlagningskursen.pdf)
-    - Matlagningskurs har ingen bok i nutiden
+    - [Matlagningskurs lektionskort 1, 2 och 3](https://github.com/richelbilderbeek/matlagningkurs/blob/main/lektionskort_foer_matlagningskursen.pdf)
+    - Matlagningskursen har för närvarande ingen bok
 - OpenSCAD:
-    - [OpenSCAD lektionkort 1](https://uppsala-makerspace.github.io/openscad_kurs/lesson_card/lesson_card_1.pdf)
+    - [OpenSCAD lektionskort 1](https://uppsala-makerspace.github.io/openscad_kurs/lesson_card/lesson_card_1.pdf)
     - [OpenSCAD bok 1](https://uppsala-makerspace.github.io/openscad_kurs/books/booklet_1.pdf)
 - Processing:
     - [Processing lektionskort 1](https://richelbilderbeek.github.io/processing_foer_ungdomar/lesson_cards/lektionskort_1.pdf)
@@ -63,16 +63,16 @@ Det är ofta bråttom under Lördagskurserna :-) .
     - [Processing bok 7](https://richelbilderbeek.github.io/processing_foer_ungdomar/books/haefte_7.pdf)
     - [Processing bok 8](https://richelbilderbeek.github.io/processing_foer_ungdomar/books/haefte_8.pdf)
 - Vinylskärare
-    - [Vinylskärare lektionkort 1](https://richelbilderbeek.github.io/vevor_vinyl_cutter_to_t_shirt_manual/lesson_card/lesson_card_1.pdf)
+    - [Vinylskärare lektionskort 1](https://richelbilderbeek.github.io/vevor_vinyl_cutter_to_t_shirt_manual/lesson_card/lesson_card_1.pdf)
     - [Vinylskärare bok 1](https://richelbilderbeek.github.io/vevor_vinyl_cutter_to_t_shirt_manual/pdfs/theory_booklet.pdf)
 
-## Hur att digitalisera närvarolista
+## Hur man digitaliserar närvarolistan
 
-Här har vi en exampel närvarolista:
+Här är ett exempel på en närvarolista:
 
-![Exampel närvarolista](naervarolista_with_text.png)
+![Exempel på närvarolista](naervarolista_with_text.png)
 
-Den måste blir till texten:
+Den ska bli till den här texten:
 
 ```text
 2026-03-14,Sven,A,N
@@ -80,4 +80,4 @@ Den måste blir till texten:
 2026-03-14,Helga,B,J
 ```
 
-Texten kan blir skapad hur som helst :+1:
+Texten kan skapas hur som helst :+1:

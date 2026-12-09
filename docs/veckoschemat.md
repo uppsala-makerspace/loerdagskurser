@@ -11,9 +11,9 @@ tags:
 
 === "🇸🇪"
 
-    Den här är vår veckoschema.
+    Det här är vårt veckoschema.
 
-    Specialla aktiviteter här ett länk till mer information.
+    Speciella aktiviteter har en länk till mer information.
 
 === "🇬🇧"
 
@@ -32,23 +32,23 @@ Vecka| Dag      |Vad
 40   |2026-10-03|6. <!-- Ej Johanna -->
 41   |2026-10-10|7. <!-- Ej Johanna -->
 42   |2026-10-17|8.
-43   |2026-10-24|Ej kurs, pga Höstlov
-44   |2026-10-31|Ej kurs, pga Alla Helgons dag
+43   |2026-10-24|Ej kurs, pga höstlov
+44   |2026-10-31|Ej kurs, pga alla helgons dag
 45   |2026-11-07|9.
 46   |2026-11-14|[Mansdagen](verksamheter/20261114_mansdagen/README.md), pga [International Men's Day](https://internationalmensday.com/). 14.15 [Föreläsning om raytracing](verksamheter/20261114_foerelaesning_raytracing/README.md)
 47   |2026-11-21|10.<!-- Ej Johanna -->
 48   |2026-11-28|11.
-49   |2026-12-05|Ovningspresentation
+49   |2026-12-05|Övningspresentation
 .    |2026-12-06|[Hackathon](verksamheter/20261206_hackathon/README.md)
-50   |2026-12-12|[Slutpresentation](verksamheter/20261212_slutpresentation/README.md) och [Tack åt volontärerna](verksamheter/20261212_tack_aat_volontaererna/README.md)
+50   |2026-12-12|[Slutpresentation](verksamheter/20261212_slutpresentation/README.md) och [Tack till volontärerna](verksamheter/20261212_tack_aat_volontaererna/README.md)
 .    |2026-12-13|Ej kurs, pga Lucia
 51   |2026-12-19|Ej kurs, pga jul
 52   |2026-12-26|Ej kurs, pga jul
 
 === "🇸🇪"
 
-    - Om det finns ingen plats skriven, är det på Uppsala Makerspace
-    - Om det finns ingen tid skriven, är det på vanligt kurstid
+    - Om ingen plats anges är det på Uppsala Makerspace
+    - Om ingen tid anges är det under vanlig kurstid
     - [Tidigare aktiviteter finns här](tidigare_veckoschemar.md)
 
 === "🇬🇧"
@@ -67,7 +67,7 @@ Vecka| Dag      |Vad
 === "🇸🇪"
 
     Veckoschema för lördagskurserna 2027.
-    Röda dagar och skollov (Uppsala kommun) har ingen kurs.
+    Under röda dagar och skollov (Uppsala kommun) är det ingen kurs.
 
 === "🇬🇧"
 
@@ -99,7 +99,7 @@ Vecka| Dag      |Vad
 20   |2027-05-22|13.
 21   |2027-05-29|14. ?Övningspresentation
 .    |2027-05-30|?Hackathon
-22   |2027-06-05|15. ?Slupresentation
+22   |2027-06-05|15. ?Slutpresentation
 23   |2027-06-12|Ej kurs, sommarlov
 24   |2027-06-19|Ej kurs, sommarlov
 25   |2027-06-26|Ej kurs, midsommardagen (röd dag) och sommarlov
@@ -122,12 +122,12 @@ Vecka| Dag      |Vad
 42   |2027-10-23|10.
 43   |2027-10-30|Ej kurs, höstlov
 44   |2027-11-06|Ej kurs, Alla helgons dag (röd dag) och höstlov
-45   |2027-11-13|11. Mannsdagen, pga [Mannsdagen](https://sv.wikipedia.org/wiki/Internationella_mansdagen)
+45   |2027-11-13|11. Mansdagen, pga [Mansdagen](https://sv.wikipedia.org/wiki/Internationella_mansdagen)
 46   |2027-11-20|12.
 47   |2027-11-27|13.
 48   |2027-12-04|14. ?Övningspresentation
 .    |2027-12-05|?Hackathon
-49   |2027-12-11|15. ?Slupresentation
+49   |2027-12-11|15. ?Slutpresentation
 50   |2027-12-18|Ej kurs, jullov
 51   |2027-12-25|Ej kurs, juldagen (röd dag) och jullov
 

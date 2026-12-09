@@ -10,12 +10,12 @@ tags:
 
 === "🇸🇪"
 
-    På den här sidan går vi tillväga för att begära ett så kallat Registerutdrag.
+    På den här sidan visar vi hur man går tillväga för att begära ett så kallat registerutdrag.
 
-    För att hjälpa till att säkerställa att Lördagskurserna är en säker miljö,
-    varje volontär behöver ett så kallat Registerutdrag.
+    För att hjälpa till att säkerställa att Lördagskurserna är en trygg miljö
+    behöver varje volontär ett så kallat registerutdrag.
 
-    Den kan beställas gratis hos
+    Det kan beställas gratis hos
     [polisen](https://polisen.se/tjanster-tillstand/belastningsregistret/).
 
     Gå till
@@ -58,7 +58,7 @@ tags:
     Du kommer att föras till
     [https://polisen.se/tjanster-tillstand/belastningsregistret/barn-annan-verksamhet/](https://polisen.se/tjanster-tillstand/belastningsregistret/barn-annan-verksamhet/).
 
-    Klicka på 'Begär utdrag'. och klicka på "Annan verksamhet än skola och barnomsorg".
+    Klicka på 'Begär utdrag' och klicka på 'Annan verksamhet än skola och barnomsorg'.
 
     Nu kommer du att bli ombedd att identifiera dig. Gör det :-)
 
@@ -75,10 +75,10 @@ tags:
 
 === "🇸🇪"
 
-    Nu kommer du att få frågan igen vilken typ av Registerutdrag du behöver.
-    Välj återigen "Annan verksamhet än skola och barnomsorg".
+    Nu kommer du att få frågan igen vilken typ av registerutdrag du behöver.
+    Välj återigen 'Annan verksamhet än skola och barnomsorg'.
 
-    Klicka på "Nästa" för att komma till skärmen "Begäran".
+    Klicka på 'Nästa' för att komma till skärmen 'Begäran'.
 
 === "🇬🇧"
 
@@ -91,15 +91,15 @@ tags:
 
 === "🇸🇪"
 
-    Nu kommer du att få frågan igen vilken typ av Registerutdrag du behöver.
-    Välj återigen "Annan verksamhet än skola och barnomsorg".
+    Nu kommer du att få frågan igen vilken typ av registerutdrag du behöver.
+    Välj återigen 'Annan verksamhet än skola och barnomsorg'.
 
-    De andra frågorna handlar om dig. Dessa borde ni veta :-)
+    De andra frågorna handlar om dig. Dem borde du kunna svara på :-)
 
-    Klicka på "Nästa" för att komma till skärmen "Leverans".
+    Klicka på 'Nästa' för att komma till skärmen 'Leverans'.
 
-    På skärmen "Leverans" väljer du "Via post" för att få
-    Registerutdraget per post.
+    På skärmen 'Leverans' väljer du 'Via post' för att få
+    registerutdraget per post.
 
 === "🇬🇧"
 
@@ -117,12 +117,12 @@ tags:
 
 === "🇸🇪"
 
-    De andra frågorna handlar om dig. Dessa bör du känna till :-)
+    De andra frågorna handlar om dig. Dem borde du kunna svara på.
 
-    När du har fyllt i allt, visa gärna det -helst oöppnade- kuvert
-    till kursansvarig.
+    När du har fyllt i allt, visa gärna det -helst oöppnade- kuvertet
+    för kurssamordnaren.
 
-    Du kommer att tackas djupt för besväret :-)
+    Du kommer att bli varmt tackad för besväret :-)
 
 === "🇬🇧"
 

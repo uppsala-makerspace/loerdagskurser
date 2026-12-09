@@ -14,10 +14,10 @@
 
 === "🇸🇪"
 
-    Ingen föranmälan kravs: bara kom förbi!
+    Ingen föranmälan krävs: kom bara förbi!
 
     Kolla dock på [veckoschemat](../veckoschemat.md) för att
-    se att inget speciellt evenemang pågår.
+    se att det inte pågår någon speciell aktivitet den dagen.
 
 === "🇬🇧"
 
@@ -30,11 +30,11 @@
 
 === "🇸🇪"
 
-    Du behöver inte förbereda: det är bara att komma förbi till din favoritkurs!
+    Du behöver inte förbereda dig: det är bara att komma till din favoritkurs!
     Kolla dock på [kurserna](../kurserna/README.md) för att
     veta när din favoritkurs pågår.
 
-    Har du en barbär dator, ta gärna med den.
+    Har du en bärbar dator, ta gärna med den.
     Om inte, kan du låna en av våra.
 
 === "🇬🇧"
@@ -51,9 +51,9 @@
 === "🇸🇪"
 
     Titta på [plats](../plats/README.md) för att hitta vår adress
-    och vart du kan ringa på dörren.
+    och var du kan ringa på dörrklockan.
 
-    Det betyder att komma i kl. 10.00-10:15 eller 12.00-12.15,
+    Det betyder att du kommer in mellan kl. 10.00-10.15 eller 12.00-12.15,
     inte tidigare :-)
 
     Väl inne hos oss så tar personen vid receptionsbordet
@@ -77,7 +77,7 @@
     Under kurstider blir eleverna satta i arbete.
 
     För medföljande vuxna finns det soffor, kaffe och te.
-    Våra volontärer har svar på dina frågor.
+    Våra volontärer svarar gärna på alla dina frågor.
 
 === "🇬🇧"
 

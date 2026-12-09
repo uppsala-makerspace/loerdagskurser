@@ -5,7 +5,7 @@
     Lödningskursen är en av [kurserna](README.md) som utgör
     [Lördagskurserna](https://uppsala-makerspace.github.io/loerdagskurser/).
 
-    Under Lödningskursen lär man sig att löda.
+    Under lödningskursen lär man sig att löda.
     Kursen är en del av [Arduinokursen](om_arduinokursen.md).
 
 === "🇬🇧"
@@ -22,7 +22,7 @@
 
     > Vårt lödningsbord
 
-    Kursen använder kursmaterialet
+    Kursen använder det (endast svenska) kursmaterialet
     [lödningskurs](https://richelbilderbeek.github.io/loedningskurs/)
 
 === "🇬🇧"
@@ -36,7 +36,7 @@
 
 === "🇸🇪"
 
-    > En lödat maskin
+    > En lödad maskin
 
 === "🇬🇧"
 

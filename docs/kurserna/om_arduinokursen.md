@@ -25,10 +25,10 @@
 
     Under kursen får du lära dig att programmera samtidigt som
     du utvecklar din förståelse för hur elektronik fungerar.
-    Senare under kursen, tar du också [lödningskursen](om_loedningskursen.md)
-    fär att skapa dina egna, riktiga maskiner.
+    Senare under kursen går du också [lödningskursen](om_loedningskursen.md)
+    för att skapa dina egna, riktiga maskiner.
 
-    Arduinokursen använder kursmaterialet
+    Kursen använder det (endast svenska!) kursmaterialet
     [Arduino för ungdomar](https://richelbilderbeek.github.io/arduino_foer_ungdomar/).
 
 === "🇬🇧"
@@ -49,7 +49,7 @@
 
 === "🇸🇪"
 
-    > En [Lördagskurserna slutpresentation som använder Arduino](https://uppsala-makerspace.github.io/loerdagskurser/verksamheter/20241207_slutpresentation/)
+    > En [slutpresentation på Lördagskurserna med Arduino](https://uppsala-makerspace.github.io/loerdagskurser/verksamheter/20241207_slutpresentation/)
 
 === "🇬🇧"
 

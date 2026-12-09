@@ -7,9 +7,9 @@
 
     Under vinylskärarekursen lär man sig att använda vinylskäraren.
     Kursen är en självstudiekurs
-    och krävs att du kan tar hand om dig själv.
-    Du kan tar hand om dig själv om du är eller vuxen eller har klarat av
-    några lektioner av en vanligt [kurs](README.md).
+    och kräver att du kan klara dig själv.
+    Du kan klara dig själv om du antingen är vuxen eller har gått
+    några lektioner i en vanlig [kurs](README.md).
 
 === "🇬🇧"
 
@@ -28,7 +28,7 @@
 
     > Vår vinylskärare
 
-    Kursen använder (bara Engelska) kursmaterialet
+    Kursen använder det (endast engelska) kursmaterialet
     [Vevor vinyl cutter to T-shirt manual](https://richelbilderbeek.github.io/vevor_vinyl_cutter_to_t_shirt_manual/)
 
 === "🇬🇧"
@@ -42,7 +42,7 @@
 
 === "🇸🇪"
 
-    > En [Lördagskurserna slutpresentation med en T-shirt tryckt med hjälp av vinylskärare](https://uppsala-makerspace.github.io/loerdagskurser/verksamheter/20241207_slutpresentation/)
+    > En [slutpresentation på Lördagskurserna med en T-shirt med tryck gjort med vinylskäraren](https://uppsala-makerspace.github.io/loerdagskurser/verksamheter/20241207_slutpresentation/)
 
 === "🇬🇧"
 

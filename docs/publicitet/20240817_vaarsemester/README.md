@@ -1,4 +1,4 @@
-# 2024-08-17 Vårsemester
+# 2024-08-17 Hösttermin
 
 ```text
 LÖ 2024-09-14:
@@ -11,7 +11,7 @@ Ej kurs: höstlov
 
 LÖ 2024-11-02:
 Ej kurs: höstlov
-och Alla Helgonsdag
+och alla helgons dag
 
 LÖ 2024-11-16:
 Efterfarsdag
@@ -23,7 +23,7 @@ Hackathon
 LÖ 2024-12-07:
 Slutpresentation
 11:00-13:00
-@ Stadsbibliotek
+@ Stadsbiblioteket
 
 LÖ 2024-12-14:
 Sista lektion
@@ -32,23 +32,23 @@ LÖ 2024-12-21:
 Ej kurs, jullov
 
 LÖ 2025-01-11:
-Kurs fortsätter igen
+Kursen fortsätter igen
 
 <https://bit.ly/loerdagskurser>
 <rjcbilderbeek@gmail.com>
 
 Efterfarsdag
 
-Kära pappa/morfar/farfar/onkel/moster/faster/orelatarede fader,
-Grattis på Farsdag! Och vilken lyckansost du är!
+Kära pappa/morfar/farfar/farbror/morbror/moster/faster/icke-släkt fadersgestalt,
+Grattis på fars dag! Och vilken lyckost du är!
 
-Den här brevet är en biljett för att få
-undervising av mig i mitt Lördagskurs lördag den 16:e
-November
-Jag förstår att det är en svårt moment!
+Det här brevet är en biljett för att få
+undervisning av mig i min lördagskurs lördag den 16
+november
+Jag förstår att det är ett svårt moment!
 Därför finns det alkoholfri öl och donuts
 för dig.
 Det blir en fin dag!
 
-Adjöken, din dotter/son/sonson/sondotter/morson/mordotter/orelaterade dotter/orelaterade son
+Hej då, din dotter/son/sonson/sondotter/morson/mordotter/icke-släkt dotter/icke-släkt son
 ```

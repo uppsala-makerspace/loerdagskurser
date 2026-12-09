@@ -1,7 +1,7 @@
 # 2026-12-06 Hackathon
 
-- Målet: att förbättra programmeret för slutpresentationen
-- Vem: eleverna från Lördagskurser, men varje person är vällkomna också
+- Målet: att förbättra programmen inför slutpresentationen
+- Vem: eleverna från Lördagskurser, men alla andra är också välkomna
 - Var: Uppsala Makerspace
 - Kostnad: ingenting
 
@@ -10,7 +10,7 @@ När        |Vad
 12.00-12.15|Dörren öppnas
 12.15-13.00|Jobba 1
 13.00-13.15|Rast
-13.15-14.00|Jobba 2, beställning pizza
+13.15-14.00|Jobba 2, vi beställer pizza
 14.00-14.15|Rast
 14.15-15.00|Jobba 3
 15.00-15.30|Pizza
@@ -31,7 +31,7 @@ Björn  |Ansvar för maten
 
 Japp, det är det :-)
 
-### Jag stickar senare/tidigare, är det OK?
+### Jag går senare/tidigare, är det OK?
 
 Japp, det är det :-)
 
@@ -39,7 +39,7 @@ Japp, det är det :-)
 
 Japp, det är det :-) .
 
-Det är bara att dyker upp före kl. 12.15,
+Det är bara att dyka upp före kl. 12.15,
 så får du vara med.
 
 ???- note "Notes for pizza"

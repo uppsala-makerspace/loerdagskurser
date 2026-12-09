@@ -1,6 +1,6 @@
-# 2022-02-26: våra första två diplomanter
+# 2022-02-26: våra första två diplomander
 
-Vi hade haft våra första två diplomanter! Grattis killar!
+Vi har haft våra första två diplomander! Grattis, killar!
 
 ![Diplomanter](diplomanter_20220226.jpg)
 

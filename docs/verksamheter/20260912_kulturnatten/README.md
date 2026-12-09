@@ -2,26 +2,26 @@
 
 ![En tidigare Kulturnatten](20220910_113722.jpg)
 
-> Så här ser det ut när första gäst har kommit in.
-> Vi är folket med den röda T-shirts!
+> Så här ser det ut när den första gästen har kommit in.
+> Vi är de med de röda T-shirtarna!
 
-- Målet: att undervisa till Kulturnattens besökare
-- Vem: eleverna från Lördagskurna
+- Målet: att undervisa Kulturnattens besökare
+- Vem: eleverna från Lördagskurserna
 - Var: [Uppsala Stadsbibliotek](https://bibliotekuppsala.se/web/arena/stadsbiblioteket),
-   (Svartbäcksgatan 17, 753 75 Uppsala) i rum Studion (ser bild nedåt)
-- Tiderna: 11.00-**18.00** (men eleverna undervisa bara flera timmar :-) )
+   (Svartbäcksgatan 17, 753 75 Uppsala) i rummet Studion (se bild nedan)
+- Tiderna: 11.00-**18.00** (men eleverna undervisar bara några timmar :-) )
 - USB contact: Elisabet Edin
 
-![Uppsala Stadsbibliotek i rum Studion](usb_annotated.png)
+![Uppsala Stadsbibliotek i rummet Studion](usb_annotated.png)
 
-> Vi är i Uppsala Stadsbibliotek i rum Studion.
+> Vi är på Uppsala stadsbibliotek i rummet Studion.
 
 ## Vanliga frågor
 
 ### När är jag välkommen? Jag börjar klockan 10.00
 
-Om du börjar klockan 10.00, kan du blir slängt in i Stadsbiblioteket
-med den ingång på Klostergatan, nära korsningen med Svartbäcksgatan.
+Om du börjar klockan 10.00 kan du bli insläppt i Stadsbiblioteket
+vid ingången på Klostergatan, nära korsningen med Svartbäcksgatan.
 Ring Richel eller numret han har gett dig.
 
 ![Uppsala Stadsbibliotek Klostergatan ingång](skolgatan_entrance_realistic_annotated.png)
@@ -30,8 +30,8 @@ Ring Richel eller numret han har gett dig.
 
 ### När är jag välkommen? Jag börjar klockan 11.00 eller senare
 
-Om du börjar klockan 11.00 eller senare, kan du kommer i Stadsbiblioteket
-med den huvudingång på Svartbäcksgatan:
+Om du börjar klockan 11.00 eller senare kan du gå in i Stadsbiblioteket
+genom huvudingången på Svartbäcksgatan:
 
 ![Uppsala Stadsbibliotek Klostergatan ingång](main_entrance_realistic_annotated.png)
 
@@ -52,33 +52,33 @@ När        |Vem
 16:00-17:00|Richel, ...
 17:00-18:00|Richel, ...
 
-### Hur länge skulle jag hjälpa med?
+### Hur länge ska jag hjälpa till?
 
-Om du hjälper med en timme är Richel redan riktigt nöjd.
+Om du hjälper till i en timme är Richel redan riktigt nöjd.
 
-Redan om du undervisar en person får du en Uppsala Makerspace
+Redan om du undervisar en person får du en Uppsala Makerspace-
 T-shirt.
 
-Men om du kann och vill får du hjälper helt evenemangen.
-Eller tar en timme rast före kommer tillbaka.
+Men om du kan och vill får du hjälpa till under hela evenemanget.
+Eller ta en timmes rast innan du kommer tillbaka.
 
 ### Vad ska vi göra?
 
-Vi ska undervisa våra kurser till gästerna.
+Vi ska lära ut våra kurser till gästerna.
 
-### Vad måsta jag tar med?
+### Vad måste jag ta med?
 
-Kort svar: ingenting :-). Du får tar med dig dina egna grejer på egen risk.
+Kort svar: ingenting :-). Du får ta med dig dina egna grejer på egen risk.
 
 - Mat och dryck: Richel fixar det för dig.
-   Vill du tar med din egna dryck och mat är det inget problem
-- Dator: vi har tillräckligt mycket datorer (sex, för att vara exact).
-   Om du riktigt vill använder din egna, är det okay,
-   men du är säkrare att har ingen skada på din dator när du
-   använder Makerspacets datorer (obs, aldrig har nåt hänt med
-   kursdatorer, men det behövs inte håller i evigheten)
-- Arduino: samma sak som datorer. Du får utställa dina Arduino projekter,
-   men vi kan aldrig vara säkert att dina grejer är trygg
+   Vill du ta med din egen dryck och mat är det inget problem
+- Dator: vi har tillräckligt många datorer (sex, för att vara exakt).
+   Om du verkligen vill använda din egen är det okej,
+   men det är säkrare för din dator om du
+   använder Makerspacets datorer (obs, det har aldrig hänt nåt med
+   kursdatorerna, men de behöver inte hålla i evighet)
+- Arduino: samma sak som med datorerna. Du får ställa ut dina Arduinoprojekt,
+   men vi kan aldrig garantera att dina grejer är säkra
 
 ![Redo för Kulturnatten](20240914_kulturnatten.jpg)
 

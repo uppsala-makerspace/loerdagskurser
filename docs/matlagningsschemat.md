@@ -11,13 +11,13 @@ tags:
 Vecka| Dag      |Vad
 -----|----------|-------------------------------------
 33   |2025-08-16|Sommarlov
-34   |2025-08-23| 1. Noodles
-35   |2025-08-30| 2. Noodles
+34   |2025-08-23| 1. Nudlar
+35   |2025-08-30| 2. Nudlar
 36   |2025-09-06| 3. Ägg
 37   |2025-09-13| 4. Kulturnatten
 38   |2025-09-20| 5. ?
-39   |2025-09-27| 6. Macroner och köttbullar
-40   |2025-10-04| 7. Macroner och korv
+39   |2025-09-27| 6. Makaroner och köttbullar
+40   |2025-10-04| 7. Makaroner och korv
 41   |2025-10-11| 8. Pannkakor
 42   |2025-10-18| 9. Ugnsmackor
 43   |2025-10-25|Höstlov

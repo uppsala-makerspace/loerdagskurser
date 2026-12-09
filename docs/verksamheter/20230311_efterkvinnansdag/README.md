@@ -3,7 +3,7 @@
 ![Logo Afterwomensday](uwc_25.png)
 
 This page is in both ![UK flag](uk_flag_24_x_16.png) [English](#english) (top)
-och på ![Swedish flag](sv_flag_23_x_16.png) [Svenska](#svenska) (nedåt)
+och på ![Swedish flag](sv_flag_23_x_16.png) [svenska](#svenska) (nedan)
 
 ## English
 
@@ -68,12 +68,13 @@ It will work :-)
 
 ![Swedish flag](sv_flag_23_x_16.png) Efterkvinnansdag
 
-* Målet: att undervisa programmering till kvinnor från Uppsala Women Coding ('UWC')
+* Målet: att lära ut programmering till kvinnor från Uppsala Women Coding ('UWC')
+   och få dem att känna sig välkomna
 * Vem: eleverna från Lördagskursen och kvinnor från Uppsala Women Coding ('UWC')
 * Var: Uppsala Makerspace, Ekeby Bruk 6M, 752 63 Uppsala
 * Kostnad: ingenting
 * Tiderna: samma schema som vanligt
-* När: Lördag 11:e Mars 2023 (den fösta lördag after [International Women's Day](https://en.wikipedia.org/wiki/International_Women%27s_Day), på den vanliga tider, se nedåt
+* När: Lördag 11 mars 2023 (den första lördagen efter [Internationella kvinnodagen](https://en.wikipedia.org/wiki/International_Women%27s_Day)), på de vanliga tiderna, se nedan
 
 När  |Vad
 -----|------------
@@ -83,38 +84,38 @@ När  |Vad
 11:15|Fortsättning
 12:00|Slut
 
-Den här acktivitet är en vanligt lektion,
-men med kvinnor från UWC som är extra elever.
-Eleverna undervisar och UWC kvinnorna äntligen får lära sig
-vilken coola grejer vi gör i vår kurs!
+Den här aktiviteten är en vanlig lektion,
+men med kvinnor från UWC som extra elever.
+Eleverna undervisar och UWC-kvinnorna får äntligen lära sig
+vilka coola grejer vi gör i vår kurs!
 
 ## Vanliga frågor
 
-### Jag pratar ej svenska. Är det OK?
+### Jag pratar inte svenska. Är det OK?
 
-Absolut, det är ingen fara alls! Kanske du vill läsa [the English of this webpage](#english) istället.
+Absolut, det är ingen fara alls! Du kanske vill läsa [den engelska versionen av sidan](#english) i stället.
 
 #### Är jag välkommen?
 
 Ja, om det finns lediga platser!
-Skicka ett mail till `rjcbilderbeek@gmail.com` för att säkra din plats :-)
+Skicka ett mejl till `rjcbilderbeek@gmail.com` för att säkra din plats :-)
 
 Det finns en gräns på 10 deltagare,
-på grund av säkerhetsföreskrifter (tänk: vid brand)
-av Uppsala Makerspace.
+på grund av Uppsala Makerspaces
+säkerhetsföreskrifter (tänk: vid brand).
 
 #### Vad ska vi göra?
 
-Du får din första lektion på Lördagskurserna ('Lördagskurserna')
+Du får din första lektion på Lördagskurserna
 på Uppsala Makerspace, för att se om du trivs där.
-På våra kurser är det vanligt att en befintlig student tar
-hand om dig. Observera att dessa elever är 12 år i genomsnitt.
-Fördelen med detta, för de flesta, är att det gör det
-upplevelsen lättare :-)
+På våra kurser är det vanligt att en befintlig elev tar
+hand om dig. Observera att dessa elever i genomsnitt är 12 år.
+Fördelen med detta, för de flesta, är att det gör
+upplevelsen mer avslappnad :-)
 
 Du kan välja mellan Arduino (elektronik och programmering),
 Blender (3D-modellering) och Processing (programmering, t.ex. för att göra spel).
-I slutet av evenemanget diskuterar vi om vi kan bilda ett lag för UWC-damerna.
+I slutet av evenemanget diskuterar vi om vi kan bilda ett lag för UWC-kvinnorna.
 
 #### Vad behöver jag ta med?
 

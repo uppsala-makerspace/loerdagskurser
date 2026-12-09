@@ -4,18 +4,18 @@
 
 När  |Besökare                           | Elever
 -----|-----------------------------------|-----------------------
-12:00|Dör öpnas [F]                      | Dör öpnas [C]
-12:01|Väntar med kaffe, te och kakor [F] | Förbereda presentation [C]
-12:45|Kollar på presentationer  [C]      | Ger presentationer  [C]
+12:00|Dörren öppnas [F]                  | Dörren öppnas [C]
+12:01|Väntar med kaffe, te och kakor [F] | Förbereder presentationer [C]
+12:45|Tittar på presentationer  [C]      | Håller presentationer  [C]
 13:15|Rast [C]                           | Rast  [C]
 13:30|Utvärdering med föräldrar [C]      | Anonym utvärdering [N]
 14:00|Slut                               | Slut
 
 * [C] Centralrummet
-* [F] Föräldrarhörnet
+* [F] Föräldrahörnet
 * [N] Någonstans i Makerspacet
 
-Tider är bara riklinjer, ofta slutar vi tidigare.
+Tiderna är bara riktlinjer, ofta slutar vi tidigare.
 
 ## Presentationsschema
 
@@ -32,7 +32,7 @@ Vem                       |Ålder|Team         |Vad
 [READY] Niko              |12   |Void/        |Superpong
 [READY] Herman och Leonid |13   |The Dependers|Dependent
 
-* Föraldrarlag: ?Alvin, Felix, Mohamed
+* Föräldralaget: ?Alvin, Felix, Mohamed
 * På semester: Ebbe
 
 ## Pictures

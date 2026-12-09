@@ -12,10 +12,10 @@ tags:
 
     [Lördagskurserna](https://uppsala-makerspace.github.io/loerdagskurser/)
     leds av [volontärer](README.md) i olika roller.
-    Entrévärd är en av den roller.
+    Entrévärd är en av dessa roller.
 
-    Uppgiften för en entrévärd är att välkomnar våra deltagare
-    och tar hand om administrationen kring deltagarna.
+    Entrévärdens uppgift är att välkomna våra deltagare
+    och ta hand om administrationen kring deltagarna.
 
 === "🇬🇧"
 
@@ -26,18 +26,18 @@ tags:
     The host has the task to welcome our participants and
     taking care of the administration around our participants.
 
-## 🇸🇪 Hur kan jag blir entrévärd? 🇬🇧 How can I become a host?
+## 🇸🇪 Hur kan jag bli entrévärd? 🇬🇧 How can I become a host?
 
 === "🇸🇪"
 
-    Med att säger detta till oss :-)
+    Genom att säga det till oss :-)
 
-    Bäst är att [kontakta kurs samordnaren](../kontakta_oss.md)
-    så att det finns gott om tid för all dina frågor och idéer.
+    Bäst är att [kontakta kurssamordnaren](../kontakta_oss.md)
+    så att det finns gott om tid för alla dina frågor och idéer.
 
-    Annars är det att dyka upp under Lördagskurserna
-    och, när våra gäster har tagits hand om,
-    snacka med den dåvarande värd.
+    Annars kan du dyka upp en lördag under Lördagskurserna
+    och, när våra gäster har tagits om hand,
+    prata med entrévärden som är där.
 
 === "🇬🇧"
 

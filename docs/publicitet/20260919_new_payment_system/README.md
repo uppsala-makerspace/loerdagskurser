@@ -45,7 +45,7 @@ Två gånger om året tar Lördagskurserna ut en kursavgift på 300 kr
   (du behöver inte ange någon anledning), så är ni (än mer) välkomna
   att delta i lördagskurserna :-)
 
-Kursavgiften för Lördagskurserna kan nu betalas i webbshoppen
+Kursavgiften för Lördagskurserna kan nu betalas i webbutiken
 i appen Uppsala Makerspace.
 
 Appen är tydlig, men om det behövs finns ytterligare hjälp att få på

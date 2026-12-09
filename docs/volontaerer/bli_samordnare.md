@@ -11,10 +11,10 @@ tags:
 
     [Lördagskurserna](https://uppsala-makerspace.github.io/loerdagskurser/)
     leds av [volontärer](README.md) i olika roller.
-    Samordnare är en av den roller.
+    Samordnare är en av dessa roller.
 
-    Uppgiften för en samordnare är att säkerställer att alla kurser
-    kan löpa smidigt och är slutansvarig.
+    Samordnarens uppgift är att säkerställa att alla kurser
+    kan löpa smidigt, och samordnaren har det yttersta ansvaret.
 
 === "🇬🇧"
 
@@ -25,14 +25,14 @@ tags:
     The course coordinator has the task to ensure all courses can run smoothly
     and is end responsible.
 
-## 🇸🇪 Hur kan jag blir samordnare? 🇬🇧 How can I become a course coordinator?
+## 🇸🇪 Hur kan jag bli samordnare? 🇬🇧 How can I become a course coordinator?
 
 === "🇸🇪"
 
-    Med att säger detta till oss :-)
+    Genom att säga det till oss :-)
 
-    Bäst är att [kontakta kurs samordnaren](../kontakta_oss.md)
-    så att det finns gott om tid för all dina frågor och idéer.
+    Bäst är att [kontakta kurssamordnaren](../kontakta_oss.md)
+    så att det finns gott om tid för alla dina frågor och idéer.
 
 === "🇬🇧"
 

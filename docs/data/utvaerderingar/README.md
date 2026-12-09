@@ -10,7 +10,7 @@
     The Saturday course have an evaluation after each final presentation.
     Here you can read the results
 
-Dag       |Resultater
+Dag       |Resultat
 ----------|--------------------------------
 2021-12-11|[2021-12-11](20211211/README.md)
 2022-05-28|[2022-05-28](20220528/README.md)

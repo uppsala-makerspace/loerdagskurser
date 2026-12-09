@@ -1,16 +1,16 @@
 # Efterfarsdag
 
-* Målet: att undervisa programmering till fäder
+* Målet: att lära ut programmering till fäder
 * Vem: eleverna från Programmeringskursen och
-  fäder (dws far, farfar, morfar, osv)
+  fäder (dvs. far, farfar, morfar osv.)
 * Var: Uppsala Makerspace
 * Kostnad: ingenting
 * Tiderna: samma schema som vanligt
-* När: Lördag 15:e November 2024, på den vanliga tider, se nedåt
+* När: Lördag 15 november 2024, på de vanliga tiderna, se nedan
 
 ## Arduino och Blender
 
-Den här är kurstider om dit barn följer Arduino- eller Blenderkursen:
+Det här är kurstiderna om ditt barn går Arduino- eller Blenderkursen:
 
 När  |Vad
 -----|------------
@@ -22,7 +22,7 @@ När  |Vad
 
 ## Processing
 
-Den här är kurstider om dit barn följer Processingkursen:
+Det här är kurstiderna om ditt barn går Processingkursen:
 
 När  |Vad
 -----|------------
@@ -32,45 +32,45 @@ När  |Vad
 13:15|Fortsättning
 14:00|Slut
 
-Den här acktivitet är en vanligt lektion,
-men med fäder som är extra elever.
-Eleverna undervisar och fädrar äntligen får lära sig
-vilken coola grejer vi gör i vår kurs!
-Självklart, fäder behöver (alcoholfri) öl och donuts, så den finns :-)
+Den här aktiviteten är en vanlig lektion,
+men med fäder som extra elever.
+Eleverna undervisar och fäderna får äntligen lära sig
+vilka coola grejer vi gör i vår kurs!
+Självklart behöver fäder (alkoholfri) öl och donuts, så det finns :-)
 
 ## Vanliga frågor
 
-### Min far vet redan allt. Får jag tar honom?
+### Min far kan redan allt. Får jag ta med honom?
 
-Målet är att undervisa programmering till fäder.
-Om din far redan vet allt, vore det bättre att fråga
-en andra far. Men, om du vill, din far är välkommen!
+Målet är att lära ut programmering till fäder.
+Om din far redan kan allt vore det bättre att fråga
+en annan far. Men om du vill är din far välkommen!
 
-### Jag vil tar nån som är inte en far. Fåg jar tar honom?
+### Jag vill ta med nån som inte är en far. Får jag ta med hen?
 
-Japp, om du gör det hemligt :-)
+Japp, om du håller det hemligt :-)
 
-### Jag vil tar fler fädrar. Är det okej?
+### Jag vill ta med flera fäder. Är det okej?
 
 Om du undervisar alla: ja!
 
-## Brevet till fädrar
+## Brevet till fäderna
 
-Kära pappa/morfar/farfar/onkel/moster/faster/orelatarede fader,
+Kära pappa/morfar/farfar/farbror/morbror/moster/faster/icke-släkt fadersgestalt,
 
-Grattis på Farsdag! Och vilken lyckansost du är!
+Grattis på fars dag! Och vilken lyckost du är!
 
-Den här brevet är en biljett för att få undervising av mig i
-mit Lördagskurs lördag den 18:e November
+Det här brevet är en biljett för att få undervisning av mig i
+min lördagskurs lördag den 18 november
 
-Jag förstår att det är en svårt moment!
+Jag förstår att det är ett svårt moment!
 Därför finns det alkoholfri öl och donuts för dig.
 Det blir en fin dag!
 
-Adjöken, din
-dotter/son/sonson/sondotter/morson/mordotter/orelaterade dotter/orelaterade son
+Hej då, din
+dotter/son/sonson/sondotter/morson/mordotter/icke-släkt dotter/icke-släkt son
 
-## Noterna
+## Anteckningar
 
 Year|Number of learners|Number of fathers|Number of donuts needed|Number of beers needed
 ----|------------------|-----------------|-----------------------|----------------------

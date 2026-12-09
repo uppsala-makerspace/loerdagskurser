@@ -4,18 +4,18 @@
 
 När  |Besökare                           | Elever
 -----|-----------------------------------|-----------------------
-10:00|Dör öpnas [F]                      | Dör öpnas [C]
-10:01|Väntar med kaffe, te och kakor [F] | Förbereda presentation [C]
-10:45|Kollar på presentationer  [C]      | Ger presentationer  [C]
+10:00|Dörren öppnas [F]                  | Dörren öppnas [C]
+10:01|Väntar med kaffe, te och kakor [F] | Förbereder presentationer [C]
+10:45|Tittar på presentationer  [C]      | Håller presentationer  [C]
 11:15|Rast [C]                           | Rast  [C]
 11:30|Utvärdering med föräldrar [C]      | Anonym utvärdering [N]
 12:00|Slut                               | Slut
 
 * [C] Centralrummet
-* [F] Föräldrarhörnet
+* [F] Föräldrahörnet
 * [N] Någonstans i Makerspacet
 
-Tider är bara riklinjer, ofta slutar vi tidigare.
+Tiderna är bara riktlinjer, ofta slutar vi tidigare.
 
 ## Presentationsschema
 
@@ -37,7 +37,7 @@ Vide                   |12           |Blender: Toy collection
 Erik                   |13           |Mjolnir
 Daniel M               |10           |Arduino: Cirkel (Processing + Arduino)
 
-* Föraldrarvårdslag: Alex, David L, Dennis, Giovanni
+* Föräldravårdslaget: Alex, David L, Dennis, Giovanni
 * På semester: -
 
 ## Notes from previous times

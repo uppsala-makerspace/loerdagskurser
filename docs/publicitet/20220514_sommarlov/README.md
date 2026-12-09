@@ -8,7 +8,7 @@ När                     |Vad                          | Klockan     | Var
 2022-06-11 - 2022-08-13 | Minecraft Quest             | 10:00-12:00 | Online eller UMS
 2022-06-11 - 2022-08-13 | Arduinokurs                 | 12:30-14:30 | UMS
 2022-07-22              | Pi-approximationsdagen      | 7:22-8:22   | Uppsala Slott
-2022-08-20 - 2022-12-?? | programmingkurs fortsätter  | 10:00-12:00 | Online eller UMS
+2022-08-20 - 2022-12-?? | Programmering fortsätter    | 10:00-12:00 | Online eller UMS
 2022-06-20 - 2022-12-?? | Arduinokurs fortsätter      | 10:00-12:00 | UMS
 2022-09-10              | Kulturnatten                | 11:00-21:00 | Stadsbiblioteket
 
@@ -16,118 +16,118 @@ När                     |Vad                          | Klockan     | Var
 
 ### 2022-05-22 12:00-18:00: Hackathon @ UMS
 
-* Dörr öppet: 12:00, början: 12:15
-* Vem: eleverna Programmeringskursen
+* Dörren öppnas: 12:00, start: 12:15
+* Vem: eleverna i Programmeringskursen
 * Mer information: `https://github.com/richelbilderbeek/programmeringskurs_foer_ungdomar`
 
-För eleverna från Programmeringskursen är den en extra dag att andå
-förbättra programmet för Slutpresentation.
-Vi programmerar mycket, men också har rast och pizza.
-Aktivitätet är gratis och hos UMS.
+För eleverna i Programmeringskursen är det en extra dag för att
+förbättra programmen inför slutpresentationen.
+Vi programmerar mycket, men har också rast och äter pizza.
+Aktiviteten är gratis och äger rum på UMS.
 
 ### 2022-05-28 10:00-12:00: Slutpresentation @ UMS
 
-* Dörr öppet: 10:00, början: 10:15
-* Vem: varje en
+* Dörren öppnas: 10:00, start: 10:15
+* Vem: alla
 * Mer information: `https://github.com/richelbilderbeek/programmeringskurs_foer_ungdomar`
 
-Eleverna från Programmeringskursen visar deras mästervärker
-till varje en! Vi tar bra hand om gästerna till presentationen
-börjar! Efter det finns det en unvärdering.
+Eleverna i Programmeringskursen visar sina mästerverk
+för alla! Vi tar väl hand om gästerna tills presentationen
+börjar! Efter det blir det en utvärdering.
 
 ### 2022-06-04 10:00-12:00: Eftermorsdag @ UMS
 
-* Dörr öppet: 10:00, början: 10:15
-* Vem: moderna och eleverna programmeringskurs
+* Dörren öppnas: 10:00, start: 10:15
+* Vem: mödrar och eleverna i Programmeringskursen
 * Mer information: `https://github.com/richelbilderbeek/programmeringskurs_foer_ungdomar`
 
-Den dag här är sista lektion från terminen av Programmeringskursen
-och är en bra moment för våra eleverna att ta mor/farmor/mormor
-till våra kurs för att undervisa programmering till dem!
-Självklart finns det te och chocklad för kvinnorna :-)
+Den här dagen är terminens sista lektion i Programmeringskursen
+och ett bra tillfälle för våra elever att ta med mamma/farmor/mormor
+till vår kurs för att lära dem att programmera!
+Självklart finns det te och choklad för damerna :-)
 
 ### 2022-06-11 till 2022-08-13 11:00-12:00: Minecraft Quest @ UMS eller online
 
-* Server och dörr öppet: 11:00, början: 11:15
+* Servern och dörren öppnas: 11:00, start: 11:15
 * Vem: ungdomar
 * Mer information: <https://github.com/djog/minecraft_quest>
 
-Istället av Programmeringskurs, finns det Minecraft Quest: en teamsport
-i världen av Minecraft (Java Edition). Joina Svensk laget, jobba bra
-tillsammans och krossa det Nederlandskt lag!
-Den aktivität är online, men du är välkomna att vara online hos UMS också.
+I stället för Programmeringskursen finns det Minecraft Quest: en lagsport
+i Minecrafts värld (Java Edition). Gå med i det svenska laget, samarbeta
+och krossa det nederländska laget!
+Aktiviteten är online, men du är också välkommen att vara online på UMS.
 
 ### 2022-06-11 till 2022-08-13 12:30-14:30: Arduinokurs @ UMS
 
-* Dörr öppet: 12:30, början: 12:45
-* Vem: varje en från 8 år yng
+* Dörren öppnas: 12:30, start: 12:45
+* Vem: alla från 8 år och uppåt
 * Mer information: <https://github.com/richelbilderbeek/arduinokurs>
 
-I sommarlov börjar vi informellt med Arduinokursen som startar
-20:e augusti på riktigt (ser där). Vuxen och ungdomar från 8 år yng
-är välkommna at lära sig Arduino. Med Arduino kan du bygga och programmera
-din egna elektronisk maskin.
+Under sommarlovet börjar vi informellt med Arduinokursen, som startar
+på riktigt den 20 augusti (se nedan). Vuxna och ungdomar från 8 år och uppåt
+är välkomna att lära sig Arduino. Med Arduino kan du bygga och programmera
+din egen elektroniska maskin.
 
 ### 2022-07-22 7:22-8:22: Pi-approximationsdagen @ Uppsala Slott
 
-* Början: 7:22
-* Vem: varje en
+* Start: 7:22
+* Vem: alla
 * Mer information: <https://github.com/richelbilderbeek/pi_approximation_day>
 
-Pi-approximationsdagen är en fest som är firat i helt universum.
-I morgon klockan 7:22 ska vi approximera pi med gatukridorna (rekordet
-är 628 siffror!). Varje person är välkommen att hjälpa med på den
-galen aktivität här. Richel bringer kaffe för föräldrarna.
+Pi-approximationsdagen är en högtid som firas i hela universum.
+I morgon klockan 7:22 ska vi approximera pi med gatukritor (rekordet
+är 628 decimaler!). Alla är välkomna att hjälpa till med den här
+galna aktiviteten. Richel tar med kaffe till föräldrarna.
 
 ### 2022-08-20 till 2022-12-? 10:00-12:00: Programmeringskurs @ UMS
 
-* Dörr öppet: 10:00, början: 10:15
-* Vem: varje en från 8 år yng
+* Dörren öppnas: 10:00, start: 10:15
+* Vem: alla från 8 år och uppåt
 * Mer information: `https://github.com/richelbilderbeek/programmeringskurs_foer_ungdomar`
 
-Den Programmeringskurs försätter, för ungdomer men också för vuxen.
-Vi lära oss at programmera i Processing (en Java dialekt) och
-undervisa varann att göra det. Har du visat dig duktigt kann du
-joina våra internationelt team, som kallas Team UFO.
+Programmeringskursen fortsätter, för ungdomar men också för vuxna.
+Vi lär oss att programmera i Processing (en Java-dialekt) och
+lär varandra att göra det. Har du visat dig duktig kan du
+gå med i vårt internationella lag, som heter Team UFO.
 
 ### 2022-08-20 till 2022-12-? 10:00-12:00: Arduinokurs @ UMS
 
-* Dörr öppet: 10:00, början: 10:15
-* Vem: varje en från 8 år yng
+* Dörren öppnas: 10:00, start: 10:15
+* Vem: alla från 8 år och uppåt
 * Mer information: <https://github.com/richelbilderbeek/arduinokurs>
 
-På samma tid som Programmeringskurs börjar Arduinokursen,
-för båda undomer och vuxen.
-Vi lära oss at bygga elschemator, programmera med Arduino (en C++ dialekt) och
-undervisa varann att göra det.
+Samtidigt som Programmeringskursen börjar Arduinokursen,
+för både ungdomar och vuxna.
+Vi lär oss att bygga elscheman, programmera med Arduino (en C++-dialekt) och
+lär varandra att göra det.
 
 ### 2022-09-10 11:00-21:00: Kulturnatten @ Stadsbiblioteket
 
-* Dörr öppet: 10:00, början: 11:00
-* Vem: varje en som vill hjälpa med
+* Dörren öppnas: 10:00, start: 11:00
+* Vem: alla som vill hjälpa till
 * Mer information: `https://github.com/richelbilderbeek/programmeringskurs_foer_ungdomar`
 
-Kulturnatten är en viktigt evenemang våra elverna from Programmeringskurs
-och Arduinokurs ska undervisa den (5000 i totalt!) besökare från
-Stadsbiblioteket den första steg in elektronik- och programmeringslandet.
-Varje elev är vällkommna att hjälpa med för en, två eller fler timmar.
-Om du hjälper med ska du få en Uppsala Makerspace T-shirt
-så du visar dig andå duktigare :-)
+Kulturnatten är ett viktigt evenemang där våra elever från Programmeringskursen
+och Arduinokursen ska hjälpa Stadsbibliotekets besökare (5000 totalt!)
+att ta sina första steg in i elektronikens och programmeringens värld.
+Alla elever är välkomna att hjälpa till i en, två eller fler timmar.
+Om du hjälper till får du en Uppsala Makerspace-T-shirt,
+så att du ser ännu duktigare ut :-)
 
 ### 2022-05-18 till 2022-12-?? 16:00-19:00: Programmeringslag @ UMS
 
-* Beställar pizza: 16:00, dörr öppet: 17:00, början: 17:15
-* Vem: varje en från 13 år yng
+* Vi beställer pizza: 16:00, dörren öppnas: 17:00, start: 17:15
+* Vem: alla från 13 år och uppåt
 * Mer information: <https://github.com/tresinformal/game>
 
-'tresinformal' är en internationel och
-informelt programmingslag varav den medlemmar skapar
-en datorspel i C++. Den 10+ medlemmar med ålder 13 till 45
-använder Discord för att prata med varann.
-Där undervisar vi varann (inget problem om du inte
-kan programmerar!), programmerar alltid i
-en par (som kallades 'Pair Programming'), reviewar våra kod, osv.
-Du kan vara med online, IRL in Groningen (Nederländerna) och i
-våra Makerspace.
+'tresinformal' är ett internationellt och
+informellt programmeringslag vars medlemmar skapar
+ett datorspel i C++. De 10+ medlemmarna i åldrarna 13 till 45
+använder Discord för att prata med varandra.
+Där lär vi varandra (inget problem om du inte
+kan programmera!), programmerar alltid
+i par (så kallad 'Pair Programming'), granskar varandras kod osv.
+Du kan vara med online, IRL i Groningen (Nederländerna) eller i
+vårt Makerspace.
 
-Det är osäkert om tresinformal ska tar en Sommarlov.
+Det är osäkert om tresinformal tar sommarlov.

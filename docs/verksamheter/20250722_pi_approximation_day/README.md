@@ -1,24 +1,24 @@
-# 2025-07-22 Pi Approximations Dag
+# 2025-07-22 Pi-approximationsdagen
 
 ![Pi Approxination Day in 2021](2021_4.jpg)
 
-=== "🇸🇪 Pi Approximations Dag"
+=== "🇸🇪 Pi-approximationsdagen"
 
-    Pi Approximation Day är en internationel firande
-    för att uppskattar talet pi,
-    eller mer exakt: dess beräkning ('approximation').
-    I dag kommer vi att beräkna pi ungefär på flera tokiga sätt,
-    ett som involverar pizza
-    (japp, det kommer att finnas tid att äta det också :-)).
+    Pi Approximation Day är en internationell högtid
+    för att uppmärksamma talet pi,
+    eller mer exakt: hur man beräknar det ('approximerar').
+    Den här dagen kommer vi att beräkna pi ungefärligt på flera tokiga sätt,
+    varav ett involverar pizza
+    (japp, det kommer att finnas tid att äta den också :-)).
 
     - Mål: att approximera pi på flera tokiga sätt
-    - Datum: På Pi Approximations Dag, som är den 22:e juli 2025
-    - Tid: 18:15-20:00, dörren öppnar kl. 18:00
-    - Registrering: behövs inte, bara dyker upp :-)
-    - Kostnader: gratis
+    - Datum: på Pi-approximationsdagen, som är den 22 juli 2025
+    - Tid: 18.15-20.00, dörren öppnar kl. 18.00
+    - Anmälan: behövs inte, kom bara förbi :-)
+    - Kostnad: gratis
     - Ålder: 6+
-    - Övriga: det kommer att finnas pizza!
-    - [Exempel på tidigare Pi Approximations Dagar](https://richelbilderbeek.github.io/pi_approximation_day/)
+    - Övrigt: det kommer att finnas pizza!
+    - [Exempel på tidigare Pi-approximationsdagar](https://richelbilderbeek.github.io/pi_approximation_day/)
 
 === "🇬🇧 Pi Approximation Day"
 
@@ -51,10 +51,10 @@
 
     Publicity texts:
 
-    🇸🇪 Imorgon/tisdag 18.15-20.00 kommer vi att fira Pi Approximations Dag
+    🇸🇪 I morgon/tisdag 18.15-20.00 kommer vi att fira Pi-approximationsdagen
     på Uppsala Makerspace.
-    Den är lämplig för alla som är minst sex år gammal
-    och uppskattar numret pi och/eller njuter av pizza.
+    Den passar alla som är minst sex år gamla
+    och uppskattar talet pi och/eller tycker om pizza.
     [Mer information](https://uppsala-makerspace.github.io/loerdagskurser/verksamheter/20250722_pi_approximation_day/)
 
     🇬🇧 Tomorrow/Tuesday 18:15-20:00 we will celebrate Pi Approximation Day

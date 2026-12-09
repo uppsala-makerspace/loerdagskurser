@@ -18,20 +18,20 @@
 
 === "🇸🇪"
 
-    En [exampel film som är helt skapad i Blender](https://en.wikipedia.org/wiki/Plum%C3%ADferos)
+    Ett [exempel på en film som är helt skapad i Blender](https://en.wikipedia.org/wiki/Plum%C3%ADferos)
 
 === "🇬🇧"
 
-    En [exampel film som är helt skapad i Blender](https://en.wikipedia.org/wiki/Plum%C3%ADferos)
+    An [example of a movie created entirely in Blender](https://en.wikipedia.org/wiki/Plum%C3%ADferos)
 
 
 === "🇸🇪"
 
-    Blender är ett öppet programm för att skapa 3D modeller.
-    3D modellerna används för [3D skrivningskursen](om_3d_skrivningskursen.md)
+    Under kursen lär vi oss att skapa 3D-modeller i Blender.
+    Modellerna kan vi använda i [3D-skrivningskursen](om_3d_skrivningskursen.md)
     eller för att skapa filmer.
 
-    Blenderkursen använder kursmaterialet
+    Kursen använder det (endast svenska!) kursmaterialet
     [Grundkurs i Blender](https://github.com/richelbilderbeek/grundkurs_i_blender)
 
 === "🇬🇧"
@@ -47,7 +47,7 @@
 
 === "🇸🇪"
 
-    En [Lördagskurserna slutpresentation som använder Blender](https://uppsala-makerspace.github.io/loerdagskurser/verksamheter/20241207_slutpresentation/)
+    En [slutpresentation på Lördagskurserna med Blender](https://uppsala-makerspace.github.io/loerdagskurser/verksamheter/20241207_slutpresentation/)
 
 === "🇬🇧"
 

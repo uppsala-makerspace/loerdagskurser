@@ -36,7 +36,7 @@ Kulturnatten
 (10-09-2022)
 
 * 11:00-21:00
-   @ Stadbibliotek
+   @ Stadsbiblioteket
 * 14:00-20:00
    @ Makerspace
 

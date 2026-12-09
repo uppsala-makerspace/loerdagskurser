@@ -1,33 +1,33 @@
 # 20220924_debugging
 
-10 minuter presentation för Extratimme eleverna.
+10 minuters presentation för eleverna på extratimmen.
 
 ## Debugging
 
 - Vad: att ta bort fel vi har skrivit
 - Varför:
-    - vi ska behöver debugging
-    - 80% av tid du programmerar är debugging:
+    - vi kommer att behöva debugging
+    - 80% av tiden du programmerar är debugging:
       att lära sig debugging gör dig effektivare
 
 ## Problemet
 
-- Problemet: 'Jag har en bug'
-   `&&` buggen är i en funktion som är långt/complicerade/otestade
-- Fin: 'Jag har en bug'
-   `&&` buggen är i en funktion som är kort/enkelt/otestade
+- Problemet: 'Jag har en bugg'
+   `&&` buggen är i en funktion som är lång/komplicerad/otestad
+- Bra: 'Jag har en bugg'
+   `&&` buggen är i en funktion som är kort/enkel/testad
 
-Där är redan lösning!
+Där är redan lösningen!
 
 ## Lösning
 
-- förkörtning
-- förenkeling
-- testning/göra ett fuktion att testas
+- förkortning
+- förenkling
+- testning/göra en funktion testbar
 
 ## Casus
 
-- I Processing, men likadant än Arduino också
+- I Processing, men likadant i Arduino också
 
 ```processing
 //Made by The Lift
@@ -113,13 +113,13 @@ String numeral_generate(int Input, String[] Generated, int Pointer,int Value,Str
 
 ## Vad är målet?
 
-Den här funktion skulle funkar:
+Den här funktionen ska fungera:
 
 ```processing
 String rumeral(int Input);
 ```
 
-Den här funktion är bara en hjälpare:
+Den här funktionen är bara en hjälpfunktion:
 
 ```processing
 String numeral_generate(int Input, String[] Generated, int Pointer,int Value,String[] Numerals){
@@ -158,7 +158,7 @@ void setup()
 
 Funkar!
 
-## Hitta bugs
+## Hitta buggar
 
 ```processing
 void setup()
@@ -169,23 +169,23 @@ void setup()
 }
 ```
 
-## Vad har vi just gjört?
+## Vad har vi just gjort?
 
-- Vi kann nu testa kod
-- Vi har visat ett problem (och vi kan visar fler problem i framtiden)
-- Programmerare kann nu vidare!
+- Vi kan nu testa kod
+- Vi har visat ett problem (och vi kan visa fler problem i framtiden)
+- Programmeraren kan nu gå vidare!
 
-## Värför är det viktigt?
+## Varför är det viktigt?
 
-- Programmerare är nu övertygad att hen ha en bug
-- Programmerare kan nu reproducerar sin bug
-- Programmerare kan nu visar sin bug till någon
-- Programmerare kann nu schicka sin problem någonstans annat, t.ex. Stack Overflow
+- Programmeraren är nu övertygad om att hen har en bugg
+- Programmeraren kan nu reproducera sin bugg
+- Programmeraren kan nu visa sin bugg för någon
+- Programmeraren kan nu skicka sitt problem någon annanstans, t.ex. Stack Overflow
 
-'Test-Driven Development' är en väg att ökar programmer systematiskt
-och med litare debugging.
+'Test-Driven Development' är ett sätt att utöka program systematiskt
+och med mindre debugging.
 
-- Tests är del av programmet!
+- Tester är en del av programmet!
 
 ## Förenkling
 

@@ -1,11 +1,11 @@
-# Slutpresentation och utvärderig
+# Slutpresentation och utvärdering
 
 ![Image of earlier presentation](IMG_3005.JPEG)
 
-* Vad: Slutpresentation och utvärderig
-* När: Lördag 18:e Maj 2024
-* Målet: att elever får visar deras mästarevärk
-* Vem: varje en
+* Vad: Slutpresentation och utvärdering
+* När: Lördag 18 maj 2024
+* Målet: att eleverna får visa sina mästerverk
+* Vem: alla
 * Var: Uppsala Makerspace
 * Kostnad: ingenting
 * Tiderna: kurstider som vanligt

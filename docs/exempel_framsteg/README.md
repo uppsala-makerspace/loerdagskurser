@@ -1,16 +1,16 @@
 # 🇸🇪 Exempel på elevernas framsteg 🇬🇧 Examples of learners' progression
 
-![Exempel program](Kerstkaart2017.png)
+![Exempelprogram](Kerstkaart2017.png)
 
 === "🇸🇪"
 
-    Exempel av en julkort
+    Exempel på ett julkort, skapat av alla närvarande elever.
 
     Koordinaterna är:
 
-    - `(0, 0): fyrkanten på toppen-höger
-    - `(1, 0): ett fyrkant åt höger av fyrkanten på toppen-höger
-    - `(0, 1): ett fyrkant nedåt av fyrkanten på toppen-höger
+    - `(0, 0): rutan högst upp till vänster
+    - `(1, 0): en ruta till höger om rutan högst upp till vänster
+    - `(0, 1): en ruta nedanför rutan högst upp till vänster
 
 === "🇬🇧"
 
@@ -32,7 +32,7 @@
 
     Simple works of art, e.g `(1, 0)` and `(1, 1)`
 
-![Exempel program](Judith20181108.png)
+![Exempelprogram](Judith20181108.png)
 
 ## 🇸🇪 11 år 🇬🇧 11 year)
 
@@ -46,9 +46,9 @@
     - more complex works of art, e.g `(2, 0)` and `(2, 1)`
     - re-create simple games
 
-![Exempel program](Mohammad20180902.png)
+![Exempelprogram](Mohammad20180902.png)
 
-![Exempel program](Jasper20181102_1.png)
+![Exempelprogram](Jasper20181102_1.png)
 
 ## 🇸🇪 14 år 🇬🇧 14 year)
 
@@ -62,6 +62,6 @@
     - beauty in works of art, e.g `(1, 2)`
     - complex games with own ideas
 
-![Exempel program](team_ufo_1.png)
+![Exempelprogram](team_ufo_1.png)
 
-![Exempel program](team_ufo_2.png)
+![Exempelprogram](team_ufo_2.png)

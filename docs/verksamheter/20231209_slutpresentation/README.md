@@ -1,31 +1,31 @@
-# Slutpresentation och utvärderig
+# Slutpresentation och utvärdering
 
 ![En tidigare slutpresentation](../../verksamheter/20230527_slutpresentation/IMG_9858.jpg)
 
 > En tidigare slutpresentation
 
-* Vad: Slutpresentation och utvärderig
-* När: Lördag 9:e December 2023
-* Målet: att elever får visar deras mästarevärk
-* Vem: varje en
+* Vad: Slutpresentation och utvärdering
+* När: Lördag 9 december 2023
+* Målet: att eleverna får visa sina mästerverk
+* Vem: alla
 * Var: [Uppsala Stadsbibliotek](https://bibliotekuppsala.se/web/arena/stadsbiblioteket), Svartbäcksgatan 17, 753 75 Uppsala
 * Kostnad: ingenting
 * Tiderna: 11.00-13.00
 
 När  |Besökare                           | Elever
 -----|-----------------------------------|-----------------------
-11:00|Dör öpnas [G]                      | Dör öpnas [M]
-11:01|Väntar med kaffe, te och kakor [G] | Förbereda presentation [M]
-11:30|Kollar på presentationer  [M]      | Ger presentationer  [M]
+11:00|Dörren öppnas [G]                  | Dörren öppnas [M]
+11:01|Väntar med kaffe, te och kakor [G] | Förbereder presentationer [M]
+11:30|Tittar på presentationer  [M]      | Håller presentationer  [M]
 12:00|Rast [M]                           | Rast  [M]
 12:15|Utvärdering med föräldrar [M]      | Anonym utvärdering [B]
 13:00|Slut                               | Slut
 
-* [G] Grupprum brevid Mallassal
+* [G] Grupprum bredvid Mallassal
 * [M] Mallassal
 * [B] Biblioteket
 
-Tider är bara riklinjer, ofta slutar vi tidigare.
+Tiderna är bara riktlinjer, ofta slutar vi tidigare.
 
 ![Kartan Stadsbiblioteket](usb.png)
 
@@ -47,14 +47,14 @@ Teo                   |12   |P   |Pizza
 WALL-E 38             |11   |ABP |WALL-E 38
 Team Smile.exe.co TM  |11   |B   |Battle Island
 Team Smile.exe.co TM  |.    |B   |Davidsgoofyahhtree
-Felipe och Pablo's lag|11   |P   |Studsar
-Isaac's lag mkn       |11   |P   |Halcony Infynity
+Felipes och Pablos lag|11   |P   |Studsar
+Isaacs lag mkn        |11   |P   |Halcony Infynity
 UFO                   |13   |P   |UFO 2D2
 
 * WALL-E 38: David L, Emil, Vidar
 * Team Smile.exe.co TM: Daniel H, David H, Felix
-* Isaac's lag med konsigt namn: Felipe, Isaac, Pablo
-* Felipe och Pablo's lag: Felipe, Pablo
+* Isaacs lag med konstigt namn: Felipe, Isaac, Pablo
+* Felipes och Pablos lag: Felipe, Pablo
 
 ## Preparation
 

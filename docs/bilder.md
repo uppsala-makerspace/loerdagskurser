@@ -1,4 +1,4 @@
 # Bilder
 
-Kolla på [tidigare veckoschema](tidigare_veckoschemar.md) för att
+Kolla på [tidigare veckoscheman](tidigare_veckoschemar.md) för att
 hitta våra bilder.

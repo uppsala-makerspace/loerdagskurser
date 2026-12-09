@@ -16,13 +16,13 @@ Ekeby Bruk 6M
 
 === "🇸🇪"
 
-    Ekeby Bruk är 2 kilometer sydväst av Uppsala centrum:
+    Ekeby Bruk är 2 kilometer sydväst om Uppsala centrum:
 
 === "🇬🇧"
 
     Ekeby Bruk is 2 kilometer southwest of the Uppsala city center:
 
-![Blan av Uppsala](ekeby_bruk_in_uppsala_annotated.png)
+![Karta över Uppsala](ekeby_bruk_in_uppsala_annotated.png)
 
 === "🇸🇪"
 
@@ -32,14 +32,14 @@ Ekeby Bruk 6M
 
     The Makerspace is close to the parking lot:
 
-![Plan av Ekeby Bruk](ekeby_bruk_annotated.png)
+![Karta över Ekeby Bruk](ekeby_bruk_annotated.png)
 
 === "🇸🇪"
 
-    Där kann du ringa på dörren eller knacka på fönstret:
+    Där kan du ringa på dörrklockan eller knacka på fönstret:
 
 === "🇬🇧"
 
     Here you can ring the bell or knock on the window:
 
-![Dörren av Uppsala Makerspace från utesida](uppsala_makerspace_outside_annotated.jpg)
+![Uppsala Makerspaces dörr från utsidan](uppsala_makerspace_outside_annotated.jpg)

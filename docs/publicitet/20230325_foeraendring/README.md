@@ -2,12 +2,12 @@
 
 När  |Processing         |Arduino och Blender
 -----|-------------------|-----------------------------------
- 9:00|Förberedning       |.
-10:00|Dörr öppnas        |.
+ 9:00|Förberedelse       |.
+10:00|Dörren öppnas      |.
 10:15|Början             |.
 11:00|Rast               |.
 11:15|Fortsättning       |.
-12:00|Slut/rast          |Dörr öppnas
+12:00|Slut/rast          |Dörren öppnas
 12:15|Extratimme         |Början
 13:00|Slut               |Rast
 13:15|.                  |Fortsättning
@@ -23,7 +23,7 @@ Kursen har för många elever och måste därför delas upp (pga lokal).
 
 ### Vad är syftet med den här förfrågan?
 
-För att bestämma när vilka kurser ska gå.
+För att bestämma när de olika kurserna ska gå.
 
 ### Vilken tidsplan finns?
 
@@ -34,8 +34,8 @@ Datum     |Vad
 2023-03-11|Skicka ut den här blanketten
 2023-03-18|Insamling av blanketter
 2023-03-25|Skicka ut resultatet
-2023-04-01|Ej kurs, Påsklov
-2023-04-08|Ej kurs, Påskafton
+2023-04-01|Ej kurs, påsklov
+2023-04-08|Ej kurs, påskafton
 2023-04-15|Början av nytt kursschema
 
 ### Vad förutspår Richèl?

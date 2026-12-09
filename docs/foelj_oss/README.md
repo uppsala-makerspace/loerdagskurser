@@ -2,7 +2,7 @@
 
 === "🇸🇪"
 
-    För att bli informerad, följ oss här:
+    För att hålla dig informerad, följ oss här:
 
 === "🇬🇧"
 
@@ -15,7 +15,7 @@ Logo                                           |Link
 
 === "🇸🇪"
 
-    För att [kontakta oss](../kontakta_oss.md)
+    Se [hur du kontaktar oss](../kontakta_oss.md).
 
 === "🇬🇧"
 

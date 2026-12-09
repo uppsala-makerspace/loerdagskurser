@@ -8,12 +8,12 @@ tags:
 
 # Årschema
 
-Detta är det övergripande schemat. Ser veckoschema för detaljerna.
+Detta är det övergripande schemat. Se [veckoschemat](veckoschemat.md) för detaljerna.
 
 När      |Vad
 ---------|----------------------------
-Januari  |Kursen 1:e termin
+Januari  |Kursen, termin 1
 Juli     |Presentation och utvärdering
 Augusti  |Sommarlov
-September|Kursen 2:e termin
+September|Kursen, termin 2
 December |Presentation och utvärdering

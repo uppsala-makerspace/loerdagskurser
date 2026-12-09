@@ -20,8 +20,8 @@ tags:
 
     För att delta i lördagskurserna behöver man:
 
-    - ha ett bas familjemedlemskap
-    - betala terminsavgifter får varje halv år
+    - ha ett grundläggande familjemedlemskap
+    - betala terminsavgiften varje halvår
 
     Båda delarna kan ordnas via Uppsala Makerspaces app,
     som kan användas och/eller laddas ner på
@@ -34,16 +34,16 @@ tags:
 
         ![`https://app.uppsalamakerspace.se/`](ums_app_home_sv.png)
 
-    För att skaffa ett bas familjemedlemskap skapar du ett konto i
+    För att skaffa ett grundläggande familjemedlemskap skapar du ett konto i
     [Uppsala Makerspaces app](https://app.uppsalamakerspace.se/),
-    varefter du kan köpa ett bas familjemedlemskap.
+    varefter du kan köpa ett familjemedlemskap.
     Appen guidar dig genom denna enkla process,
     men om du behöver ytterligare instruktioner hittar du dem
     [här](https://tutorial.uppsalamakerspace.se/app/newMembers/).
 
     För att betala kursavgiften:
     gå till webbutiken i [Uppsala Makerspaces app](https://app.uppsalamakerspace.se/),
-    välj 'Terminsafgift - Lördagskurser'
+    välj 'Terminsavgift - Lördagskurser'
     och besvara de enkla frågorna där.
 
     ???- question "Hur ser det ut?"
@@ -53,18 +53,18 @@ tags:
 
         ![Klicka på 'Webshop'](click_webshop_sv.png)
 
-        Klicka på 'Terminsafgift - Lördagskurser' i webbutiken.
+        Klicka på 'Terminsavgift - Lördagskurser' i webbutiken.
 
-        ![Klicka på 'Terminsafgift - Lördagskurser'](click_semester_fee_sv.png)
+        ![Klicka på 'Terminsavgift - Lördagskurser'](click_semester_fee_sv.png)
 
         Fyll i uppgifterna för betalning av terminsavgiften och klicka
         på 'Betala'.
 
         ![Fyll i uppgifterna och klicka på 'Betala'](pay_semester_fee_filled_in_sv.png)
 
-        Betala med din favorit betalningsmetod.
+        Betala med din favoritbetalningsmetod.
 
-    Tack för att vara del av lördagskurserna!
+    Tack för att du är en del av lördagskurserna!
 
 === "🇬🇧"
 

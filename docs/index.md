@@ -14,11 +14,12 @@ tags:
 
 === "🇸🇪"
 
-    På lördag gör vi coola grejer på Uppsala Makerspace
-    för elever i ålder 8 till 88.
+    På lördagar gör vi coola grejer på Uppsala Makerspace
+    för elever i åldern 8 till 88.
 
     Inga förkunskaper krävs:
-    det viktigaste i kurserna är att lära sig nya saker tillsammans.
+    det viktigaste i kurserna är
+    viljan att lära sig nya saker tillsammans.
 
     - [Kurserna](kurserna/README.md)
     - [Ditt första besök](ditt_foersta_besoek/README.md)

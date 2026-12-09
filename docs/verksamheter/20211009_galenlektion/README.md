@@ -1,6 +1,6 @@
 # 2021-10-09: Lektion och galenlektion
 
-Den 9:e Oktober såg kursen ut så här:
+Den 9 oktober såg kursen ut så här:
 
 * [Kolla på YouTube](https://youtu.be/xWUhRymx69w)
 

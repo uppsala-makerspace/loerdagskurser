@@ -1,15 +1,15 @@
 # Mansdagen
 
-- Målet: att undervisa till män i ålder 8-88
-- Vem: eleverna från Lördagskurserna och våra mänliga gäster
+- Målet: att undervisa män i åldern 8-88
+- Vem: eleverna från Lördagskurserna och våra manliga gäster
 - Var: Uppsala Makerspace
 - Kostnad: ingenting
 - Tiderna: samma schema som vanligt
-- När: Lördag 14:e November 2026, på den vanliga tider, se nedåt
+- När: Lördag 14 november 2026, på de vanliga tiderna, se nedan
 
 ## Arduino och Blender
 
-Den här är kurstider om dit barn följer Arduino- eller Blenderkursen:
+Det här är kurstiderna om ditt barn går Arduino- eller Blenderkursen:
 
 När  |Vad
 -----|------------
@@ -21,7 +21,7 @@ När  |Vad
 
 ## Processing
 
-Den här är kurstider om dit barn följer Processingkursen:
+Det här är kurstiderna om ditt barn går Processingkursen:
 
 När  |Vad
 -----|------------
@@ -31,32 +31,32 @@ När  |Vad
 13:15|Fortsättning
 14:00|Slut
 
-Den här aktivitet är en vanligt lektion, men med mer nybörjare.
-Eleverna undervisar och våra gäster äntligen får lära sig
-vilken coola grejer vi gör i vår kurs!
-För pojkar har vi Trocadero och för fädrarna
-har vi (alcoholfri) öl. För båda finns donuts.
+Den här aktiviteten är en vanlig lektion, men med fler nybörjare.
+Eleverna undervisar och våra gäster får äntligen lära sig
+vilka coola grejer vi gör i vår kurs!
+För pojkarna har vi Trocadero och för fäderna
+har vi (alkoholfri) öl. För båda finns det donuts.
 
 ## Vanliga frågor
 
-### Min manliga gäst vet redan allt. Får jag tar honom?
+### Min manliga gäst kan redan allt. Får jag ta med honom?
 
 Ja.
 
-Målet är att undervisa vad vi gör till män.
-Om din manliga gäst redan vet allt,
-vore det bättre att fråga en annat man.
-Men, om du vill, han är välkommen!
+Målet är att lära män vad vi gör.
+Om din manliga gäst redan kan allt
+vore det bättre att fråga en annan man.
+Men om du vill är han välkommen!
 
-### Jag vil tar fler män. Är det okej?
+### Jag vill ta med flera män. Är det okej?
 
 Om du undervisar alla: ja!
 
-## Noterna
+## Anteckningar
 
-- Eclaire hotdags var fina!
-- 20 rotöl var nog för båda kurser, men den kunde inte delas ut fritt
-- Påminn matlagningskurserna att det finns två grupper som vill har
-  deras hotdags
-- Klistermarkspapper för vinylskärare är inte lämpligt för att skapa
+- Eclair-korvarna var fina!
+- 20 rotöl räckte för båda kurserna, men de kunde inte delas ut fritt
+- Påminn matlagningskursen om att det finns två grupper som vill ha
+  sina korvar
+- Klistermärkespapper för vinylskäraren är inte lämpligt för att skapa
   namnskyltar
