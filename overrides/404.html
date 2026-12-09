@@ -1,0 +1,12 @@
+{#- Page shown when a page cannot be found -#}
+{% extends "main.html" %}
+
+{% block content %}
+  <h1>404 – Sidan hittades inte</h1>
+  <p>Sidan du letar efter finns inte (längre).</p>
+  <p>
+    Gå till <a href="{{ config.site_url }}">startsidan</a>,
+    eller titta i källkoden för den här webbplatsen på GitHub:
+    <a href="https://github.com/uppsala-makerspace/loerdagskurser">https://github.com/uppsala-makerspace/loerdagskurser</a>
+  </p>
+{% endblock %}
