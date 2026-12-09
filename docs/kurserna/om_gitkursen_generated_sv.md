@@ -1,32 +1,32 @@
 # Om gitkursen
 
 
-`git` kursen är en av [kurserna](https://uppsala-makerspace.github.io/loerdagskurser/kurserna) som utgör
+`git`-kursen är en av [kurserna](https://uppsala-makerspace.github.io/loerdagskurser/kurserna) som utgör
 [Lördagskurserna](https://uppsala-makerspace.github.io/loerdagskurser/).
 
 Under `git`-kursen lär man sig att använda `git`,
-ett versionshanteringsprogramm
-som tillåter att programmera tillsammans.
+ett versionshanteringsprogram
+som gör det möjligt att programmera tillsammans.
 Kursen är en självstudiekurs
-och krävs att du kan tar hand om dig själv.
-Du kan tar hand om dig själv om du är eller vuxen eller har klarat av
-några lektioner av en vanligt [kurs](https://uppsala-makerspace.github.io/loerdagskurser/kurserna).
+och kräver att du kan klara dig själv.
+Du kan klara dig själv om du antingen är vuxen eller har gått
+några lektioner i en vanlig [kurs](https://uppsala-makerspace.github.io/loerdagskurser/kurserna).
 
 
 ![git logo](git_logo.png)
 
 
-> `git` logon
+> `git`-logotypen
 
 Du börjar med att lära dig hur du skapar en webbplats för din kod och hur
-du arbetar med den. Följande övningar kräver samarbete.
+du arbetar med den. Senare övningar kräver samarbete.
 
-Kursen använder (bara Engelska) kursmaterialet
+Kursen använder det (endast engelska) kursmaterialet
 [git for youngsters](https://codeberg.org/richelbilderbeek/git_for_youngsters)
 
 ![Nature Zen](nature_zen.png)
 
 
 > [Nature Zen](https://github.com/richelbilderbeek/djog_unos_2018) är ett
-> spel skapad av 13 utvecklare.
+> spel skapat av ett team på 13 utvecklare.
 

@@ -8,14 +8,14 @@ which is also taught on other days
 
 In the OpenSCAD course one learns how to use the program called OpenSCAD.
 
-![Minimal Pi Clock armatur](minimal_pi_clock_casing.png)
+![Minimal Pi Clock-hölje](minimal_pi_clock_casing.png)
 
 
 During this course we will learn how to create 3D models in OpenSCAD.
 We can use the models for
 [the 3D printing course](https://uppsala-makerspace.github.io/loerdagskurser/kurserna/om_3d_skrivningskursen).
 
-![Programming with OpenSCAD bok](programming_with_openscad_book_cover.jpg)
+![Boken Programming with OpenSCAD](programming_with_openscad_book_cover.jpg)
 
 
 The course uses the book 'Programming with OpenSCAD',

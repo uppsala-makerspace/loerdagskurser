@@ -4,7 +4,7 @@
 Lödningskursen är en av [kurserna](https://uppsala-makerspace.github.io/loerdagskurser/kurserna) som utgör
 [Lördagskurserna](https://uppsala-makerspace.github.io/loerdagskurser/).
 
-Under Lödningskursen lär man sig att löda.
+Under lödningskursen lär man sig att löda.
 Kursen är en del av [Arduinokursen](https://uppsala-makerspace.github.io/loerdagskurser/kurserna/om_arduinokursen).
 
 ![Lödningsbord](soldering_iron.jpg)
@@ -12,11 +12,11 @@ Kursen är en del av [Arduinokursen](https://uppsala-makerspace.github.io/loerda
 
 > Vårt lödningsbord
 
-Kursen använder kursmaterialet
+Kursen använder det (endast svenska) kursmaterialet
 [lödningskurs](https://richelbilderbeek.github.io/loedningskurs/)
 
 ![https://richelbilderbeek.github.io/minimal_pi_clock/](minimal_pi_clock_20260629_3.jpg)
 
 
-> En lödat maskin
+> En lödad maskin
 

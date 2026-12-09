@@ -9,7 +9,7 @@ In the Blender course one learns how to use the program Blender.
 ![Source: https://en.wikipedia.org/wiki/File:Birds_of_Paradise_2010_poster.jpg](birds_of_paradise_2010_poster.jpg)
 
 
-En [exampel film som är helt skapad i Blender](https://en.wikipedia.org/wiki/Plum%C3%ADferos)
+An [example of a movie created entirely in Blender](https://en.wikipedia.org/wiki/Plum%C3%ADferos)
 
 
 === "🇬🇧"

@@ -6,7 +6,7 @@ Matlagningskursen är en av [kurserna](https://uppsala-makerspace.github.io/loer
 
 Under kursen lär man sig att laga enklare mat.
 
-![Pizza bakad under matlagningskurs](matlagningskurs_pizza_1.jpg)
+![Pizza bakad under matlagningskursen](matlagningskurs_pizza_1.jpg)
 
 
 > En pizza lagad under matlagningskursen
@@ -22,6 +22,6 @@ Kursen fokuserar både på kreativitet och självförtroende i köket!
 
 > En prinsesstårta lagad under matlagningskursen
 
-[Lektionskorterna](https://github.com/richelbilderbeek/matlagningkurs/blob/main/lektionskort_foer_matlagningskursen.pdf)
-ger en bra ide vad är undervisad under kursen.
+[Lektionskorten](https://github.com/richelbilderbeek/matlagningkurs/blob/main/lektionskort_foer_matlagningskursen.pdf)
+ger en bra bild av vad som lärs ut under kursen.
 

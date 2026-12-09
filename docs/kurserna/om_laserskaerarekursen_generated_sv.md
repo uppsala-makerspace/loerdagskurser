@@ -7,14 +7,14 @@ Laserskärarekursen är en av [kurserna](https://uppsala-makerspace.github.io/lo
 Under laserskärarekursen lär man sig att använda en laserskärare.
 
 Kursen är en självstudiekurs för vuxna:
-i moment har vi ingen volontär som kan undervisa laserskäraren
-åt tonåringar.
+för tillfället har vi ingen volontär som kan lära ut laserskäraren
+till tonåringar.
 
 ![Laserskärare](laser_desk.jpg)
 
 
 > Vår laserskärare
 
-Kursen använder (bara Engelska) kursmaterialet
+Kursen använder det (endast engelska) kursmaterialet
 [laser cutter manual](https://uppsala-makerspace.github.io/laser_cutter_guide/)
 

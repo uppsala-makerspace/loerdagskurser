@@ -6,7 +6,7 @@ of [the Saturday courses](https://uppsala-makerspace.github.io/loerdagskurser/).
 
 During the course you will learn to cook simple meals.
 
-![Pizza bakad under matlagningskurs](matlagningskurs_pizza_1.jpg)
+![Pizza bakad under matlagningskursen](matlagningskurs_pizza_1.jpg)
 
 
 > A pizza made at the cooking course
