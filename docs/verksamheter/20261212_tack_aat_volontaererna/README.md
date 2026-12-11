@@ -24,8 +24,12 @@ You are welcome to drink and eat as much as you like.
 Ad you are welcome to pay as much as you feel you should:
 we have a tab :-)
 
-???- question "Why such a shitty time?"
+???- question "Why such a weird time?"
 
-    Because it is the best time for the volunteers that just
-    helped at the Saturday courses.
+    All other options were worse.
+    
+    It is the best time for the volunteers that just
+    helped at the Saturday courses, as they will be at the
+    presentations and may want to celebrate directly after
+    this.
 
