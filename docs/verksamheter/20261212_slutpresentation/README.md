@@ -53,15 +53,17 @@ Tiderna är bara riktlinjer, ofta slutar vi tidigare.
 ???- question "Förberedning att-tar-med listan"
 
     - [UMS] 2x Thermos
-    - [J] Tea (in thermos)
+    - [UMS] Package of coffee
+    - [UMS] Coffee filters
     - [J] Coffee (in thermos)
+    - [J] Tea (in thermos)
     - [UMS] Sugar, milk, stirring things, cups
     - [UMS] Extension cord
-    - [R] Camera
-    - [R] USB hub
+    - [x R] Camera
+    - [x R] USB hub
     - [UMS] USB cable for Arduino
     - [UMS] Evaluation forms
-    - [UMS] Pens
+    - [UMS] 40 Pens
     - [UMS] Next year's schedule
     - [UMS] Forms for parents, to fill in name and phone number
     - [UMS] Print allergies
