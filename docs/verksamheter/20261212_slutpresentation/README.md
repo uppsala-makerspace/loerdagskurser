@@ -73,7 +73,7 @@ Tiderna är bara riktlinjer, ofta slutar vi tidigare.
 
 ## Översikt över presentationer
 
-<!-- 22 presentations, so 66 minutes predicted :-/ --> 
+<!-- 22 presentations, so 66 minutes predicted :-/ -->
 
 Namn              |Titel
 ------------------|----------------------
@@ -83,7 +83,7 @@ Danylo            |Köttbulle
 Adam              |Watfa Online
 Baker             |Ost
 Enrico            |Minigames
-Alfred och Kai    |[Hollow Fight](https://github.com/ToiToi-LLC/Game) 
+Alfred och Kai    |[Hollow Fight](https://github.com/ToiToi-LLC/Game)
 Daniel            |Server FPS
 Morten,Dennis,Ilon|Neostick
 Malte             |3D Mace

@@ -86,7 +86,7 @@ Vecka| Dag      |Vad
 7    |2027-02-20|Ej kurs, sportlov
 8    |2027-02-27|Ej kurs, sportlov
 9    |2027-03-06|6. Kvinnodagen, pga [Kvinnodagen](https://sv.wikipedia.org/wiki/Internationella_kvinnodagen)
-10   |2027-03-13|7. 
+10   |2027-03-13|7.
 11   |2027-03-20|8.
 12   |2027-03-27|Ej kurs, påskafton och påsklov
 13   |2027-04-03|Ej kurs, påsklov
