@@ -64,12 +64,13 @@ Tiderna är bara riktlinjer, ofta slutar vi tidigare.
     - [UMS] Pens
     - [UMS] Next year's schedule
     - [UMS] Forms for parents, to fill in name and phone number
+    - [UMS] Print allergies
 
 ???- question "Föräldrarsnack"
 
-    - Stealing policy, need for phone number
-    - Presentations too long? Should we split the group in half for this? Vote
-    - Cooking course is full
+    - [x] Kiosk policy, need for phone number
+    - [x] Presentations too long? Should we split the group in half for this? Vote
+    - [x] Cooking course is full
 
 ## Översikt över presentationer
 
