@@ -35,9 +35,9 @@ När  |Besökare                                  | Matlagningskurs  | Andra ele
 11.01|Har fika `[G]`                            | Presenterar `[G]`| Förbereder `[M]`  | Leder
 11.29|Till Mallassal                            | Till Mallassal   | Stannar kvar `[M]`| **Lämnar rent `[G]`**
 11.30|Tittar på presentationer `[M]`            | Tittar `[M]`     | Tittar `[M]`      | Leder `[M]`
-12.40|Tack hjälpare `[M]`                       | Lyssna `[M]`     | Lyssna `[M]`      | Lyssna, dubbelkolla `[M]`
+12.40|[Tack hjälpare](things_to_say.odp) `[M]`  | Lyssna `[M]`     | Lyssna `[M]`      | Lyssna, dubbelkolla `[M]`
 12.45|Intro utvärdering `[M]`                   | Lyssna `[M]`     | Lyssna `[M]`      | Lyssna, dubbelkolla `[M]`
-12.50|Snacka med kurssamordnare `[M][1]`           | Utvärderar `[B]` | Utvärderar `[B]`  | Snacka med föräldrar [M]
+12.50|Snacka med kurssamordnare `[M][1]`        | Utvärderar `[B]` | Utvärderar `[B]`  | Snacka med föräldrar [M]
 13.00|Slut                                      | Slut             | Slut              | Slut
 
 - `[B]` Biblioteket, `[G]` Grupprum bredvid Mallassal, `[M]` Mallassal,

@@ -44,6 +44,13 @@ så får du vara med.
 
 ???- note "Notes for pizza"
 
+    Number of participants:
+    - 2026-12-06: 23
+    - 2025-06-..: ?
+    - 2025-12-..: 18
+
+    Algorithm of december 2025:
+
     - `n_students` was 18
     - We bought `n_vesuvio = n_students * 0.2` = 4 vesuvios
     - We bought `n_margarita = n_students * 0.55` = 10 margeritas
