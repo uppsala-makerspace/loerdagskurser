@@ -45,6 +45,7 @@ så får du vara med.
 ???- note "Notes for pizza"
 
     Number of participants:
+
     - 2026-12-06: 23
     - 2025-06-..: ?
     - 2025-12-..: 18

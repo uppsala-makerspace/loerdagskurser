@@ -59,7 +59,7 @@ Tiderna är bara riktlinjer, ofta slutar vi tidigare.
     - [UMS] Extension cord
     - [R] Camera
     - [R] USB hub
-    - [UMS] USB cable for Arduino 
+    - [UMS] USB cable for Arduino
     - [UMS] Evaluation forms
     - [UMS] Pens
     - [UMS] Next year's schedule

@@ -84,13 +84,13 @@
       att ha slutfört en lektion i en kurs i 3D-design.
     - Vid din första utskrift måste du övervaka processen från början till slut.
     - Vid din andra och efterföljande utskrifter måste du befinna dig
-      inom hörhåll. 
-      Du kan pausa utskriften. 
+      inom hörhåll.
+      Du kan pausa utskriften.
       Om du lämnar platsen utan att pausa kan utskriften avbrytas
       utan förvarning.
     - Du får endast skriva ut föremål du själv har designat,
       eller föremål som behövs för ett avancerat projekt, med undantag
-      för skarpa och/eller realistiska vapen. 
+      för skarpa och/eller realistiska vapen.
       Du är välkommen att skriva ut saker utanför tiderna för
       Lördagskurserna.
 
