@@ -62,11 +62,12 @@ Tiderna är bara riktlinjer, ofta slutar vi tidigare.
     - [x R] Camera
     - [x R] USB hub
     - [UMS] USB cable for Arduino
-    - [UMS] Evaluation forms
-    - [UMS] 40 Pens
+    - [UMS] 10 30 Evaluation forms
+    - [UMS] 30 Pens
     - [UMS] Next year's schedule
-    - [UMS] Forms for parents, to fill in name and phone number
-    - [UMS] Print allergies
+    - [UMS] 5 20 Forms for parents, to fill in name and phone number
+    - [x UMS] 1x Print allergies
+    - [UMS] 1x 'Inte glöm: slutpresentation!'
 
 ???- question "Föräldrarsnack"
 
