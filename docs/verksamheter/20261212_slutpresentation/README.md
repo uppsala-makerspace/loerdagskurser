@@ -25,23 +25,49 @@
 
 > Presentationen är i Mallassal
 
-När  |Besökare                                  | Matlagningskurs | Andra elever    | Volontärer
------|------------------------------------------|-----------------|-----------------|-----------
-10.30|.                                         | .               | .               | Förbereder
-10.45|.                                         | .               | .               | RB, BE and HA kommer in tidigare. BP och JS välkomnar elever ute
-11.00|Dörren öppnas                             | Dörren öppnas   | Dörren öppnas   | BP leder elever till Mallassal, BP tar föräldrar, RB+HA tar eleverna
-11.01|Har fika [G]                              | Presenterar [G] | Förbereder [M]  | Leder
-11.29|Till Mallassal                            | Till Mallassal  | Stannar kvar [M]| **Lämnar rent [G]**
-11.30|Tittar på presentationer [M]              | Tittar [M]      | Tittar [M]      | Leder [M]
-13.00|Slut                                      | Slut            | Slut            | Slut
+## Dagschemat
 
-- [B] Biblioteket, [G] Grupprum bredvid Mallassal, [M] Mallassal,
+När  |Besökare                                  | Matlagningskurs  | Andra elever      | Volontärer
+-----|------------------------------------------|------------------|-------------------|-----------
+10.30|.                                         | .                | .                 | Förbereder
+10.45|.                                         | .                | .                 | RB, BE and HA kommer in tidigare. BP och JS välkomnar elever ute
+11.00|Dörren öppnas                             | Dörren öppnas    | Dörren öppnas     | BP leder elever till Mallassal, BP tar föräldrar, RB+HA tar eleverna
+11.01|Har fika `[G]`                            | Presenterar `[G]`| Förbereder `[M]`  | Leder
+11.29|Till Mallassal                            | Till Mallassal   | Stannar kvar `[M]`| **Lämnar rent `[G]`**
+11.30|Tittar på presentationer `[M]`            | Tittar `[M]`     | Tittar `[M]`      | Leder `[M]`
+12.40|Tack hjälpare `[M]`                       | Lyssna `[M]`     | Lyssna `[M]`      | Lyssna, dubbelkolla `[M]`
+12.45|Intro utvärdering `[M]`                   | Lyssna `[M]`     | Lyssna `[M]`      | Lyssna, dubbelkolla `[M]`
+12.50|Snacka med kurssamordnare `[M][1]`           | Utvärderar `[B]` | Utvärderar `[B]`  | Snacka med föräldrar [M]
+13.00|Slut                                      | Slut             | Slut              | Slut
+
+- `[B]` Biblioteket, `[G]` Grupprum bredvid Mallassal, `[M]` Mallassal,
 - `BE`: Björn 'Store Björn' Engström
 - `BP`: Björn 'AtomBjörn' Pihlgren
 - `JS`: Johanna Söderström
 - `RB`: Richèl Bilderbeek
 
 Tiderna är bara riktlinjer, ofta slutar vi tidigare.
+
+## Förberedning
+
+???- question "Förberedning att-tar-med listan"
+
+    - Coffee
+    - Tea
+    - Sugar, milk, stirring things, cups
+    - Extension cord
+    - Camera
+    - USB hub
+    - USB cable for Arduino 
+    - Evaluation forms
+    - Pens
+    - Next year's schedule
+    - Forms for names and phone number
+
+???- question "Föräldrarsnack"
+
+    - Stealing policy, need for phone number
+    - Cooking course is full
 
 ## Översikt över presentationer
 
