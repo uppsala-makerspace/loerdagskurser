@@ -52,24 +52,28 @@ Tiderna är bara riktlinjer, ofta slutar vi tidigare.
 
 ???- question "Förberedning att-tar-med listan"
 
-    - Coffee
-    - Tea
-    - Sugar, milk, stirring things, cups
-    - Extension cord
-    - Camera
-    - USB hub
-    - USB cable for Arduino 
-    - Evaluation forms
-    - Pens
-    - Next year's schedule
-    - Forms for names and phone number
+    - [UMS] 2x Thermos
+    - [J] Tea (in thermos)
+    - [J] Coffee (in thermos)
+    - [UMS] Sugar, milk, stirring things, cups
+    - [UMS] Extension cord
+    - [R] Camera
+    - [R] USB hub
+    - [UMS] USB cable for Arduino 
+    - [UMS] Evaluation forms
+    - [UMS] Pens
+    - [UMS] Next year's schedule
+    - [UMS] Forms for parents, to fill in name and phone number
 
 ???- question "Föräldrarsnack"
 
     - Stealing policy, need for phone number
+    - Presentations too long? Should we split the group in half for this? Vote
     - Cooking course is full
 
 ## Översikt över presentationer
+
+<!-- 22 presentations, so 66 minutes predicted :-/ --> 
 
 Namn              |Titel
 ------------------|----------------------
@@ -78,6 +82,7 @@ Gordii            |Arduino car
 Danylo            |Köttbulle
 Adam              |Watfa Online
 Baker             |Ost
+Enrico            |Minigames
 Alfred och Kai    |[Hollow Fight](https://github.com/ToiToi-LLC/Game) 
 Daniel            |Server FPS
 Morten,Dennis,Ilon|Neostick
@@ -89,6 +94,10 @@ Felix             |Lobster Jumpscare
 Kevin             |LJIT
 Enrico            |Minigame
 Mats              |Zombie eller Golfspel
+Isaac             |Human Editor
+Felix             |Lobster Jumpscare
+Kevin             |LJIT
+Niko              |2D paint
 Leonid och Herman |Raycasting
 
 
