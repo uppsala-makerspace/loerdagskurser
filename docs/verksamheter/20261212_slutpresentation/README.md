@@ -66,7 +66,7 @@ Tiderna är bara riktlinjer, ofta slutar vi tidigare.
     - [UMS] 30 Pens
     - [UMS] Next year's schedule
     - [UMS] 5 20 Forms for parents, to fill in name and phone number
-    - [x UMS] 1x Print allergies
+    - [x UMS] 1x Print [allergy info](allergi_information.pdf)
     - [UMS] 1x 'Inte glöm: slutpresentation!'
 
 ???- question "Föräldrarsnack"
