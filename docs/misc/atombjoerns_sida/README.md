@@ -62,6 +62,7 @@ Det är ofta bråttom under Lördagskurserna :-) .
     - [Processing bok 6](https://richelbilderbeek.github.io/processing_foer_ungdomar/books/booklet_6.pdf)
     - [Processing bok 7](https://richelbilderbeek.github.io/processing_foer_ungdomar/books/booklet_7.pdf)
     - [Processing bok 8](https://richelbilderbeek.github.io/processing_foer_ungdomar/books/booklet_8.pdf)
+    - [Processing bok 9](https://richelbilderbeek.github.io/processing_foer_ungdomar/books/booklet_9.pdf)
 - Vinylskärare
     - [Vinylskärare lektionskort 1](https://richelbilderbeek.github.io/vevor_vinyl_cutter_to_t_shirt_manual/lesson_card/lesson_card_1.pdf)
     - [Vinylskärare bok 1](https://richelbilderbeek.github.io/vevor_vinyl_cutter_to_t_shirt_manual/pdfs/theory_booklet.pdf)
