@@ -52,22 +52,24 @@ Tiderna är bara riktlinjer, ofta slutar vi tidigare.
 
 ???- question "Förberedning att-tar-med listan"
 
-    - [UMS] 2x Thermos
-    - [UMS] Package of coffee
-    - [UMS] Coffee filters
+    - [J] Milk
     - [J] Coffee (in thermos)
     - [J] Tea (in thermos)
-    - [UMS] Sugar, milk, stirring things, cups
-    - [UMS] Extension cord
+    - [x UMS] Stirring things
+    - [x UMS] Cups
+    - [x UMS] 30 Pens
+    - [x UMS] Sugar
+    - [x UMS] 2x Thermos
+    - [x UMS] Package of coffee
+    - [x UMS] Coffee filters
+    - [x UMS] Extension cord
+    - [x UMS] USB cable for Arduino
     - [x R] Camera
     - [x R] USB hub
-    - [UMS] USB cable for Arduino
-    - [UMS] 10 30 Evaluation forms
-    - [UMS] 30 Pens
-    - [UMS] Next year's schedule
-    - [UMS] 5 20 Forms for parents, to fill in name and phone number
+    - [x UMS] 60x Next year's schedule
+    - [x UMS] 20 Forms for parents, to fill in name and phone number
     - [x UMS] 1x Print [allergy info](allergi_information.pdf)
-    - [UMS] 1x 'Inte glöm: slutpresentation!'
+    - [x UMS] 10 30 Evaluation forms
 
 ???- question "Föräldrarsnack"
 

@@ -5,7 +5,7 @@
 [![Check bash style](https://github.com/uppsala-makerspace/loerdagskurser/actions/workflows/check_bash_style.yaml/badge.svg?branch=main)](https://github.com/uppsala-makerspace/loerdagskurser/actions/workflows/check_bash_style.yaml)
 [![Check links](https://github.com/uppsala-makerspace/loerdagskurser/actions/workflows/check_links.yaml/badge.svg?branch=main)](https://github.com/uppsala-makerspace/loerdagskurser/actions/workflows/check_links.yaml)
 [![Check Markdown](https://github.com/uppsala-makerspace/loerdagskurser/actions/workflows/check_markdown.yaml/badge.svg?branch=main)](https://github.com/uppsala-makerspace/loerdagskurser/actions/workflows/check_markdown.yaml)
-[![Create Zensical website](https://github.com/uppsala-makerspace/loerdagskurser/actions/workflows/create_website.yaml/badge.svg?branch=main)](https://github.com/uppsala-makerspace/loerdagskurser/actions/workflows/create_zensical_website.yaml)
+[![Create Zensical website](https://github.com/uppsala-makerspace/loerdagskurser/actions/workflows/create_zensical_website.yaml/badge.svg?branch=main)](https://github.com/uppsala-makerspace/loerdagskurser/actions/workflows/create_zensical_website.yaml)
 
 <!-- markdownlint-enable MD013 -->
 
