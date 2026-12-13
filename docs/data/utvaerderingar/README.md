@@ -1,5 +1,7 @@
 # Utvärderingar
 
+- [Utvärderingsformulär](utvaerdering.pdf)
+
 === "🇸🇪"
 
     Lördagskurserna har utvärderingar efter varje slutpresentation.
@@ -22,3 +24,5 @@ Dag       |Resultat
 2025-05-24|[2025-05-24](20250524/README.md)
 2025-12-06|[2025-12-06](20251206/README.md)
 2026-05-30|[2026-05-30](20260530/README.md)
+
+
