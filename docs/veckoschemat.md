@@ -23,59 +23,8 @@ tags:
 
 Vecka| Dag      |Vad
 -----|----------|-------------------------------------
-34   |2026-08-22|1. Första lektion
-35   |2026-08-29|2.
-36   |2026-09-05|3.
-37   |2026-09-12|[Kulturnatten](verksamheter/20260912_kulturnatten/README.md): 11.00-18:00 @ Stadsbiblioteket
-38   |2026-09-19|4.
-39   |2026-09-26|5.
-40   |2026-10-03|6. <!-- Ej Johanna -->
-41   |2026-10-10|7. <!-- Ej Johanna -->
-42   |2026-10-17|8.
-43   |2026-10-24|Ej kurs, pga höstlov
-44   |2026-10-31|Ej kurs, pga alla helgons dag
-45   |2026-11-07|9.
-46   |2026-11-14|[Mansdagen](verksamheter/20261114_mansdagen/README.md), pga [International Men's Day](https://internationalmensday.com/). 14.15 [Föreläsning om raytracing](verksamheter/20261114_foerelaesning_raytracing/README.md)
-47   |2026-11-21|10.<!-- Ej Johanna -->
-48   |2026-11-28|11.
-49   |2026-12-05|Övningspresentation
-.    |2026-12-06|[Hackathon](verksamheter/20261206_hackathon/README.md)
-50   |2026-12-12|[Slutpresentation](verksamheter/20261212_slutpresentation/README.md) och [Tack till volontärerna](verksamheter/20261212_tack_aat_volontaererna/README.md)
-.    |2026-12-13|Ej kurs, pga Lucia
 51   |2026-12-19|Ej kurs, pga jul
 52   |2026-12-26|Ej kurs, pga jul
-
-=== "🇸🇪"
-
-    - Om ingen plats anges är det på Uppsala Makerspace
-    - Om ingen tid anges är det under vanlig kurstid
-    - [Tidigare aktiviteter finns här](tidigare_veckoschemar.md)
-
-=== "🇬🇧"
-
-    - If no location is mentioned, the event will take place at Uppsala Makerspace
-    - If there is no time mentioned, the event will be at regular course hours
-    - [Earlier events can be found here](tidigare_veckoschemar.md)
-
-
-## Veckoschema 2027
-
-!!! warning "Not confirmed yet"
-
-    Not confirmed yet!
-
-=== "🇸🇪"
-
-    Veckoschema för lördagskurserna 2027.
-    Under röda dagar och skollov (Uppsala kommun) är det ingen kurs.
-
-=== "🇬🇧"
-
-    Weekly schedule for the Saturday courses in 2027.
-    Public holidays ('red days') and school holidays (Uppsala municipality) have no course.
-
-Vecka| Dag      |Vad
------|----------|-------------------------------------
 53   |2027-01-02|Ej kurs, jullov
 1    |2027-01-09|Ej kurs, jullov
 2    |2027-01-16|1. Första lektion
@@ -85,7 +34,7 @@ Vecka| Dag      |Vad
 6    |2027-02-13|5.
 7    |2027-02-20|Ej kurs, sportlov
 8    |2027-02-27|Ej kurs, sportlov
-9    |2027-03-06|6. Kvinnodagen, pga [Kvinnodagen](https://sv.wikipedia.org/wiki/Internationella_kvinnodagen)
+9    |2027-03-06|6. [Kvinnodagen](verksamheter/20270306_kvinnodagen/README.md)
 10   |2027-03-13|7.
 11   |2027-03-20|8.
 12   |2027-03-27|Ej kurs, påskafton och påsklov
@@ -130,6 +79,18 @@ Vecka| Dag      |Vad
 49   |2027-12-11|15. ?Slutpresentation
 50   |2027-12-18|Ej kurs, jullov
 51   |2027-12-25|Ej kurs, juldagen (röd dag) och jullov
+
+=== "🇸🇪"
+
+    - Om ingen plats anges är det på Uppsala Makerspace
+    - Om ingen tid anges är det under vanlig kurstid
+    - [Tidigare aktiviteter finns här](tidigare_veckoschemar.md)
+
+=== "🇬🇧"
+
+    - If no location is mentioned, the event will take place at Uppsala Makerspace
+    - If there is no time mentioned, the event will be at regular course hours
+    - [Earlier events can be found here](tidigare_veckoschemar.md)
 
 ## Källor / Sources
 

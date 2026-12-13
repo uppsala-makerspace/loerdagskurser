@@ -173,3 +173,183 @@ at that time and -probably- place.
 ## Course changes
 
 - **Cleaning procedure**:
+- **Mansdagen**: Mansdagen is current incarnation of Efterfarsdag,
+  with the change that people are allowed to also bring a classmate.
+  Instead of alcohol free beer we served root beer: even alcohol free
+  beer felt too weird to give to kids. The root beer was a great success!
+  And instead of buying donuts, the cooking course made candy hotdogs.
+  He was a miscommunication, due to which the 12:00-14:00 courses nearly
+  got no hotdogs. But it worked out good enough in the end
+
+- [x] Do not forget: there are two courses.
+  I added this to the preparation document
+  
+
+## Evaluation results: What goes well?
+
+- Köpa in Arduino delar
+- Jobba
+- Ha kull
+- Arduino kurs
+- Matlagningskurs
+- Processing kodning
+- Gyllene rummet ska fortsätta
+- Gyllene rummet
+- Gyllene rummet
+- Gyllene rummet och programmering
+- Matlagningskurserna
+- Programmera Processing
+- Bökerna
+- Joba
+- Låta personer ta med en vän/vönninna på fars/morsdag
+
+Great! This is a new thing and I enjoy it when they take a classmate too.
+
+- Säg till elever att hjälpa andra elever
+- Joba
+- Arduino
+- Matlagningskursen
+- Ha det roligt
+- Lektionskort
+- Dela in i roliga, gyllene och tystrummet
+
+Fun that a learner sees it as such. We should call it as such:
+'Roliga rummet', 'Tysta rummet', 'Gyllene rummet'.
+For the silent room, I also like 'Sanctum' or 'Inner Sanctum',
+but does not work in Swedish. I got 'Stillhetens kammare',
+'Lärdomens kammare', 'Stillhetens skriptorium' and, my
+favorite, **'Scriptoriet'**.
+
+- [ ] Find out how 'Scriptoriet' works in the Swedish language
+
+- Rast, jobba
+- Matt lagning
+- Arduino
+- Allt bra
+- Lödning
+- Jobba
+- Slutpresentation
+
+## Evaluation results: What could be improved?
+
+- Köpa fler olika Arduino moduler
+
+This shows it is *unknown* how many Arduino modules we have.
+
+- [ ] Make it clearer how many Arduino modules we have
+
+- ESP32 lära ut
+- ESP32 kurs
+
+Yes, it happened: I ordered 4x a Nano ESP32 and let Claude AI create
+a booklet with 3 chapters for it. Using AI is by part of an experiment.
+I will be the first learner going through this.
+
+- Arduino lektionkort 4: Raspberry Pi
+
+I like to idea to teach Raspberry Pi. Problem is that there is a
+shortage of them, due to AI and RAM demand: a Raspberry 5 is
+4667 kroner! I did by 5 'Pico 2' or somethings.
+
+- Att ha en teve i gyllede rumm
+
+Yes, they can absolutely take the TV that is usually in the kitchen :-)
+
+- Att efter tolv har Processing elever förtur i Gyullende rummet
+- Efter 12:00 tar processing-elever förtur i gyllene rummet
+- förtur för procesing i gelende rummet efte 12:00
+- Efter 12 har Processing privileger i Gellene Rummet
+
+If Herman and Leonid decide so, Processing pupils will have priority.
+
+- Fix detta stavfel, det ska var ännu
+
+I have fixed this. Sure, there may be some old evaluation forms
+lying around, but the source is fixed.
+
+- Mer priviligier till gylende rummet
+
+Herman and Leonid are boss here. I think they get all the support they want.
+
+- Ett enskild gyllene rum for Arduino och ett annat
+  gyllene rum för Blender och Processing
+
+I think this is a fun idea too. I do need a pupil to take this
+responsibility: it is Herman and Leonid that make it work.
+I have some good older Blender pupils that I think of,
+such as Linus and Malte: maybe they are interested
+
+- Mountain Dew i kylen
+
+I will forward this to the kiosk group
+
+- [ ] Suggest 'Mountain Dew' in the kiosk
+
+- Ha mer passande dekortationer under jul och påsksäsonger
+
+Hmmm, we could do some activities with this. Let's think about it
+
+- [ ] Think about a way to use Eastern and Christmas as an activity
+  with decorating the space
+
+- Inte nog personal som frågar elever att hjälper elever
+
+This is a fun idea:
+
+- [ ] Suggest the following: 'You can only ask questions, if you have
+  asked at least 1 fellow pupil'
+
+Alterntively, I will ask the volontärsbyrån.
+
+- Hjälpa
+- Hjälpen
+
+We need more volunteers for that: I am working on it
+
+
+- Att man får både jobba uppe och nere!
+
+Not enough volunteers for that: my body will not survive this.
+
+- Mera tid
+- Mer tid
+
+Maybe make it more clear, that with a certificate, one can stay longer
+
+- något
+
+Too bad I could not read this :-/
+
+- cvartis nalgot
+
+Too bad I could not read this :-/
+
+- Fungerande 3D printers
+
+This is indeed a problem. With some luck, a new potential candidate
+wants to teach fixing 3D printers. He, Geert, came in a week ago,
+as a pupil, but turned into a teacher in a couple of minutes.
+Within minutes, he had his first helpers too, Elis and Diesel
+and I think Jack and Sam would be great pupils too.
+
+- [ ] Try to get Geert to teach Elis, Diesel, Jack and Sam to fix
+  3D printers
+
+- Fler utskriven Arduino kurs böcker för böckek för lektionskort 2 finns nästan aldrig utskrivna
+
+Great idea, I will do so
+
+- [ ] Print all new Arduino booklets from lektionkort 2
+- [ ] Print all other booklets too
+
+- Keramikkurs böcker
+
+That would be fun. I keep trying to get ceramics involved.
+
+- Inget går bättre
+
+Great to hear!
+
+- Vet ej
+
+Too bad :-)
