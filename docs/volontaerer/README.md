@@ -169,7 +169,6 @@ tags:
     -----------------------------|---------------------------------------------
     Björn 'AtomBjörn' Pihlgren   |Entrévärd och lärare
     Björn 'Store Björn' Engström |Kursledare för matlagnings- och Blenderkursen
-    Christoffer Ramqvist         |Lärare Processing
     Johanna Söderström           |Lärare matlagningskursen
     Mathias Palmer               |Inhoppare
     Pontus 'AtomKid' Pihlgren    |Inhoppare
@@ -186,7 +185,6 @@ tags:
     -----------------------------|---------------------------------------------
     Björn 'AtomBjörn' Pihlgren   |Host
     Björn 'Store Björn' Engström |Course leader of cooking and Blender courses
-    Christoffer Ramqvist         |Teacher Processing
     Johanna Söderström           |Teacher cooking course
     Mathias Palmer               |Reserve
     Pontus 'AtomKid' Pihlgren    |Reserve
@@ -205,6 +203,7 @@ tags:
     ---------------------|----------
     Bogdan Nicolae       |Lärare Processingkursen
     Christian            |Allt i allo-lärare
+    Christoffer Ramqvist |Lärare Processing
     Dennis Leenheer      |Lärare Processingkursen
     Fredrik Eldh         |Lärare Processingkursen
     Janne Holmberg       |Lärare Processingkursen
@@ -220,6 +219,7 @@ tags:
     ---------------------|----------
     Bogdan Nicolae       |Teacher Processing course
     Christian            |All round teacher
+    Christoffer Ramqvist |Teacher Processing
     Dennis Leenheer      |Teacher Processing course
     Fredrik Eldh         |Teacher Processing course
     Janne Holmberg       |Teacher Processing course
