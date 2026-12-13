@@ -52,24 +52,27 @@ Tiderna är bara riktlinjer, ofta slutar vi tidigare.
 
 ???- question "Förberedning att-tar-med listan"
 
-    - [J] Milk
-    - [J] Coffee (in thermos)
-    - [J] Tea (in thermos)
-    - [x UMS] Stirring things
-    - [x UMS] Cups
-    - [x UMS] 30 Pens
-    - [x UMS] Sugar
-    - [x UMS] 2x Thermos
-    - [x UMS] Package of coffee
-    - [x UMS] Coffee filters
-    - [x UMS] Extension cord
-    - [x UMS] USB cable for Arduino
-    - [x R] Camera
-    - [x R] USB hub
-    - [x UMS] 60x Next year's schedule
-    - [x UMS] 20 Forms for parents, to fill in name and phone number
-    - [x UMS] 1x Print [allergy info](allergi_information.pdf)
-    - [x UMS] 10 30 Evaluation forms
+    - [ ] Milk, small little thermos
+    - [ ] 1 full big thermos of coffee, maybe needed more
+    - [ ] 0.5 big thermos of hot water
+    - [ ] 5 Stirring things
+    - [ ] 40 cups
+    - [ ] 30 Pens
+    - [ ] Sugar
+    - [ ] Package of coffee
+    - [ ] Coffee filters
+    - [ ] Teabags
+    - [ ] Extension cord
+    - [ ] USB cable for Arduino
+    - [ ] Camera
+    - [ ] USB hub
+    - [ ] 60x Next year's schedule
+    - [ ] 20 Forms for parents, to fill in name and phone number
+    - [ ] 1x Print [allergy info](allergi_information.pdf)
+    - [ ] 30 Evaluation forms
+    - [ ] Laptop
+    - [ ] Mouse
+    - [ ] Mouse mat
 
 ???- question "Föräldrarsnack"
 
@@ -79,31 +82,33 @@ Tiderna är bara riktlinjer, ofta slutar vi tidigare.
 
 ## Översikt över presentationer
 
+!!! info "Glöm inte"
+
+    Be alla elever att berätta om en rad av sin kod, eller en del
+    av sin 3D-ritning: det gör att presentationen går lite
+    långsammare och får dem att titta mer på publiken
+
+
 <!-- 22 presentations, so 66 minutes predicted :-/ -->
+<!-- After checking, it became 15 presentations, so 45 minutes predicted -->
+<!-- Actual time: 55 minutes -->
 
 Namn              |Titel
 ------------------|----------------------
-Jacob             |Flekt <!-- pga tävling, måste gå tidigt -->
-Gordii            |Arduino car
-Danylo            |Köttbulle
-Adam              |Watfa Online
-Baker             |Ost
+Jacob             |FVK <!-- pga tävling, måste gå tidigt -->
+Gordii och Elis   |Arduino car
+Danylo            |Köttbulle <!-- camera on machine and code -->
 Enrico            |Minigames
 Alfred och Kai    |[Hollow Fight](https://github.com/ToiToi-LLC/Game)
 Daniel            |Server FPS
 Morten,Dennis,Ilon|Neostick
-Malte             |3D Mace
-Ben               |Black Scratt
+Adam              |AIVO
 Niko              |2D Paint
-Isaac             |Human editor
-Felix             |Lobster Jumpscare
 Kevin             |LJIT
-Enrico            |Minigame
-Mats              |Zombie eller Golfspel
+Mats              |Zombiespelet
 Isaac             |Human Editor
+Pablo och Felipe  |Blobish Adventure
 Felix             |Lobster Jumpscare
-Kevin             |LJIT
-Niko              |2D paint
 Leonid och Herman |Raycasting
 
 
@@ -121,41 +126,29 @@ Leonid och Herman |Raycasting
 - F: Jag kan inte komma på slutpresentationen
 - S: Tyvärr, men det är okej
 
-## Presentationsschema
+???- info "Notes from December 2026"
 
-!!! info "Glöm inte"
+    There were 15 presentations and with two people preparing,
+    this took 30 minutes. Hence:
 
-    Be alla elever att berätta om en rad av sin kod, eller en del
-    av sin 3D-ritning: det gör att presentationen går lite
-    långsammare och får dem att titta mer på publiken
+    preparation_time_by_2_persons = n_presentations * 2
 
-???- info "Checklist"
+    And from the year before we measured:
 
-    To do:
+    preparation_time_by_1_person = n_presentations * 3
 
-    - Prepare questions for parents: show who helped most
-    - [ ] Coffee
-    - [ ] Hot water (for tea)
-    - [ ] Paper cups (for coffee and tea) (20 is enough, took 30, needed ?)
-    - [ ] Evaluation forms (took 60, needed ?)
-    - [ ] Laptop
-    - [ ] Camera
-    - [ ] USB cable
-    - [ ] Mouse
-    - [ ] Spoons for stirring (took 10)
-    - [ ] Mouse mat
-    - [ ] Extension cord
-    - [ ] Teabags
-    - [ ] Sugar (for coffee and tea)
-    - [ ] Milk (for coffee and tea)
-    - [ ] Pens (have 30, needed ?)
+    <!-- 22 presentations, so 66 minutes predicted :-/ -->
+    <!-- After checking, it became 15 presentations, so 45 minutes predicted -->
+    <!-- Actual time: 55 minutes -->
 
+    There were 22 presentations presentations predicted the day before,
+    where 15 actually took place.
 
-Presentations:
+    n_actual_presentations = 2 / 3 * n_presentations_estimated
 
-Vem                      |Vad                            |Notiser
--------------------------|-------------------------------|-------------------------
-[STATUS] .               |.                              |.
+    There were 15 presentations and it took 55 minutes to present all, so
+
+    presentation_time = n_actual_presentations * 3.7
 
 ???- info "Notes from December 2025"
 
@@ -174,4 +167,4 @@ Vem                      |Vad                            |Notiser
 
 ## Bilder
 
-...
+None, there was no volunteer to do so.
