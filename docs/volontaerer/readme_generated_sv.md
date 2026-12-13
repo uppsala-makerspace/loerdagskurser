@@ -85,7 +85,6 @@ Namn                         |Ansvar
 -----------------------------|---------------------------------------------
 Björn 'AtomBjörn' Pihlgren   |Entrévärd och lärare
 Björn 'Store Björn' Engström |Kursledare för matlagnings- och Blenderkursen
-Christoffer Ramqvist         |Lärare Processing
 Johanna Söderström           |Lärare matlagningskursen
 Mathias Palmer               |Inhoppare
 Pontus 'AtomKid' Pihlgren    |Inhoppare
@@ -103,6 +102,7 @@ Namn                 |Ansvar
 ---------------------|----------
 Bogdan Nicolae       |Lärare Processingkursen
 Christian            |Allt i allo-lärare
+Christoffer Ramqvist |Lärare Processing
 Dennis Leenheer      |Lärare Processingkursen
 Fredrik Eldh         |Lärare Processingkursen
 Janne Holmberg       |Lärare Processingkursen

@@ -85,7 +85,6 @@ Name                         |Role
 -----------------------------|---------------------------------------------
 Björn 'AtomBjörn' Pihlgren   |Host
 Björn 'Store Björn' Engström |Course leader of cooking and Blender courses
-Christoffer Ramqvist         |Teacher Processing
 Johanna Söderström           |Teacher cooking course
 Mathias Palmer               |Reserve
 Pontus 'AtomKid' Pihlgren    |Reserve
@@ -103,6 +102,7 @@ Name                 |Role
 ---------------------|----------
 Bogdan Nicolae       |Teacher Processing course
 Christian            |All round teacher
+Christoffer Ramqvist |Teacher Processing
 Dennis Leenheer      |Teacher Processing course
 Fredrik Eldh         |Teacher Processing course
 Janne Holmberg       |Teacher Processing course
