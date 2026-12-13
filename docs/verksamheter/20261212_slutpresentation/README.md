@@ -48,38 +48,6 @@ När  |Besökare                                  | Matlagningskurs  | Andra ele
 
 Tiderna är bara riktlinjer, ofta slutar vi tidigare.
 
-## Förberedning
-
-???- question "Förberedning att-tar-med listan"
-
-    - [ ] Milk, small little thermos
-    - [ ] 1 full big thermos of coffee, maybe needed more
-    - [ ] 0.5 big thermos of hot water
-    - [ ] 5 Stirring things
-    - [ ] 40 cups
-    - [ ] 30 Pens
-    - [ ] Sugar
-    - [ ] Package of coffee
-    - [ ] Coffee filters
-    - [ ] Teabags
-    - [ ] Extension cord
-    - [ ] USB cable for Arduino
-    - [ ] Camera
-    - [ ] USB hub
-    - [ ] 60x Next year's schedule
-    - [ ] 20 Forms for parents, to fill in name and phone number
-    - [ ] 1x Print [allergy info](allergi_information.pdf)
-    - [ ] 30 Evaluation forms
-    - [ ] Laptop
-    - [ ] Mouse
-    - [ ] Mouse mat
-
-???- question "Föräldrarsnack"
-
-    - [x] Kiosk policy, need for phone number
-    - [x] Presentations too long? Should we split the group in half for this? Vote
-    - [x] Cooking course is full
-
 ## Översikt över presentationer
 
 !!! info "Glöm inte"
@@ -168,3 +136,43 @@ Leonid och Herman |Raycasting
 ## Bilder
 
 None, there was no volunteer to do so.
+
+
+## Förberedning
+
+???- question "Förberedning att-tar-med listan"
+
+    - [ ] Milk, small little thermos
+    - [ ] 1 full big thermos of coffee, maybe needed more
+    - [ ] 0.5 big thermos of hot water
+    - [ ] 5 Stirring things
+    - [ ] 40 cups
+    - [ ] 30 Pens
+    - [ ] Sugar
+    - [ ] Package of coffee
+    - [ ] Coffee filters
+    - [ ] Teabags
+    - [ ] Extension cord
+    - [ ] USB cable for Arduino
+    - [ ] Camera
+    - [ ] USB hub
+    - [ ] 60x Next year's schedule
+    - [ ] 20 Forms for parents, to fill in name and phone number
+    - [ ] 1x Print [allergy info](allergi_information.pdf)
+    - [ ] 30 Evaluation forms
+    - [ ] Laptop
+    - [ ] Mouse
+    - [ ] Mouse mat
+
+???- question "Föräldrarsnack"
+
+    - [x] Kiosk policy, need for phone number
+    - [x] Presentations too long? Should we split the group in half for this? Vote
+    - [x] Cooking course is full
+
+For those that help prepare, we will meet at 10:45 at this place:
+
+![Where we meet](entry_for_volunteers.jpg)
+
+> If we can, we meet at the orange cross.
+> Else, we meet at the red cross, at the Klostergatan entrance. 
