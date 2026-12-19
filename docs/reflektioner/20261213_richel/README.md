@@ -5,7 +5,7 @@
 
 ## State of courses
 
-- **Cooking course**: 
+- **Cooking course**:
   The course attendance has been stable, with around 10 learners on average.
   Fluctuations, however, are big, with 6 and 13 (twice) being the
   extremes.
@@ -83,7 +83,7 @@ they should have had a map.
   but since some months he now has his first regular.
   With him around, the guests are properly welcomed, administration is
   done right and I will be less exhausted from walking up and down
-  all the time. 
+  all the time.
 
 ## Volunteer changes
 
@@ -160,7 +160,7 @@ However, not all volonteers were there:
   if there was no such appointment
 
 It is too bad that they were absent. Scheduling earlier would
-help. 
+help.
 
 I conclude that the day and time was, hence, fine. I will keep it
 at that time and -probably- place.

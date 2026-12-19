@@ -175,4 +175,4 @@ For those that help prepare, we will meet at 10:45 at this place:
 ![Where we meet](entry_for_volunteers.jpg)
 
 > If we can, we meet at the orange cross.
-> Else, we meet at the red cross, at the Klostergatan entrance. 
+> Else, we meet at the red cross, at the Klostergatan entrance.
