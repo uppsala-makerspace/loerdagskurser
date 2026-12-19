@@ -1,7 +1,8 @@
 # Adapted from https://zensical.org/docs/publish-your-site/#with-github-actions
 #
-# Builds the website on every push to main and every pull request.
-# Only a push to main deploys it.
+# Builds the website on every push to main, every pull request,
+# and every day (to switch the seasonal theme, e.g. Christmas in December).
+# A push to main, the daily run and a manual run deploy it.
 name: Create Zensical website
 
 on:
@@ -10,6 +11,9 @@ on:
       - main
   pull_request:
   workflow_dispatch:
+  schedule:
+    # Every day at 03:17 UTC
+    - cron: "17 3 * * *"
 
 permissions:
   contents: read
@@ -26,13 +30,15 @@ jobs:
           python-version: 3.x
       - name: Install dependencies
         run: pip install -r requirements.txt
+      - name: Select seasonal theme
+        run: ./scripts/select_seasonal_theme.sh
       - run: zensical build --clean --strict
       - uses: actions/upload-pages-artifact@v4
         with:
           path: site
 
   deploy:
-    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
     needs: build
     environment:
       name: github-pages

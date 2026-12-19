@@ -19,6 +19,10 @@ edit_uri = "blob/main/docs/"
 docs_dir = "docs"
 site_dir = "site"
 
+# Seasonal theme, e.g. Christmas in December.
+# Set by scripts/select_seasonal_theme.sh
+extra_css = ["stylesheets/seasonal_theme.css"]
+
 nav = [
   { "Kurserna" = "kurserna/README.md" },
   { "Ditt första besök" = "ditt_foersta_besoek/README.md" },
