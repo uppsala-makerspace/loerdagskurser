@@ -74,10 +74,39 @@ body::after {
   to   { transform: translateY(100vh); }
 }
 
-/* No falling snow for visitors who asked for less motion */
+/*
+ * A badly animated Santa Claus with his sleigh,
+ * jerking across the bottom of the screen on purpose
+ */
+html::after {
+  content: "🦌🦌🛷🎅";
+  position: fixed;
+  bottom: 1rem;
+  left: 0;
+  z-index: 11;
+  pointer-events: none;
+  font-size: 2.5rem;
+  white-space: nowrap;
+  animation:
+    santa-fly 14s steps(14) infinite,
+    santa-wobble 0.6s steps(2) infinite;
+}
+
+@keyframes santa-fly {
+  from { translate: 110vw 0; }
+  to   { translate: -20rem 0; }
+}
+
+@keyframes santa-wobble {
+  from { rotate: -12deg; }
+  to   { rotate: 12deg; }
+}
+
+/* No falling snow and no Santa for visitors who asked for less motion */
 @media (prefers-reduced-motion: reduce) {
   body::before,
-  body::after {
+  body::after,
+  html::after {
     display: none;
   }
 }
