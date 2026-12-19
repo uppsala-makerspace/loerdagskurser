@@ -14,8 +14,13 @@
 #
 #   DATE=2026-12-24 ./scripts/select_seasonal_theme.sh
 #
+# To force a specific theme, use the THEME environment variable:
+#
+#   THEME=summer ./scripts/select_seasonal_theme.sh
+#
 # Seasons:
 #
+# - May, June, July and August: summer theme
 # - December: Christmas theme
 # - Rest of the year: no theme
 
@@ -25,8 +30,14 @@ date="${DATE:-$(date +%Y-%m-%d)}"
 month=$(date -d "${date}" +%-m)
 
 theme_name="none"
+if [[ "${month}" -ge 5 && "${month}" -le 8 ]]; then
+  theme_name="summer"
+fi
 if [[ "${month}" -eq 12 ]]; then
   theme_name="christmas"
+fi
+if [[ -n "${THEME}" ]]; then
+  theme_name="${THEME}"
 fi
 
 echo "Date: ${date}, seasonal theme: ${theme_name}"

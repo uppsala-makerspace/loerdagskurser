@@ -1,0 +1,116 @@
+/*
+ * Summer theme for the Lördagskurserna website.
+ * Used in May, June, July and August, see scripts/select_seasonal_theme.sh
+ */
+
+:root,
+[data-md-color-primary] {
+  --summer-blue: #005b99;
+  --summer-yellow: #fecc02;
+  --summer-green: #2e7d32;
+  --md-accent-fg-color: var(--summer-green);
+  --md-typeset-a-color: var(--summer-blue);
+}
+
+[data-md-color-scheme="slate"][data-md-color-primary] {
+  --md-accent-fg-color: #66bb6a;
+  --md-typeset-a-color: #64b5f6;
+}
+
+/* Blue header and tabs, with a yellow line below */
+.md-header,
+.md-tabs {
+  color: #ffffff;
+  background-color: var(--summer-blue);
+}
+
+.md-tabs {
+  border-bottom: 0.2rem solid var(--summer-yellow);
+}
+
+.md-header__button,
+.md-header__title,
+.md-header__source,
+.md-tabs__link,
+.md-tabs__link--active,
+.md-tabs__link:hover,
+.md-search__icon {
+  color: #ffffff;
+}
+
+/* Flower next to the site name */
+.md-header__topic:first-child .md-ellipsis::after {
+  content: " 🌼";
+}
+
+/*
+ * A badly drawn Midsommarstång (maypole) in the bottom right corner.
+ * It wobbles like it has not been put up properly.
+ */
+html::before {
+  content: "";
+  position: fixed;
+  right: 7rem;
+  bottom: 0;
+  z-index: 11;
+  width: 120px;
+  height: 220px;
+  pointer-events: none;
+  background: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 220'> <g stroke='%232e7d32' stroke-width='7' fill='none' stroke-linecap='round'> <line x1='60' y1='12' x2='60' y2='218'/> <line x1='14' y1='62' x2='106' y2='62'/> <circle cx='24' cy='90' r='17'/> <circle cx='96' cy='90' r='17'/> <line x1='24' y1='62' x2='24' y2='73'/> <line x1='96' y1='62' x2='96' y2='73'/> </g> <line x1='60' y1='150' x2='60' y2='218' stroke='%238d6e63' stroke-width='5'/> <g fill='%23fdd835'><circle cx='60' cy='20' r='5'/><circle cx='18' cy='62' r='4'/><circle cx='102' cy='62' r='4'/><circle cx='24' cy='107' r='4'/><circle cx='96' cy='107' r='4'/></g> <g fill='%23ef5350'><circle cx='60' cy='45' r='4'/><circle cx='40' cy='62' r='4'/><circle cx='80' cy='62' r='4'/><circle cx='60' cy='100' r='4'/></g> <g fill='%23ffffff'><circle cx='60' cy='75' r='4'/><circle cx='8' cy='90' r='4'/><circle cx='112' cy='90' r='4'/><circle cx='60' cy='125' r='4'/></g> <g fill='%237e57c2'><circle cx='40' cy='90' r='3.5'/><circle cx='80' cy='90' r='3.5'/></g> </svg>") no-repeat center / contain;
+  transform-origin: bottom center;
+  animation: summer-pole-wobble 1.2s steps(2) infinite;
+}
+
+/*
+ * Frogs dancing around the Midsommarstång ('Små grodorna'),
+ * badly animated on purpose:
+ * the front frogs jerk one way, the frogs behind the pole jerk the other way.
+ */
+html::after,
+body::before {
+  content: "🐸🐸🐸";
+  position: fixed;
+  right: calc(7rem + 60px - 3.75rem);
+  bottom: 0.25rem;
+  z-index: 12;
+  pointer-events: none;
+  font-size: 2.5rem;
+  line-height: 1;
+  white-space: nowrap;
+  animation:
+    summer-frogs-dance 3s steps(6) infinite alternate,
+    summer-frogs-hop 0.5s steps(2) infinite;
+}
+
+body::before {
+  bottom: 2.5rem;
+  z-index: 10;
+  font-size: 1.8rem;
+  right: calc(7rem + 60px - 2.7rem);
+  opacity: 0.8;
+  animation-direction: alternate-reverse, normal;
+}
+
+@keyframes summer-frogs-dance {
+  from { translate: -90px 0; }
+  to   { translate: 90px 0; }
+}
+
+@keyframes summer-frogs-hop {
+  from { margin-bottom: 0; rotate: -10deg; }
+  to   { margin-bottom: 0.75rem; rotate: 10deg; }
+}
+
+@keyframes summer-pole-wobble {
+  from { rotate: -3deg; }
+  to   { rotate: 3deg; }
+}
+
+/* No dancing frogs and no wobbling pole for visitors who asked for less motion */
+@media (prefers-reduced-motion: reduce) {
+  html::before,
+  html::after,
+  body::before {
+    animation: none;
+  }
+}
