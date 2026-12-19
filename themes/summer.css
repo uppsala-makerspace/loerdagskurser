@@ -45,63 +45,74 @@
 }
 
 /*
- * A badly drawn Midsommarstång (maypole) at the bottom, in the middle.
+ * A badly drawn Midsommarstång (maypole) that moves from the right
+ * to the left of the screen, together with the frogs dancing around it.
  * It wobbles like it has not been put up properly.
+ * Sizes of the pole and frogs are in 'vmin' (a percentage of the screen),
+ * so that they stay the same size on screen when a visitor zooms in
  */
 html::before {
   content: "";
   position: fixed;
-  left: 50%;
+  left: 3vmin;
   bottom: 0;
   z-index: 11;
-  margin-left: -60px;
-  width: 120px;
-  height: 220px;
+  width: 17.2vmin;
+  height: 31.4vmin;
   pointer-events: none;
   background: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 220'> <g stroke='%232e7d32' stroke-width='7' fill='none' stroke-linecap='round'> <line x1='60' y1='12' x2='60' y2='218'/> <line x1='14' y1='62' x2='106' y2='62'/> <circle cx='24' cy='90' r='17'/> <circle cx='96' cy='90' r='17'/> <line x1='24' y1='62' x2='24' y2='73'/> <line x1='96' y1='62' x2='96' y2='73'/> </g> <line x1='60' y1='150' x2='60' y2='218' stroke='%238d6e63' stroke-width='5'/> <g fill='%23fdd835'><circle cx='60' cy='20' r='5'/><circle cx='18' cy='62' r='4'/><circle cx='102' cy='62' r='4'/><circle cx='24' cy='107' r='4'/><circle cx='96' cy='107' r='4'/></g> <g fill='%23ef5350'><circle cx='60' cy='45' r='4'/><circle cx='40' cy='62' r='4'/><circle cx='80' cy='62' r='4'/><circle cx='60' cy='100' r='4'/></g> <g fill='%23ffffff'><circle cx='60' cy='75' r='4'/><circle cx='8' cy='90' r='4'/><circle cx='112' cy='90' r='4'/><circle cx='60' cy='125' r='4'/></g> <g fill='%237e57c2'><circle cx='40' cy='90' r='3.5'/><circle cx='80' cy='90' r='3.5'/></g> </svg>") no-repeat center / contain;
   transform-origin: bottom center;
-  animation: summer-pole-wobble 1.2s steps(2) infinite;
+  animation:
+    summer-frogs-dance 12s steps(16) infinite,
+    summer-pole-wobble 1.2s steps(2) infinite;
 }
 
 /*
- * Frogs dancing past the Midsommarstång ('Små grodorna'),
- * from the right to the left of the screen,
+ * Frogs dancing around the Midsommarstång ('Små grodorna'),
+ * while it moves from the right to the left of the screen,
  * badly animated on purpose.
- * The front frogs pass in front of the pole, the back frogs behind it.
+ * The front frogs jerk one way in front of the pole,
+ * the back frogs jerk the other way behind it.
  */
 html::after,
 body::before {
   content: "🐸🐸🐸";
   position: fixed;
   left: 0;
-  bottom: 0.25rem;
+  bottom: 0.6vmin;
   z-index: 12;
   pointer-events: none;
-  font-size: 2.5rem;
+  font-size: 5.7vmin;
   line-height: 1;
   white-space: nowrap;
   animation:
     summer-frogs-dance 12s steps(16) infinite,
-    summer-frogs-hop 0.5s steps(2) infinite;
+    summer-frogs-hop 0.5s steps(2) infinite,
+    summer-frogs-circle 1.5s steps(3) infinite alternate;
 }
 
 body::before {
-  bottom: 2.5rem;
+  left: 4vmin;
+  bottom: 5.7vmin;
   z-index: 10;
-  font-size: 1.8rem;
+  font-size: 4.1vmin;
   opacity: 0.8;
-  animation-duration: 17s, 0.5s;
-  animation-delay: -6s, 0s;
+  animation-direction: normal, normal, alternate-reverse;
 }
 
 @keyframes summer-frogs-dance {
   from { translate: 110vw 0; }
-  to   { translate: -15rem 0; }
+  to   { translate: -35vmin 0; }
+}
+
+@keyframes summer-frogs-circle {
+  from { margin-left: -6vmin; }
+  to   { margin-left: 6vmin; }
 }
 
 @keyframes summer-frogs-hop {
   from { margin-bottom: 0; rotate: -10deg; }
-  to   { margin-bottom: 0.75rem; rotate: 10deg; }
+  to   { margin-bottom: 1.7vmin; rotate: 10deg; }
 }
 
 @keyframes summer-pole-wobble {

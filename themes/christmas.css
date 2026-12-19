@@ -76,16 +76,18 @@ body::after {
 
 /*
  * A badly animated Santa Claus with his sleigh,
- * jerking across the bottom of the screen on purpose
+ * jerking across the bottom of the screen on purpose.
+ * Sizes are in 'vmin' (a percentage of the screen), so that Santa
+ * stays the same size on screen when a visitor zooms in
  */
 html::after {
   content: "🦌🦌🛷🎅";
   position: fixed;
-  bottom: 1rem;
+  bottom: 2.3vmin;
   left: 0;
   z-index: 11;
   pointer-events: none;
-  font-size: 2.5rem;
+  font-size: 5.7vmin;
   white-space: nowrap;
   animation:
     santa-fly 14s steps(14) infinite,
@@ -94,7 +96,7 @@ html::after {
 
 @keyframes santa-fly {
   from { translate: 110vw 0; }
-  to   { translate: -20rem 0; }
+  to   { translate: -40vmin 0; }
 }
 
 @keyframes santa-wobble {
