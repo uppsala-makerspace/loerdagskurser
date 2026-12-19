@@ -32,6 +32,9 @@ jobs:
         run: pip install -r requirements.txt
       - name: Select seasonal theme
         run: ./scripts/select_seasonal_theme.sh
+        # TEMPORARY: show the summer theme today, to preview it
+        env:
+          THEME: summer
       - run: zensical build --clean --strict
       - uses: actions/upload-pages-artifact@v4
         with:
