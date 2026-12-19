@@ -17,30 +17,31 @@
   --md-typeset-a-color: #64b5f6;
 }
 
-/* Blue header and tabs, with a yellow line below */
+/* Yellow header and tabs, with a blue line below */
 .md-header,
 .md-tabs {
-  color: #ffffff;
-  background-color: var(--summer-blue);
+  color: var(--summer-blue);
+  background-color: var(--summer-yellow);
 }
 
 .md-tabs {
-  border-bottom: 0.2rem solid var(--summer-yellow);
+  border-bottom: 0.2rem solid var(--summer-blue);
 }
 
-.md-header__button,
-.md-header__title,
+[data-md-color-scheme] .md-header__button,
+[data-md-color-scheme] .md-header__title,
+[data-md-color-scheme] .md-header__topic,
 .md-header__source,
 .md-tabs__link,
 .md-tabs__link--active,
 .md-tabs__link:hover,
 .md-search__icon {
-  color: #ffffff;
+  color: var(--summer-blue);
 }
 
 /* Flower next to the site name */
 .md-header__topic:first-child .md-ellipsis::after {
-  content: " 🌼";
+  content: " 🌸";
 }
 
 /*
