@@ -45,15 +45,16 @@
 }
 
 /*
- * A badly drawn Midsommarstång (maypole) in the bottom right corner.
+ * A badly drawn Midsommarstång (maypole) at the bottom, in the middle.
  * It wobbles like it has not been put up properly.
  */
 html::before {
   content: "";
   position: fixed;
-  right: 7rem;
+  left: 50%;
   bottom: 0;
   z-index: 11;
+  margin-left: -60px;
   width: 120px;
   height: 220px;
   pointer-events: none;
@@ -63,15 +64,16 @@ html::before {
 }
 
 /*
- * Frogs dancing around the Midsommarstång ('Små grodorna'),
- * badly animated on purpose:
- * the front frogs jerk one way, the frogs behind the pole jerk the other way.
+ * Frogs dancing past the Midsommarstång ('Små grodorna'),
+ * from the right to the left of the screen,
+ * badly animated on purpose.
+ * The front frogs pass in front of the pole, the back frogs behind it.
  */
 html::after,
 body::before {
   content: "🐸🐸🐸";
   position: fixed;
-  right: calc(7rem + 60px - 3.75rem);
+  left: 0;
   bottom: 0.25rem;
   z-index: 12;
   pointer-events: none;
@@ -79,7 +81,7 @@ body::before {
   line-height: 1;
   white-space: nowrap;
   animation:
-    summer-frogs-dance 3s steps(6) infinite alternate,
+    summer-frogs-dance 12s steps(16) infinite,
     summer-frogs-hop 0.5s steps(2) infinite;
 }
 
@@ -87,14 +89,14 @@ body::before {
   bottom: 2.5rem;
   z-index: 10;
   font-size: 1.8rem;
-  right: calc(7rem + 60px - 2.7rem);
   opacity: 0.8;
-  animation-direction: alternate-reverse, normal;
+  animation-duration: 17s, 0.5s;
+  animation-delay: -6s, 0s;
 }
 
 @keyframes summer-frogs-dance {
-  from { translate: -90px 0; }
-  to   { translate: 90px 0; }
+  from { translate: 110vw 0; }
+  to   { translate: -15rem 0; }
 }
 
 @keyframes summer-frogs-hop {
