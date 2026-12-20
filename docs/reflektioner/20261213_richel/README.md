@@ -6,38 +6,38 @@
 ## Statistics
 
 
-![](franvaro_2026_2_n.png)
+![Number of visitors](franvaro_2026_2_n.png)
 
 In total, the number of activities visited is stable.
 
-![](franvaro_2026_2_n_per_age.png)
+![Number of visitors, per age](franvaro_2026_2_n_per_age.png)
 
 In total, the number of adults is low and constant.
 
-![](franvaro_2026_2_n_per_course.png)
+![Number of visitors, per course](franvaro_2026_2_n_per_course.png)
 
 The Arduino, Blender and Processing courses, the number of visitors
 goes up and down. The cooking course seems a little bit more stable.
 Soldering also attacts a constant amount of learners.
 
-![](franvaro_2026_2_n_per_sex.png)
+![Number of visitors, per sex](franvaro_2026_2_n_per_sex.png)
 
 The number of females has been low and constant. The cooking course,
 by far, has most women. There are no women in other courses that do
 not follow the cooking courses too.
 
-![](hall_of_fame.png)
+![Hall of Fame](hall_of_fame.png)
 
 There have been new certificates awarded. I have seen children take
 a look at the Hall.
 
-![](n_offer_help_per_person_2026_2.png)
+![Number of offer to help](n_offer_help_per_person_2026_2.png)
 
 Learners are helpful. There are some shortages sometimes, mostly due to
 lack of new learners (the veterans want to work). I am
 working on getting the novices to start teaching more.
 
-![](n_per_day_per_course.png)
+![Number of visitors per day per course for a longer time](n_per_day_per_course.png)
 
 In the bigger picture, we seem to have a stable amount of unique visitors.
 
