@@ -23,6 +23,9 @@ site_dir = "site"
 # Set by scripts/select_seasonal_theme.sh
 extra_css = ["stylesheets/seasonal_theme.css"]
 
+# Count visitors with GoatCounter, see https://richelbilderbeek.goatcounter.com
+extra_javascript = ["javascripts/goatcounter.js"]
+
 nav = [
   { "Kurserna" = "kurserna/README.md" },
   { "Ditt första besök" = "ditt_foersta_besoek/README.md" },
