@@ -18,7 +18,7 @@ Senare i kursen kommer du att gå [`git`-kursen](https://uppsala-makerspace.gith
 för att kunna arbeta tillsammans på ett programmeringsprojekt.
 
 Kursen använder det (endast svenska!) kursmaterialet
-[Processing för ungdomar](https://github.com/richelbilderbeek/processing_foer_ungdomar)
+[Processing för ungdomar](https://richelbilderbeek.github.io/processing_foer_ungdomar/)
 
 ![https://uppsala-makerspace.github.io/loerdagskurser/verksamheter/20241207_slutpresentation/](processing_presentation.jpg)
 

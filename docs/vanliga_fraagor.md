@@ -163,7 +163,7 @@ Alla finns både online och i pappersform.
 
 ### Får jag trycka böckerna själv?
 
-Javisst! Böckerna i [Arduino för ungdomar](https://github.com/richelbilderbeek/arduino_foer_ungdomar)
+Javisst! Böckerna i [Arduino för ungdomar](https://richelbilderbeek.github.io/arduino_foer_ungdomar/)
 har en `CC-BY-SA`-licens,
 vilket innebär att du får trycka böckerna själv.
 Du får också ändra i texten, så länge du anger originalversionen (`BY` = 'give attribution').
@@ -286,7 +286,7 @@ Kul, självklart kan du börja själv!
 
 [Ladda ner Arduino IDE här](https://www.arduino.cc/en/software).
 
-Arduino-lektionerna finns på webbplatsen [Arduino för ungdomar](https://github.com/richelbilderbeek/arduino_foer_ungdomar).
+Arduino-lektionerna finns på webbplatsen [Arduino för ungdomar](https://richelbilderbeek.github.io/arduino_foer_ungdomar/).
 
 ## Jag vill skapa på fler sätt än med datorn, är det möjligt?
 

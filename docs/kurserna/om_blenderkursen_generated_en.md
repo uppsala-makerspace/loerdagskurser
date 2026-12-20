@@ -19,7 +19,7 @@ We can use the models for [the 3D printing course](https://uppsala-makerspace.gi
 or for creating movies.
 
 The course uses the (Swedish-only!) course material
-[Grundkurs i Blender](https://github.com/richelbilderbeek/grundkurs_i_blender)
+[Grundkurs i Blender](https://richelbilderbeek.github.io/grundkurs_i_blender/)
 
 ![https://uppsala-makerspace.github.io/loerdagskurser/verksamheter/20241207_slutpresentation/](blender_presentation.jpg)
 

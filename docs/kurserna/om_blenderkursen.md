@@ -32,7 +32,7 @@
     eller för att skapa filmer.
 
     Kursen använder det (endast svenska!) kursmaterialet
-    [Grundkurs i Blender](https://github.com/richelbilderbeek/grundkurs_i_blender)
+    [Grundkurs i Blender](https://richelbilderbeek.github.io/grundkurs_i_blender/)
 
 === "🇬🇧"
 
@@ -41,7 +41,7 @@
     or for creating movies.
 
     The course uses the (Swedish-only!) course material
-    [Grundkurs i Blender](https://github.com/richelbilderbeek/grundkurs_i_blender)
+    [Grundkurs i Blender](https://richelbilderbeek.github.io/grundkurs_i_blender/)
 
 ![https://uppsala-makerspace.github.io/loerdagskurser/verksamheter/20241207_slutpresentation/](blender_presentation.jpg)
 

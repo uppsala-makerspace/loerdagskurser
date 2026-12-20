@@ -27,7 +27,7 @@
     för att kunna arbeta tillsammans på ett programmeringsprojekt.
 
     Kursen använder det (endast svenska!) kursmaterialet
-    [Processing för ungdomar](https://github.com/richelbilderbeek/processing_foer_ungdomar)
+    [Processing för ungdomar](https://richelbilderbeek.github.io/processing_foer_ungdomar/)
 
 === "🇬🇧"
 
@@ -40,7 +40,7 @@
     to be able to work on a programming project together.
 
     The course uses the (Swedish-only!) course material
-    [Processing för ungdomar](https://github.com/richelbilderbeek/processing_foer_ungdomar)
+    [Processing för ungdomar](https://richelbilderbeek.github.io/processing_foer_ungdomar/)
 
 ![https://uppsala-makerspace.github.io/loerdagskurser/verksamheter/20241207_slutpresentation/](processing_presentation.jpg)
 
