@@ -48,7 +48,7 @@ In the bigger picture, we seem to have a stable amount of unique visitors.
   This course does well when there is a working 3D printer
   and has helped increase popularity of the Blender course:
   it is forbidden to print downloaded models (unless part
-  of a bigger project). 
+  of a bigger project).
   I do not mind having no 3D printers: it encourages the learners
   to fix these.
   The course can be done within 2 hours and is by far the easiest
@@ -78,7 +78,7 @@ In the bigger picture, we seem to have a stable amount of unique visitors.
 
 - [ ] From now on, ask cooking course when they feel they can admit new
   learners.
-  - I have had some discussion about this. It seems that preparations
+    - I have had some discussion about this. It seems that preparations
     typically assume 12 learners, which is the nice-to-have-maximum.
     In practice, it is often 10 learners, so that works fine. Only
     once there had been 14, which was too many.
@@ -98,7 +98,7 @@ In the bigger picture, we seem to have a stable amount of unique visitors.
   the volunteers of the Gyllene Rummet.
   The level of this course has increased and has never been higher.
   This means there is a need for more booklets and components.
-  The 
+  The
 - **OpenSCAD course**:
   This course is lead and taught by Atombjörn.
   After some initial experimenting, it seems to have 1 stable adult learner
@@ -472,7 +472,7 @@ Great idea, I will do so
 
 - [ ] Print all new Arduino booklets from lektionkort 2
 - [ ] Print all other booklets too
-  - [x] Increase title font size
+    - [x] Increase title font size
 
 - Keramikkurs böcker
 
