@@ -3,9 +3,67 @@
 - Author: Richel
 - Date: 2026-12-13
 
+## Statistics
+
+
+![](franvaro_2026_2_n.png)
+
+In total, the number of activities visited is stable.
+
+![](franvaro_2026_2_n_per_age.png)
+
+In total, the number of adults is low and constant.
+
+![](franvaro_2026_2_n_per_course.png)
+
+The Arduino, Blender and Processing courses, the number of visitors
+goes up and down. The cooking course seems a little bit more stable.
+Soldering also attacts a constant amount of learners.
+
+![](franvaro_2026_2_n_per_sex.png)
+
+The number of females has been low and constant. The cooking course,
+by far, has most women. There are no women in other courses that do
+not follow the cooking courses too.
+
+![](hall_of_fame.png)
+
+There have been new certificates awarded. I have seen children take
+a look at the Hall.
+
+![](n_offer_help_per_person_2026_2.png)
+
+Learners are helpful. There are some shortages sometimes, mostly due to
+lack of new learners (the veterans want to work). I am
+working on getting the novices to start teaching more.
+
+![](n_per_day_per_course.png)
+
+In the bigger picture, we seem to have a stable amount of unique visitors.
+
 ## State of courses
 
+- **3D printing course**:
+  This course is (technically) lead by me, yet has no teachers.
+  This course does well when there is a working 3D printer
+  and has helped increase popularity of the Blender course:
+  it is forbidden to print downloaded models (unless part
+  of a bigger project). 
+  I do not mind having no 3D printers: it encourages the learners
+  to fix these.
+  The course can be done within 2 hours and is by far the easiest
+  way to get a certificate.
+- **Arduino course**:
+  This course is technically lead by me and newly has gotten a
+  new enthusiastic volunteer to assist.
+  The level of this course has increased and has never been higher.
+  This means there is a need for more booklets and components.
+- **Blender course**:
+  This course is led by Store Björn.
+  The level of this course has increased and has never been higher.
+  This means there is a need for more booklets.
 - **Cooking course**:
+  This course is led by Store Björn and has a stable assistant.
   The course attendance has been stable, with around 10 learners on average.
   Fluctuations, however, are big, with 6 and 13 (twice) being the
   extremes.
@@ -18,8 +76,45 @@
   yesterday, I announced that the course is full to all parents.
   There does need to be a rule when new learners are welcome again.
 
-- [ ] Ask cooking course for a rule when to admit new learners
-  
+- [ ] From now on, ask cooking course when they feel they can admit new
+  learners.
+  - I have had some discussion about this. It seems that preparations
+    typically assume 12 learners, which is the nice-to-have-maximum.
+    In practice, it is often 10 learners, so that works fine. Only
+    once there had been 14, which was too many.
+    I feel the cooking course feels when there is a space available.
+
+- **git course**:
+  This course is (technically) lead by me, yet has no teachers.
+  Some lessons are part of the Processing course lesson card 3,
+  so this course has been used more.
+- **Laser cutter course**:
+  This course is (technically) lead by me, yet has no teachers.
+  The course is stale course, as there is no adult volunteer (as I
+  cannot be in two places at the same time).
+- **Processing course**:
+  This course is (technically) lead by me, yet has no teachers.
+  On the other hands, people help each other a lot, especially
+  the volunteers of the Gyllene Rummet.
+  The level of this course has increased and has never been higher.
+  This means there is a need for more booklets and components.
+  The 
+- **OpenSCAD course**:
+  This course is lead and taught by Atombjörn.
+  After some initial experimenting, it seems to have 1 stable adult learner
+  on the Saturday.
+- **Soldering course**:
+  This course is (technically) lead by me, yet has no teachers.
+  On the other hand, we do have a minor volunteer that helps a lot anyways.
+  The course could do with more booklets.
+- **Vinyl cutter course**:
+  This course is (technically) lead by me, yet has no teachers.
+  On the other hand, there are some minor volunteers and regular kids
+  that help to finish this course.
+  That worked, as some have finished the course recently.
+
+Admin:
+
 - **Digitalizing course attendance**:
   This job is taken over by our reception desk host.
   This has increased the delay between the course having taken place
@@ -31,6 +126,16 @@ courses on [Kubik Uppsala](https://www.kubikuppsala.se/), a tip
 from the UMS chairman. Because those courses have gone up in attendance
 and the Processing course went down, I also announced the
 Processing course in Kubik.
+
+## Course events
+
+- Mansdagen
+- Hackathon
+- Elevpresentation
+
+## Mansdagen
+
+## Hackathon
 
 ## Elevpresentation
 
@@ -58,7 +163,13 @@ they should have had a map.
 
 - [x] Be clearer to helpers where to be
 
-## State of volunteers
+## Volunteers
+
+- Current state of the volunteers
+- Volunteer changes
+
+
+## Current state of the volunteers
 
 - Store Björn: course leader of the cooking course
   and the Blender course. He has been present nearly all lessons
@@ -89,8 +200,8 @@ they should have had a map.
 
 - Janne did not prolong teaching Processing, due to private reasons
 - Kristoffer was up to continue teaching Processing,
-  but did not show up. I assume he has his private reasons
-  and I hope things will clear up one day for his so he comes back :-)
+  but did not show up for private reasons. He intends to come back
+  when these reasons are dealt with.
 - Rojita is our latest volunteer for Arduino. She is enthusiastic about
   the work. She and Björn achieved to start a cleaning routine,
   which we did multiple times at 11:45.
@@ -131,7 +242,20 @@ I do want one new volunteer at a time, else I am unable to supervise
 properly.
 
 - [x] Ask Styrelse
-- [ ] Consider asking volontärsbyrån for volunteers
+- [ ] Work out details
+
+???- question "What are those details?"
+
+    This is what I suggested to Styrelsen:
+
+    - I take full responsibility for the volunteer 
+    - I intend to only have 1 volunteer at the time
+    - I consider to demand a Registerutdrag before he/she is welcome. Else, I will do the same as the other volunteers, where I will ask a Registerutdrag when he/she has helped more than three times
+    - I am unsure if it would be better to treat a volunteer as a guest or insist they become member. I consider doing the lightweight option first to see how it feels.
+      - Guest: no admin needed
+      - Member: a good way to get his/her address and ansvarsförbindelse, his/her membership will be paid by Lördagskurserna
+
+- [ ] Ask volontärsbyrån for volunteers
 
 ## Thank-you event
 
@@ -306,7 +430,6 @@ Alterntively, I will ask the volontärsbyrån.
 
 We need more volunteers for that: I am working on it
 
-
 - Att man får både jobba uppe och nere!
 
 Not enough volunteers for that: my body will not survive this.
@@ -341,6 +464,7 @@ Great idea, I will do so
 
 - [ ] Print all new Arduino booklets from lektionkort 2
 - [ ] Print all other booklets too
+  - [x] Increase title font size
 
 - Keramikkurs böcker
 
