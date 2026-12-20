@@ -135,7 +135,24 @@ Processing course in Kubik.
 
 ## Mansdagen
 
+Mansdagen is current incarnation of Efterfarsdag,
+with the change that people are allowed to also bring a classmate.
+All volunteers wore mustaches, even though they were impractical.
+It was both family members and class mates that were invited.
+Instead of alcohol free beer we served root beer: even alcohol free
+beer felt too weird to give to kids. The root beer was a great success!
+And instead of buying donuts, the cooking course made candy hotdogs.
+He was a miscommunication, due to which the 12:00-14:00 courses nearly
+got no hotdogs. But it worked out good enough in the end
+
+- [x] Do not forget: there are two courses.
+  I added this to the preparation document
+
 ## Hackathon
+
+The hackathon was a long and productive day. At least three different
+learners had done something impressive. Pizza, organized by Store Björn,
+worked perfectly.
 
 ## Elevpresentation
 
@@ -168,19 +185,18 @@ they should have had a map.
 - Current state of the volunteers
 - Volunteer changes
 
-
 ## Current state of the volunteers
 
-- Store Björn: course leader of the cooking course
+- **Store Björn**: course leader of the cooking course
   and the Blender course. He has been present nearly all lessons
   and always let me know if he didn't.
   With him around, running the courses go smoothly
-- Johanna: teacher of the cooking course and the mastermind behind
+- **Johanna**: teacher of the cooking course and the mastermind behind
   its teaching method. She has been present nearly all lessons
   and always let me know if she didn't.
   With her around, the cooking course follows a well-thought-out and
   well-prepared path.
-- Atombjörn: reception desk host and OpenSCAD course leader.
+- **Atombjörn**: reception desk host and OpenSCAD course leader.
   He has been present nearly all Lördagskurser
   and always let me know if he could not be present.
   At the reception desk, he has taken more responsibilities
@@ -198,33 +214,33 @@ they should have had a map.
 
 ## Volunteer changes
 
-- Janne did not prolong teaching Processing, due to private reasons
-- Kristoffer was up to continue teaching Processing,
+- **Janne** did not prolong teaching Processing, due to private reasons
+- **Kristoffer** was up to continue teaching Processing,
   but did not show up for private reasons. He intends to come back
   when these reasons are dealt with.
-- Rojita is our latest volunteer for Arduino. She is enthusiastic about
+- **Rojita** is our latest volunteer for Arduino. She is enthusiastic about
   the work. She and Björn achieved to start a cleaning routine,
   which we did multiple times at 11:45.
   With her, the Arduino course (and the clearing routine) has
   a new lightweight (as in, not overly serious) teacher
-- Herman: he and Leonid are in charge of the Gyllene Rummet.
+- **Herman**: he and Leonid are in charge of the Gyllene Rummet.
   Technically, he already was in charge for around two years,
   but I decided to make it official, so it looks good on his CV.
   Herman is often there and he got a lot of credit during the
   elevpresentation yesterday.
   With him around, the Gyllene Rummet has a warm atmosphere.
-- Leonid: he and Herman are in charge of the Gyllene Rummet.
+- **Leonid**: he and Herman are in charge of the Gyllene Rummet.
   Technically, he already was in charge for around two years,
   but I decided to make it official, so it looks good on his CV.
   Leonid is often there, arrives early after which he prepares the room.
   Also during cleaning, he is clear with being ready.
   With him around, the Gyllene Rummet is in good order.
-- Adam: Adam is a whirlwind of helping others and doing cool things himself.
+- **Adam**: Adam is a whirlwind of helping others and doing cool things himself.
   He was the volunteer of the lower-floor 3D printing room, but that did
   not work well. Next season, we'll find something upstairs that he can
   be boss of.
   With him around, there is always something cool happening.
-- Gordii: Gordii wanted and got the lead of the electronics workshop.
+- **Gordii**: Gordii wanted and got the lead of the electronics workshop.
   He wanted this, to help out with the cleaning (he heard it takes me three
   hours to clear afterwards). Already, he had been a regular in teaching
   electronics and soldering. Besides that, he find the time to do the
@@ -289,7 +305,6 @@ help.
 I conclude that the day and time was, hence, fine. I will keep it
 at that time and -probably- place.
 
-
 ## Gyllene Rummet
 
 - One volunteer thinks the room should be Processing-only after 12:00
@@ -297,17 +312,10 @@ at that time and -probably- place.
 ## Course changes
 
 - **Cleaning procedure**:
-- **Mansdagen**: Mansdagen is current incarnation of Efterfarsdag,
-  with the change that people are allowed to also bring a classmate.
-  Instead of alcohol free beer we served root beer: even alcohol free
-  beer felt too weird to give to kids. The root beer was a great success!
-  And instead of buying donuts, the cooking course made candy hotdogs.
-  He was a miscommunication, due to which the 12:00-14:00 courses nearly
-  got no hotdogs. But it worked out good enough in the end
-
-- [x] Do not forget: there are two courses.
-  I added this to the preparation document
-  
+  at 11:45, we try to practice to clean up.
+  All other volunteers think that we should do this.
+  Next to the adult volunteers, also the child volunteers help,
+  by pointing to what needs to be done.
 
 ## Evaluation results: What goes well?
 
@@ -477,3 +485,9 @@ Great to hear!
 - Vet ej
 
 Too bad :-)
+
+## Conclusion
+
+I think the courses go well and there is no need to really push something:
+we adapt at a regular, good-enough pace already.
+
