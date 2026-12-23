@@ -46,9 +46,9 @@ Vecka| Dag      |Vad
 18   |2027-05-08|Ej kurs, pga Kristi himmelsfärd (6/5) och klämdag (7/5)
 19   |2027-05-15|12.
 20   |2027-05-22|13.
-21   |2027-05-29|14. ?Övningspresentation
+21   |2027-05-29|14. Övningspresentation
 .    |2027-05-30|?Hackathon
-22   |2027-06-05|15. ?Slutpresentation
+22   |2027-06-05|15. Slutpresentation
 23   |2027-06-12|Ej kurs, sommarlov
 24   |2027-06-19|Ej kurs, sommarlov
 25   |2027-06-26|Ej kurs, midsommardagen (röd dag) och sommarlov
