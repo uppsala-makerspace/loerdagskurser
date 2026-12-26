@@ -14,15 +14,19 @@ on:
       - .markdownlintignore
       - .markdownlint.jsonc
 
+# The token can only read, so code run here cannot change this repository
+permissions:
+  contents: read
+
 jobs:
   create_generated_files:
     runs-on: ubuntu-latest
-    env:
-      GITHUB_PAT: ${{ secrets.GITHUB_TOKEN }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
 
-      - uses: r-lib/actions/setup-r@v2
+      - uses: r-lib/actions/setup-r@1e03434f9fdf4224c0fdecbfa86c12cc9505979a # v2
 
       #- uses: r-lib/actions/setup-pandoc@v2
 
@@ -40,9 +44,35 @@ jobs:
           install.packages(c("httr2", "RCurl", "remotes", "testthat"))
           remotes::install_github("richelbilderbeek/splimata")
         shell: Rscript {0}
+        env:
+          GITHUB_PAT: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Generate pages
         run: ./scripts/create_pages_for_umstutorial.sh 
 
-      # Commit all changed files back to the repository
-      - uses: stefanzweifel/git-auto-commit-action@v5
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: generated_pages
+          path: docs/**/*generated*.md
+          if-no-files-found: error
+
+  # Only this job can write to the repository.
+  # It runs no scripts from this repository and installs no packages.
+  commit_generated_files:
+    if: github.event_name == 'push' && github.ref_type == 'branch'
+    needs: create_generated_files
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          name: generated_pages
+          path: docs
+
+      # Commit the generated pages back to the repository
+      - uses: stefanzweifel/git-auto-commit-action@b863ae1933cb653a53c021fe36dbb774e1fb9403 # v5
+        with:
+          file_pattern: 'docs/*generated*.md'
