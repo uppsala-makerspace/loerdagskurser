@@ -29,17 +29,17 @@ Den här dagen är det ingen vanlig kurs på Uppsala Makerspace.
 
 ## Dagschemat
 
-När  |Besökare                      |Matlagningskurs|Andra elever      |Volontärer
------|------------------------------|---------------|------------------|------------------------
-10.30|.                             |.              |.                 |Förbereder
-11.00|Dörren öppnas                 |Dörren öppnas  |Dörren öppnas     |Välkomnar
-11.01|Har fika `[G]`                |Presenterar `[G]`|Förbereder `[M]`|Leder
-11.29|Till Mallassal                |Till Mallassal |Stannar kvar `[M]`|Lämnar rent `[G]`
-11.30|Tittar på presentationer `[M]`|Tittar `[M]`   |Tittar `[M]`      |Leder `[M]`
-12.40|Tack hjälpare `[M]`           |Lyssnar `[M]`  |Lyssnar `[M]`     |Lyssnar `[M]`
-12.45|Intro utvärdering `[M]`       |Lyssnar `[M]`  |Lyssnar `[M]`     |Lyssnar `[M]`
-12.50|Snackar med kurssamordnare `[M]`|Utvärderar `[B]`|Utvärderar `[B]`|Snackar med föräldrar `[M]`
-13.00|Slut                          |Slut           |Slut              |Slut
+När  |Besökare                        |Matlagningskurs  |Andra elever      |Volontärer
+-----|--------------------------------|-----------------|------------------|---------------------------
+10.30|.                               |.                |.                 |Förbereder
+11.00|Dörren öppnas                   |Dörren öppnas    |Dörren öppnas     |Välkomnar
+11.01|Har fika `[G]`                  |Presenterar `[G]`|Förbereder `[M]`  |Leder
+11.29|Till Mallassal                  |Till Mallassal   |Stannar kvar `[M]`|Lämnar rent `[G]`
+11.30|Tittar på presentationer `[M]`  |Tittar `[M]`     |Tittar `[M]`      |Leder `[M]`
+12.40|Tack hjälpare `[M]`             |Lyssnar `[M]`    |Lyssnar `[M]`     |Lyssnar `[M]`
+12.45|Intro utvärdering `[M]`         |Lyssnar `[M]`    |Lyssnar `[M]`     |Lyssnar `[M]`
+12.50|Snackar med kurssamordnare `[M]`|Utvärderar `[B]` |Utvärderar `[B]`  |Snackar med föräldrar `[M]`
+13.00|Slut                            |Slut             |Slut              |Slut
 
 - `[B]` Biblioteket, `[G]` Grupprum bredvid Mallassal, `[M]` Mallassal
 
