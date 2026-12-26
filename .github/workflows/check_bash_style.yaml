@@ -10,16 +10,20 @@ on:
       - .github/workflows/check_bash_style.yaml
       - '**.sh'
 
+# The token can only read, so code run here cannot change this repository
+permissions:
+  contents: read
+
 jobs:
   check_bash_style:
 
     runs-on: ubuntu-latest
-    env:
-      GITHUB_PAT: ${{ secrets.GITHUB_TOKEN }}
     steps:
 
       - name: Set up Git repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
 
       - name: Check bash scripts for style
         run: shellcheck scripts/*.sh
