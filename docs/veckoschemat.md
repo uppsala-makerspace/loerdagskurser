@@ -47,8 +47,8 @@ Vecka| Dag      |Vad
 19   |2027-05-15|12.
 20   |2027-05-22|13.
 21   |2027-05-29|14. Övningspresentation
-.    |2027-05-30|?Hackathon
-22   |2027-06-05|15. Slutpresentation
+.    |2027-05-30|?[Hackathon](verksamheter/20270530_hackathon/README.md)
+22   |2027-06-05|15. [Slutpresentation](verksamheter/20270605_slutpresentation/README.md)
 23   |2027-06-12|Ej kurs, sommarlov
 24   |2027-06-19|Ej kurs, sommarlov
 25   |2027-06-26|Ej kurs, midsommardagen (röd dag) och sommarlov
@@ -71,12 +71,12 @@ Vecka| Dag      |Vad
 42   |2027-10-23|10.
 43   |2027-10-30|Ej kurs, höstlov
 44   |2027-11-06|Ej kurs, Alla helgons dag (röd dag) och höstlov
-45   |2027-11-13|11. Mansdagen, pga [Mansdagen](https://sv.wikipedia.org/wiki/Internationella_mansdagen)
+45   |2027-11-13|11. [Mansdagen](verksamheter/20271113_mansdagen/README.md), pga [Internationella mansdagen](https://sv.wikipedia.org/wiki/Internationella_mansdagen)
 46   |2027-11-20|12.
 47   |2027-11-27|13.
 48   |2027-12-04|14. ?Övningspresentation
-.    |2027-12-05|?Hackathon
-49   |2027-12-11|15. ?Slutpresentation
+.    |2027-12-05|?[Hackathon](verksamheter/20271205_hackathon/README.md)
+49   |2027-12-11|15. ?[Slutpresentation](verksamheter/20271211_slutpresentation/README.md)
 50   |2027-12-18|Ej kurs, jullov
 51   |2027-12-25|Ej kurs, juldagen (röd dag) och jullov
 
