@@ -264,12 +264,12 @@ properly.
 
     This is what I suggested to Styrelsen:
 
-    - I take full responsibility for the volunteer 
+    - I take full responsibility for the volunteer
     - I intend to only have 1 volunteer at the time
     - I consider to demand a Registerutdrag before he/she is welcome. Else, I will do the same as the other volunteers, where I will ask a Registerutdrag when he/she has helped more than three times
     - I am unsure if it would be better to treat a volunteer as a guest or insist they become member. I consider doing the lightweight option first to see how it feels.
-      - Guest: no admin needed
-      - Member: a good way to get his/her address and ansvarsförbindelse, his/her membership will be paid by Lördagskurserna
+        - Guest: no admin needed
+        - Member: a good way to get his/her address and ansvarsförbindelse, his/her membership will be paid by Lördagskurserna
 
 - [ ] Ask volontärsbyrån for volunteers
 
