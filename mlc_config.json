@@ -1,3 +1,6 @@
 {
-    "aliveStatusCodes": [0, 40, 200, 401, 403, 418, 429, 500, 503]
+    "aliveStatusCodes": [0, 40, 200, 401, 403, 418, 429, 500, 503],
+    "ignorePatterns": [
+        { "pattern": "loerdagskurser/veckoschemat\\.ics$" }
+    ]
 }

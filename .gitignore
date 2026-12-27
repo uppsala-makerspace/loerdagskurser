@@ -2,3 +2,6 @@
 # Zensical website build output
 /site/
 .cache/
+
+# Created by scripts/create_calendar.py
+/docs/veckoschemat.ics

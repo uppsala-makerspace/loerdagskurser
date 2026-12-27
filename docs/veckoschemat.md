@@ -92,6 +92,34 @@ Vecka| Dag      |Vad
     - If there is no time mentioned, the event will be at regular course hours
     - [Earlier events can be found here](tidigare_veckoschemar.md)
 
+## 🇸🇪 Lägg till i din kalender 🇬🇧 Add to your calendar
+
+=== "🇸🇪"
+
+    Prenumerera på schemat, så uppdateras din kalender
+    automatiskt när schemat ändras:
+
+    - [Google Kalender](https://calendar.google.com/calendar/r?cid=webcal://uppsala-makerspace.github.io/loerdagskurser/veckoschemat.ics)
+    - [Apple Kalender, Outlook och andra kalenderappar](webcal://uppsala-makerspace.github.io/loerdagskurser/veckoschemat.ics)
+    - [Ladda ner som fil](https://uppsala-makerspace.github.io/loerdagskurser/veckoschemat.ics) (uppdateras inte automatiskt)
+
+    Fungerar inte länkarna? Lägg till den här adressen i din kalenderapp:
+
+=== "🇬🇧"
+
+    Subscribe to the schedule, and your calendar will be updated
+    automatically when the schedule changes:
+
+    - [Google Calendar](https://calendar.google.com/calendar/r?cid=webcal://uppsala-makerspace.github.io/loerdagskurser/veckoschemat.ics)
+    - [Apple Calendar, Outlook and other calendar apps](webcal://uppsala-makerspace.github.io/loerdagskurser/veckoschemat.ics)
+    - [Download as a file](https://uppsala-makerspace.github.io/loerdagskurser/veckoschemat.ics) (does not update automatically)
+
+    Do the links not work? Add this address to your calendar app:
+
+```text
+https://uppsala-makerspace.github.io/loerdagskurser/veckoschemat.ics
+```
+
 ## Källor / Sources
 
 - Röda dagar 2027: nyårsdagen 1/1, trettondedag jul 6/1, långfredag 26/3, påskdagen 28/3, annandag påsk 29/3, första maj 1/5, Kristi himmelsfärd 6/5, pingstdagen 16/5, nationaldagen 6/6, midsommardagen 26/6, alla helgons dag 6/11, juldagen 25/12, annandag jul 26/12
