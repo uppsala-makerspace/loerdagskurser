@@ -33,6 +33,8 @@ jobs:
         run: pip install -r requirements.txt
       - name: Select seasonal theme
         run: ./scripts/select_seasonal_theme.sh
+      - name: Create public calendar
+        run: ./scripts/create_calendar.py
       - run: zensical build --clean --strict
       - uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b # v4
         with:
