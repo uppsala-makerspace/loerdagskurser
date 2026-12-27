@@ -30,6 +30,7 @@ Det är ofta bråttom under Lördagskurserna :-) .
     - [Arduino bok 12](https://richelbilderbeek.github.io/arduino_foer_ungdomar/books/booklet_12.pdf)
     - [Arduino bok 13](https://richelbilderbeek.github.io/arduino_foer_ungdomar/books/booklet_13.pdf)
     - [Arduino bok 14](https://richelbilderbeek.github.io/arduino_foer_ungdomar/books/booklet_14.pdf)
+    - [Arduino bok 15](https://richelbilderbeek.github.io/arduino_foer_ungdomar/books/booklet_15.pdf)
 - Blender:
     - [Blender bok 1](https://github.com/richelbilderbeek/grundkurs_i_blender/blob/master/blenderkurs_bok_1.pdf)
     - [Blender bok 2](https://github.com/richelbilderbeek/grundkurs_i_blender/blob/master/blenderkurs_bok_2.pdf)
