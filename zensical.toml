@@ -50,6 +50,7 @@ nav = [
       { "Bilder" = "bilder.md" },
       { "Dagschemat" = "dagschemat.md" },
       { "Data" = "data/README.md" },
+      { "Krav" = "requirements.md" },
       { "Logo" = "logo/README.md" },
       { "Lektionsplaner" = "lektionsplaner/README.md" },
       { "Länkar" = "laenkar.md" },
